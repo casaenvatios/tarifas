@@ -1069,8 +1069,7 @@
    "fuente": "https://imaginaenergia.com/plan-base-imagina/",
    "comprobado": "2026-11-29",
    "nota": "Oferta válida solo para nuevos clientes.",
-   "origen": "cnmc",
-   "sin_web": true
+   "origen": "cnmc"
   },
   {
    "id": "cnmc-imagina-energia-plan-base-noche-y-findes",
@@ -1086,8 +1085,7 @@
    "fuente": "https://imaginaenergia.com/plan-base-imagina/",
    "comprobado": "2026-11-29",
    "nota": "Oferta válida solo para nuevos clientes.",
-   "origen": "cnmc",
-   "sin_web": true
+   "origen": "cnmc"
   },
   {
    "id": "cnmc-imagina-energia-plan-base-sin-horas",
@@ -1104,7 +1102,6 @@
    "comprobado": "2026-11-29",
    "nota": "Oferta válida solo para nuevos clientes.",
    "origen": "cnmc",
-   "sin_web": true,
    "comprobado_web": "2026-11-23"
   },
   {
@@ -1124,7 +1121,6 @@
    "comprobado": "2026-11-29",
    "nota": "Oferta válida solo para nuevos clientes.",
    "origen": "cnmc",
-   "sin_web": true,
    "comprobado_web": "2026-11-23"
   },
   {
