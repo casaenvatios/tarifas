@@ -1,0 +1,41 @@
+name: Precios del PVPC de mañana
+
+on:
+  schedule:
+    # Red Eléctrica los publica hacia las 20:15 (18:15 UTC en verano, 19:15 en invierno).
+    # Varias pasadas porque GitHub suele lanzarlas con retraso. Si aún no están, no cambia nada.
+    - cron: '18 18 * * *'
+    - cron: '48 18 * * *'
+    - cron: '18 19 * * *'
+    - cron: '48 19 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pvpc
+
+jobs:
+  pvpc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generar pvpc.json
+        run: python actualizar_pvpc.py --salida pvpc.json || echo "No se ha podido actualizar el PVPC."
+      - name: Publicar si ha cambiado
+        run: |
+          if git diff --quiet -- pvpc.json; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git config user.name "casaenvatios-bot"
+          git config user.email "casa.en.vatios@gmail.com"
+          git add pvpc.json
+          git commit -m "PVPC del $(date '+%d/%m/%Y %H:%M')"
+          git pull --rebase
+          git push
