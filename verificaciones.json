@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-30",
+ "fecha": "2026-12-07",
  "ofertas": {
   "naturgy-noche-lista": {
    "estado": "coincide",
@@ -11,7 +11,7 @@
     "potencia_p1": 0.12303,
     "potencia_p2": 0.061562
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.naturgy.es/hogar/luz/tarifa_noche"
   },
   "iberdrola-online-3p": {
@@ -23,7 +23,7 @@
     "potencia_p1": 0.090411,
     "potencia_p2": 0.023562
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.iberdrola.es/luz/tarifas/plan-online-tres-periodos"
   },
   "endesa-conecta-3p": {
@@ -36,7 +36,7 @@
     "potencia_p1": 0.093665,
     "potencia_p2": 0.093665
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.endesa.com/es/luz-y-gas/luz/one/tarifa-one-luz-3periodos"
   },
   "repsol-ve": {
@@ -49,12 +49,16 @@
     "potencia_p1": 0.099726,
     "potencia_p2": 0.099726
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.repsol.es/particulares/vehiculos/movilidad-electrica/tarifa-vehiculo-electrico/"
   },
   "totalenergies-pta-mas4000": {
-   "estado": "coincide",
-   "faltan": [],
+   "estado": "no_coincide",
+   "faltan": [
+    "punta",
+    "llano",
+    "valle"
+   ],
    "precios": {
     "punta": 0.252672,
     "llano": 0.18303,
@@ -62,12 +66,16 @@
     "potencia_p1": 0.078055,
     "potencia_p2": 0.078055
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.totalenergies.es/es/hogares/tarifas-luz/a-tu-aire-programa-tu-ahorro"
   },
   "totalenergies-pta-menos4000": {
-   "estado": "coincide",
-   "faltan": [],
+   "estado": "no_coincide",
+   "faltan": [
+    "punta",
+    "llano",
+    "valle"
+   ],
    "precios": {
     "punta": 0.183572,
     "llano": 0.11393,
@@ -75,7 +83,7 @@
     "potencia_p1": 0.094493,
     "potencia_p2": 0.094493
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.totalenergies.es/es/hogares/tarifas-luz/a-tu-aire-programa-tu-ahorro"
   },
   "octopus-3": {
@@ -91,7 +99,7 @@
     "potencia_p1": 0.12,
     "potencia_p2": 0.12
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://octopusenergy.es/precios"
   },
   "octopus-relax": {
@@ -107,7 +115,7 @@
     "potencia_p1": 0.12,
     "potencia_p2": 0.12
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://octopusenergy.es/precios"
   },
   "som-energia-periodos": {
@@ -125,12 +133,14 @@
     "potencia_p1": 0.082011,
     "potencia_p2": 0.008096
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.somenergia.coop/es/tarifas-luz/domestico-periodos"
   },
   "plenitude-facil-hasta5": {
-   "estado": "coincide",
-   "faltan": [],
+   "estado": "no_coincide",
+   "faltan": [
+    "punta"
+   ],
    "precios": {
     "punta": 0.146559,
     "llano": 0.146559,
@@ -138,12 +148,14 @@
     "potencia_p1": 0.112498,
     "potencia_p2": 0.112498
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://eniplenitude.es/hogar/tarifas-luz/facil/"
   },
   "plenitude-facil-mas5": {
-   "estado": "coincide",
-   "faltan": [],
+   "estado": "no_coincide",
+   "faltan": [
+    "punta"
+   ],
    "precios": {
     "punta": 0.166887,
     "llano": 0.166887,
@@ -151,7 +163,7 @@
     "potencia_p1": 0.112498,
     "potencia_p2": 0.112498
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://eniplenitude.es/hogar/tarifas-luz/facil/"
   },
   "lucera-fijo": {
@@ -164,7 +176,7 @@
     "potencia_p1": 0.088,
     "potencia_p2": 0.088
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://lucera.es/tarifas-luz/precio-fijo"
   },
   "gana-tramos": {
@@ -176,7 +188,7 @@
     "potencia_p1": 0.099,
     "potencia_p2": 0.099
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://ganaenergia.com/tarifas-luz/tramos-horarios"
   },
   "pepeenergy-estable": {
@@ -189,7 +201,7 @@
     "potencia_p1": 0.1334,
     "potencia_p2": 0.0595
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.pepeenergy.com/tarifas-luz/tarifa-estable-luz"
   },
   "niba-tres": {
@@ -202,21 +214,8 @@
     "potencia_p1": 0.097,
     "potencia_p2": 0.097
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://niba.es/contratar-luz"
-  },
-  "cnmc-adxenergia-luz-fija-24h": {
-   "estado": "coincide",
-   "faltan": [],
-   "precios": {
-    "punta": 0.288597,
-    "llano": 0.200224,
-    "valle": 0.152535,
-    "potencia_p1": 0.101949,
-    "potencia_p2": 0.08553
-   },
-   "fecha": "2026-11-30",
-   "url": "https://www.adxenergia.es/tarifa-luz-por-tramos/"
   },
   "cnmc-adxenergia-programa-tu-ahorro-luz-fijo-24h": {
    "estado": "coincide",
@@ -228,32 +227,21 @@
     "potencia_p1": 0.101949,
     "potencia_p2": 0.08553
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.adxenergia.es/tarifa-luz-fija/"
   },
-  "cnmc-agri-energia-tarifa-10-tranquilidad": {
-   "estado": "sin_datos",
+  "cnmc-adxenergia-luz-fija-24h": {
+   "estado": "coincide",
+   "faltan": [],
    "precios": {
-    "punta": 0.195,
-    "llano": 0.195,
-    "valle": 0.195,
-    "potencia_p1": 0.10056,
-    "potencia_p2": 0.026645
+    "punta": 0.288597,
+    "llano": 0.200224,
+    "valle": 0.152535,
+    "potencia_p1": 0.101949,
+    "potencia_p2": 0.08553
    },
-   "fecha": "2026-11-30",
-   "url": "https://www.agrienergia.com/tarifa-domestica-10/?lang=es"
-  },
-  "cnmc-agri-energia-tarifa-10-eficient": {
-   "estado": "sin_datos",
-   "precios": {
-    "punta": 0.263231,
-    "llano": 0.184046,
-    "valle": 0.16182,
-    "potencia_p1": 0.10056,
-    "potencia_p2": 0.026645
-   },
-   "fecha": "2026-11-30",
-   "url": "https://www.agrienergia.com/tarifa-domestica-10/?lang=es"
+   "fecha": "2026-12-07",
+   "url": "https://www.adxenergia.es/tarifa-luz-por-tramos/"
   },
   "cnmc-aire-limpio-energia-tarifa-hogar": {
    "estado": "sin_datos",
@@ -264,11 +252,38 @@
     "potencia_p1": 0.094994,
     "potencia_p2": 0.014863
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://airelimpioenergia.com"
   },
+  "cnmc-axeoenergia-calma": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.1824,
+    "llano": 0.1824,
+    "valle": 0.1824,
+    "potencia_p1": 0.12,
+    "potencia_p2": 0.12
+   },
+   "fecha": "2026-12-07",
+   "url": "https://axeoenergia.es/#tarifas"
+  },
+  "cnmc-axeoenergia-ritmo": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.2145,
+    "llano": 0.1625,
+    "valle": 0.1443,
+    "potencia_p1": 0.12,
+    "potencia_p2": 0.12
+   },
+   "fecha": "2026-12-07",
+   "url": "https://axeoenergia.es/#tarifas"
+  },
   "cnmc-logos-energia-delta-hogar": {
-   "estado": "sin_datos",
+   "estado": "coincide",
+   "faltan": [],
    "precios": {
     "punta": 0.41884,
     "llano": 0.322455,
@@ -276,11 +291,12 @@
     "potencia_p1": 0.086861,
     "potencia_p2": 0.012946
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://logosenergia.es/tarifas-de-energia/tarifas-hogar/tarifa-de-luz-para-el-hogar"
   },
   "cnmc-logos-energia-delta-fijo-hogar-unico": {
-   "estado": "sin_datos",
+   "estado": "coincide",
+   "faltan": [],
    "precios": {
     "punta": 0.324232,
     "llano": 0.324232,
@@ -288,7 +304,7 @@
     "potencia_p1": 0.086861,
     "potencia_p2": 0.012946
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://logosenergia.es/tarifas-de-energia/tarifas-hogar/tarifa-de-luz-para-el-hogar"
   },
   "cnmc-catgas-2-0tdl": {
@@ -301,7 +317,7 @@
     "potencia_p1": 0.093726,
     "potencia_p2": 0.028027
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://catgas.cat/es/tarifes-catllum-llar"
   },
   "cnmc-chc-energia-plan-vehiculo-electrico": {
@@ -317,13 +333,15 @@
     "potencia_p1": 0.119589,
     "potencia_p2": 0.111959
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://chcenergia.es/tarifa-luz/vehiculo-electrico/"
   },
   "cnmc-chc-energia-plan-estrella-duo": {
    "estado": "no_coincide",
    "faltan": [
-    "punta"
+    "punta",
+    "potencia_p1",
+    "potencia_p2"
    ],
    "precios": {
     "punta": 0.141871,
@@ -332,7 +350,22 @@
     "potencia_p1": 0.108533,
     "potencia_p2": 0.083248
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
+   "url": "https://chcenergia.es/luz/plan-estrella-duo"
+  },
+  "cnmc-chc-energia-plan-estrella-duo-2": {
+   "estado": "no_coincide",
+   "faltan": [
+    "punta"
+   ],
+   "precios": {
+    "punta": 0.141871,
+    "llano": 0.141871,
+    "valle": 0.141871,
+    "potencia_p1": 0.105277,
+    "potencia_p2": 0.080751
+   },
+   "fecha": "2026-12-07",
    "url": "https://chcenergia.es/luz/plan-estrella-duo"
   },
   "cnmc-chc-energia-bateria-virtual": {
@@ -347,7 +380,7 @@
     "potencia_p1": 0.119589,
     "potencia_p2": 0.111959
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://chcenergia.es/solar/bateria-virtual"
   },
   "cnmc-chc-energia-plan-ahorro-solar": {
@@ -362,21 +395,8 @@
     "potencia_p1": 0.119589,
     "potencia_p2": 0.111959
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://chcenergia.es/solar/plan-ahorro-solar"
-  },
-  "cnmc-lumisa-2-0td-3-periodos": {
-   "estado": "coincide",
-   "faltan": [],
-   "precios": {
-    "punta": 0.304471,
-    "llano": 0.245647,
-    "valle": 0.198588,
-    "potencia_p1": 0.11888,
-    "potencia_p2": 0.11888
-   },
-   "fecha": "2026-11-30",
-   "url": "https://lumisa.es/es/tarifa-fija"
   },
   "cnmc-lumisa-2-0td-precio-fijo-24h": {
    "estado": "coincide",
@@ -388,21 +408,21 @@
     "potencia_p1": 0.11888,
     "potencia_p2": 0.11888
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://lumisa.es/es/tarifa-fija"
   },
-  "cnmc-bonarea-energia-tarifa-triple-solar": {
+  "cnmc-lumisa-2-0td-3-periodos": {
    "estado": "coincide",
    "faltan": [],
    "precios": {
-    "punta": 0.279,
-    "llano": 0.179,
-    "valle": 0.135,
-    "potencia_p1": 0.12,
-    "potencia_p2": 0.12
+    "punta": 0.304471,
+    "llano": 0.245647,
+    "valle": 0.198588,
+    "potencia_p1": 0.11888,
+    "potencia_p2": 0.11888
    },
-   "fecha": "2026-11-30",
-   "url": "https://www.bonarea-energia.com/es/Electricitat/TarifaSolarTripleElectricitat"
+   "fecha": "2026-12-07",
+   "url": "https://lumisa.es/es/tarifa-fija"
   },
   "cnmc-visalia-visalia-3-precios": {
    "estado": "coincide",
@@ -414,7 +434,7 @@
     "potencia_p1": 0.075903,
     "potencia_p2": 0.001987
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://visalia.es/luz/luz-3-periodos/"
   },
   "cnmc-visalia-fijo-24-h": {
@@ -427,7 +447,7 @@
     "potencia_p1": 0.076712,
     "potencia_p2": 0.076712
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://visalia.es/luz/fijo24horas/"
   },
   "cnmc-visalia-visalia-luz-fijo-plan-ahorro-3-meses": {
@@ -440,7 +460,7 @@
     "potencia_p1": 0.063014,
     "potencia_p2": 0.063014
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://visalia.es/luz/tarifas-flash/"
   },
   "cnmc-electrica-de-guadassuar-2-0td-fija": {
@@ -453,20 +473,8 @@
     "potencia_p1": 0.09589,
     "potencia_p2": 0.046575
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.electricaguadassuar.es/contratacion/#tarifas"
-  },
-  "cnmc-elekluz-2-0td-on-line-precio-unico": {
-   "estado": "sin_datos",
-   "precios": {
-    "punta": 0.22615,
-    "llano": 0.22615,
-    "valle": 0.22615,
-    "potencia_p1": 0.099213,
-    "potencia_p2": 0.030182
-   },
-   "fecha": "2026-11-30",
-   "url": "https://elekluz.com/oferta-vigente/"
   },
   "cnmc-elekluz-2-0td-on-line-trihorario": {
    "estado": "sin_datos",
@@ -477,7 +485,19 @@
     "potencia_p1": 0.099213,
     "potencia_p2": 0.030182
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
+   "url": "https://elekluz.com/oferta-vigente/"
+  },
+  "cnmc-elekluz-2-0td-on-line-precio-unico": {
+   "estado": "sin_datos",
+   "precios": {
+    "punta": 0.22615,
+    "llano": 0.22615,
+    "valle": 0.22615,
+    "potencia_p1": 0.099213,
+    "potencia_p2": 0.030182
+   },
+   "fecha": "2026-12-07",
    "url": "https://elekluz.com/oferta-vigente/"
   },
   "cnmc-endesa-conecta-3-periodos": {
@@ -490,25 +510,24 @@
     "potencia_p1": 0.073644,
     "potencia_p2": 0.073644
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.endesa.com/es/luz-y-gas/luz/one/tarifa-one-luz-3periodos"
   },
-  "cnmc-energia-nufri-energia-nufri-solar": {
+  "cnmc-energia-nufri-energia-nufri-calma": {
    "estado": "no_coincide",
    "faltan": [
     "punta",
-    "llano",
     "potencia_p1",
     "potencia_p2"
    ],
    "precios": {
-    "punta": 0.330338,
-    "llano": 0.241643,
-    "valle": 0.198767,
-    "potencia_p1": 0.111519,
-    "potencia_p2": 0.037604
+    "punta": 0.128328,
+    "llano": 0.128328,
+    "valle": 0.128328,
+    "potencia_p1": 0.092341,
+    "potencia_p2": 0.034864
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.energianufri.com/es/tarifas-luz"
   },
   "cnmc-energia-nufri-energia-nufri-flex": {
@@ -526,85 +545,26 @@
     "potencia_p1": 0.092341,
     "potencia_p2": 0.034864
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.energianufri.com/es/tarifas-luz"
   },
-  "cnmc-energia-nufri-energia-nufri-calma": {
+  "cnmc-energia-nufri-energia-nufri-solar": {
    "estado": "no_coincide",
    "faltan": [
     "punta",
+    "llano",
     "potencia_p1",
     "potencia_p2"
    ],
    "precios": {
-    "punta": 0.128328,
-    "llano": 0.128328,
-    "valle": 0.128328,
-    "potencia_p1": 0.092341,
-    "potencia_p2": 0.034864
+    "punta": 0.330338,
+    "llano": 0.241643,
+    "valle": 0.198767,
+    "potencia_p1": 0.111519,
+    "potencia_p2": 0.037604
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.energianufri.com/es/tarifas-luz"
-  },
-  "cnmc-avm-energia-formula-fija-3-periodos": {
-   "estado": "no_coincide",
-   "faltan": [
-    "punta"
-   ],
-   "precios": {
-    "punta": 0.169,
-    "llano": 0.129,
-    "valle": 0.099,
-    "potencia_p1": 0.093151,
-    "potencia_p2": 0.093151
-   },
-   "fecha": "2026-11-30",
-   "url": "https://www.energyavm.es/luz/formula-fija-3-periodos-luz/"
-  },
-  "cnmc-avm-energia-telefonico-precio-unico": {
-   "estado": "no_coincide",
-   "faltan": [
-    "punta"
-   ],
-   "precios": {
-    "punta": 0.117,
-    "llano": 0.117,
-    "valle": 0.117,
-    "potencia_p1": 0.093151,
-    "potencia_p2": 0.093151
-   },
-   "fecha": "2026-11-30",
-   "url": "https://www.energyavm.es/luz/formula-fija-24-horas-luz/"
-  },
-  "cnmc-avm-energia-formula-fija-unica-24horas-asistencia": {
-   "estado": "no_coincide",
-   "faltan": [
-    "punta"
-   ],
-   "precios": {
-    "punta": 0.117,
-    "llano": 0.117,
-    "valle": 0.117,
-    "potencia_p1": 0.093151,
-    "potencia_p2": 0.093151
-   },
-   "fecha": "2026-11-30",
-   "url": "https://www.energyavm.es/luz/formula-fija-24horas-asistencia-luz/"
-  },
-  "cnmc-avm-energia-telefonico-flexible-3-periodos": {
-   "estado": "no_coincide",
-   "faltan": [
-    "punta"
-   ],
-   "precios": {
-    "punta": 0.169,
-    "llano": 0.129,
-    "valle": 0.099,
-    "potencia_p1": 0.093151,
-    "potencia_p2": 0.093151
-   },
-   "fecha": "2026-11-30",
-   "url": "https://www.energyavm.es/luz/formula-fija-3-periodos-luz/"
   },
   "cnmc-avm-energia-formula-fija-unica-24horas": {
    "estado": "no_coincide",
@@ -618,21 +578,64 @@
     "potencia_p1": 0.093151,
     "potencia_p2": 0.093151
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.energyavm.es/luz/formula-fija-24-horas-luz/"
   },
-  "cnmc-energy-asset-tarifa-plana-lanzamiento": {
+  "cnmc-avm-energia-telefonico-flexible-3-periodos": {
    "estado": "coincide",
    "faltan": [],
    "precios": {
-    "punta": 0.175,
-    "llano": 0.175,
-    "valle": 0.175,
-    "potencia_p1": 0.1041,
-    "potencia_p2": 0.1041
+    "punta": 0.169,
+    "llano": 0.129,
+    "valle": 0.099,
+    "potencia_p1": 0.093151,
+    "potencia_p2": 0.093151
    },
-   "fecha": "2026-11-30",
-   "url": "https://energyasset.es/tarifa"
+   "fecha": "2026-12-07",
+   "url": "https://www.energyavm.es/luz/formula-fija-3-periodos-luz/"
+  },
+  "cnmc-avm-energia-formula-fija-unica-24horas-asistencia": {
+   "estado": "no_coincide",
+   "faltan": [
+    "punta"
+   ],
+   "precios": {
+    "punta": 0.117,
+    "llano": 0.117,
+    "valle": 0.117,
+    "potencia_p1": 0.093151,
+    "potencia_p2": 0.093151
+   },
+   "fecha": "2026-12-07",
+   "url": "https://www.energyavm.es/luz/formula-fija-24horas-asistencia-luz/"
+  },
+  "cnmc-avm-energia-telefonico-precio-unico": {
+   "estado": "no_coincide",
+   "faltan": [
+    "punta"
+   ],
+   "precios": {
+    "punta": 0.117,
+    "llano": 0.117,
+    "valle": 0.117,
+    "potencia_p1": 0.093151,
+    "potencia_p2": 0.093151
+   },
+   "fecha": "2026-12-07",
+   "url": "https://www.energyavm.es/luz/formula-fija-24-horas-luz/"
+  },
+  "cnmc-avm-energia-formula-fija-3-periodos": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.169,
+    "llano": 0.129,
+    "valle": 0.099,
+    "potencia_p1": 0.093151,
+    "potencia_p2": 0.093151
+   },
+   "fecha": "2026-12-07",
+   "url": "https://www.energyavm.es/luz/formula-fija-3-periodos-luz/"
   },
   "cnmc-energy-asset-tarifa-precio-por-periodo": {
    "estado": "coincide",
@@ -644,8 +647,47 @@
     "potencia_p1": 0.136986,
     "potencia_p2": 0.068493
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://energyasset.es/tarifa"
+  },
+  "cnmc-energy-asset-tarifa-plana-lanzamiento": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.175,
+    "llano": 0.175,
+    "valle": 0.175,
+    "potencia_p1": 0.1041,
+    "potencia_p2": 0.1041
+   },
+   "fecha": "2026-12-07",
+   "url": "https://energyasset.es/tarifa"
+  },
+  "cnmc-mais-enerxia-mais-estable": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.234607,
+    "llano": 0.147188,
+    "valle": 0.109532,
+    "potencia_p1": 0.099,
+    "potencia_p2": 0.099
+   },
+   "fecha": "2026-12-07",
+   "url": "https://maisenerxia.com/luz/mais-estable/"
+  },
+  "cnmc-mais-enerxia-mais-estable-unica": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.149,
+    "llano": 0.149,
+    "valle": 0.149,
+    "potencia_p1": 0.099,
+    "potencia_p2": 0.099
+   },
+   "fecha": "2026-12-07",
+   "url": "https://maisenerxia.com/luz/mais-estable-unica/"
   },
   "cnmc-mais-enerxia-mais-estable-50": {
    "estado": "no_coincide",
@@ -661,55 +703,36 @@
     "potencia_p1": 0.079541,
     "potencia_p2": 0.079541
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://maisenerxia.com/contratar-luz-descuento-scf/"
   },
-  "cnmc-mais-enerxia-mais-estable-unica": {
-   "estado": "no_coincide",
-   "faltan": [
-    "punta"
-   ],
-   "precios": {
-    "punta": 0.113827,
-    "llano": 0.113827,
-    "valle": 0.113827,
-    "potencia_p1": 0.09898,
-    "potencia_p2": 0.09898
-   },
-   "fecha": "2026-11-30",
-   "url": "https://contratar.maisenerxia.com/"
-  },
-  "cnmc-mais-enerxia-mais-estable": {
-   "estado": "no_coincide",
-   "faltan": [
-    "valle",
-    "potencia_p1",
-    "potencia_p2"
-   ],
-   "precios": {
-    "punta": 0.189413,
-    "llano": 0.115374,
-    "valle": 0.084852,
-    "potencia_p1": 0.079541,
-    "potencia_p2": 0.079541
-   },
-   "fecha": "2026-11-30",
-   "url": "https://maisenerxia.com/contratar-luz-scf/"
-  },
-  "cnmc-plenitude-tarifa-facil-plus-36-meses": {
+  "cnmc-plenitude-tarifa-facil-plus-luz": {
    "estado": "coincide",
    "faltan": [],
    "precios": {
-    "punta": 0.089992,
-    "llano": 0.089992,
-    "valle": 0.089992,
+    "punta": 0.176964,
+    "llano": 0.176964,
+    "valle": 0.176964,
     "potencia_p1": 0.112498,
     "potencia_p2": 0.112498
    },
-   "fecha": "2026-11-30",
-   "url": "https://eniplenitude.es/hogar/tarifas-luz/facil-plus-36-meses/"
+   "fecha": "2026-12-07",
+   "url": "https://eniplenitude.es/hogar/tarifas-luz/facil/?power=true&svaluz=false"
   },
-  "cnmc-plenitude-tarifa-facil-plus-36-meses-2": {
+  "cnmc-plenitude-tarifa-facil-plus-luz-2": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.156636,
+    "llano": 0.156636,
+    "valle": 0.156636,
+    "potencia_p1": 0.112498,
+    "potencia_p2": 0.112498
+   },
+   "fecha": "2026-12-07",
+   "url": "https://eniplenitude.es/hogar/tarifas-luz/facil/?svaluz=false"
+  },
+  "cnmc-plenitude-tarifa-facil-plus-36-meses": {
    "estado": "coincide",
    "faltan": [],
    "precios": {
@@ -719,8 +742,36 @@
     "potencia_p1": 0.112498,
     "potencia_p2": 0.112498
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://eniplenitude.es/hogar/tarifas-luz/facil-plus-36-meses/?power=true&svaluz=false"
+  },
+  "cnmc-plenitude-tarifa-facil-plus-36-meses-2": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.089992,
+    "llano": 0.089992,
+    "valle": 0.089992,
+    "potencia_p1": 0.112498,
+    "potencia_p2": 0.112498
+   },
+   "fecha": "2026-12-07",
+   "url": "https://eniplenitude.es/hogar/tarifas-luz/facil-plus-36-meses/"
+  },
+  "cnmc-nordy-tarifa-24-h": {
+   "estado": "no_coincide",
+   "faltan": [
+    "punta"
+   ],
+   "precios": {
+    "punta": 0.119,
+    "llano": 0.119,
+    "valle": 0.119,
+    "potencia_p1": 0.089,
+    "potencia_p2": 0.089
+   },
+   "fecha": "2026-12-07",
+   "url": "https://nordy.es/tarifas"
   },
   "cnmc-nordy-tarifa-fija-3p-nordy": {
    "estado": "no_coincide",
@@ -735,49 +786,8 @@
     "potencia_p1": 0.089,
     "potencia_p2": 0.089
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://nordy.es/tarifas"
-  },
-  "cnmc-nordy-tarifa-24-h": {
-   "estado": "no_coincide",
-   "faltan": [
-    "punta"
-   ],
-   "precios": {
-    "punta": 0.119,
-    "llano": 0.119,
-    "valle": 0.119,
-    "potencia_p1": 0.089,
-    "potencia_p2": 0.089
-   },
-   "fecha": "2026-11-30",
-   "url": "https://nordy.es/tarifas"
-  },
-  "cnmc-estabanell-tarifa-de-luz-24-horas": {
-   "estado": "coincide",
-   "faltan": [],
-   "precios": {
-    "punta": 0.182,
-    "llano": 0.182,
-    "valle": 0.182,
-    "potencia_p1": 0.088,
-    "potencia_p2": 0.029
-   },
-   "fecha": "2026-11-30",
-   "url": "https://estabanell.com/es/energia/sin-horarios/?_gl=1*148aa9k*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAqabXBhBUEiwAw_SQpXo_n9VI-c6be_JahvzO-AycvuXRegs8ZcauU87M-lDTX8qqJUgVVRoCbq4QAvD_BwE&gbraid=0AAAAABptzbT3nG70ba-FHtSBtImCQYL8Z"
-  },
-  "cnmc-estabanell-tarifa-con-discriminacion-horaria": {
-   "estado": "coincide",
-   "faltan": [],
-   "precios": {
-    "punta": 0.243,
-    "llano": 0.174,
-    "valle": 0.148,
-    "potencia_p1": 0.088,
-    "potencia_p2": 0.029
-   },
-   "fecha": "2026-11-30",
-   "url": "https://estabanell.com/es/energia/horarios-ahorro/?_gl=1*1op60j7*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAqabXBhBUEiwAw_SQpXo_n9VI-c6be_JahvzO-AycvuXRegs8ZcauU87M-lDTX8qqJUgVVRoCbq4QAvD_BwE&gbraid=0AAAAABptzbT3nG70ba-FHtSBtImCQYL8Z"
   },
   "cnmc-niba-niba-zen": {
    "estado": "coincide",
@@ -789,7 +799,7 @@
     "potencia_p1": 0.099,
     "potencia_p2": 0.099
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://niba.es/enchufate50"
   },
   "cnmc-papernest-energia-tarifa-24h": {
@@ -805,7 +815,7 @@
     "potencia_p1": 0.142728,
     "potencia_p2": 0.135846
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.papernest.es/papernest-energia-luz/"
   },
   "cnmc-gana-energia-tarifa-24-horas": {
@@ -817,7 +827,7 @@
     "potencia_p1": 0.089434,
     "potencia_p2": 0.089434
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://ganaenergia.com/tarifas-luz/24-horas"
   },
   "cnmc-gana-energia-tarifa-24-horas-2": {
@@ -829,85 +839,15 @@
     "potencia_p1": 0.089434,
     "potencia_p2": 0.089434
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://ganaenergia.com/tarifas-luz/24-horas"
   },
-  "cnmc-contigo-energia-tarifa-luz-horas": {
-   "estado": "no_coincide",
-   "faltan": [
-    "punta",
-    "llano",
-    "valle"
-   ],
-   "precios": {
-    "punta": 0.262571,
-    "llano": 0.16451,
-    "valle": 0.13848,
-    "potencia_p1": 0.084122,
-    "potencia_p2": 0.010207
-   },
-   "fecha": "2026-11-30",
-   "url": "https://contigoenergia.com/tarifas/tarifa-luz-horas/"
-  },
-  "cnmc-contigo-energia-tarifa-luz-horas-2": {
-   "estado": "no_coincide",
-   "faltan": [
-    "punta",
-    "llano"
-   ],
-   "precios": {
-    "punta": 0.322684,
-    "llano": 0.207337,
-    "valle": 0.180604,
-    "potencia_p1": 0.084122,
-    "potencia_p2": 0.010207
-   },
-   "fecha": "2026-11-30",
-   "url": "https://contigoenergia.com/tarifas/tarifa-luz-horas/"
-  },
-  "cnmc-contigo-energia-tarifa-luz-horas-ekoenergia": {
-   "estado": "no_coincide",
-   "faltan": [
-    "punta",
-    "llano",
-    "valle"
-   ],
-   "precios": {
-    "punta": 0.260102,
-    "llano": 0.163676,
-    "valle": 0.13738,
-    "potencia_p1": 0.084122,
-    "potencia_p2": 0.010207
-   },
-   "fecha": "2026-11-30",
-   "url": "https://contigoenergia.com/tarifas/tarifa-luz-horas-ekoenergia/"
-  },
-  "cnmc-imagina-energia-plan-base-noche-y-findes-4-8-mwh": {
-   "estado": "sin_datos",
-   "precios": {
-    "punta": 0.218058,
-    "llano": 0.144237,
-    "valle": 0.10984,
-    "potencia_p1": 0.108533,
-    "potencia_p2": 0.055696
-   },
-   "fecha": "2026-11-30",
-   "url": "https://imaginaenergia.com/plan-base-imagina/"
-  },
-  "cnmc-imagina-energia-plan-base-noche-y-findes": {
-   "estado": "sin_datos",
-   "precios": {
-    "punta": 0.207908,
-    "llano": 0.134087,
-    "valle": 0.09969,
-    "potencia_p1": 0.108533,
-    "potencia_p2": 0.055696
-   },
-   "fecha": "2026-11-30",
-   "url": "https://imaginaenergia.com/plan-base-imagina/"
-  },
   "cnmc-imagina-energia-plan-base-sin-horas": {
-   "estado": "sin_datos",
+   "estado": "no_coincide",
+   "faltan": [
+    "punta",
+    "potencia_p2"
+   ],
    "precios": {
     "punta": 0.139078,
     "llano": 0.139078,
@@ -915,11 +855,14 @@
     "potencia_p1": 0.108533,
     "potencia_p2": 0.055696
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://imaginaenergia.com/plan-base-imagina/"
   },
   "cnmc-imagina-energia-plan-base-sin-horas-4-8-mwh": {
-   "estado": "sin_datos",
+   "estado": "no_coincide",
+   "faltan": [
+    "potencia_p2"
+   ],
    "precios": {
     "punta": 0.149228,
     "llano": 0.149228,
@@ -927,10 +870,44 @@
     "potencia_p1": 0.108533,
     "potencia_p2": 0.055696
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://imaginaenergia.com/plan-base-imagina/"
   },
-  "cnmc-hs-comercializadora-20td-integral": {
+  "cnmc-imagina-energia-plan-base-noche-y-findes-4-8-mwh": {
+   "estado": "no_coincide",
+   "faltan": [
+    "punta",
+    "llano",
+    "valle",
+    "potencia_p2"
+   ],
+   "precios": {
+    "punta": 0.218058,
+    "llano": 0.144237,
+    "valle": 0.10984,
+    "potencia_p1": 0.108533,
+    "potencia_p2": 0.055696
+   },
+   "fecha": "2026-12-07",
+   "url": "https://imaginaenergia.com/plan-base-imagina/"
+  },
+  "cnmc-imagina-energia-plan-base-noche-y-findes": {
+   "estado": "no_coincide",
+   "faltan": [
+    "punta",
+    "potencia_p2"
+   ],
+   "precios": {
+    "punta": 0.207908,
+    "llano": 0.134087,
+    "valle": 0.09969,
+    "potencia_p1": 0.108533,
+    "potencia_p2": 0.055696
+   },
+   "fecha": "2026-12-07",
+   "url": "https://imaginaenergia.com/plan-base-imagina/"
+  },
+  "cnmc-hs-comercializadora-eficiente-20td": {
    "estado": "coincide",
    "faltan": [],
    "precios": {
@@ -940,7 +917,7 @@
     "potencia_p1": 0.084991,
     "potencia_p2": 0.012934
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.hscomercializadora.com/tarifas-precios-periodo-3/hogar#verPrecios"
   },
   "cnmc-hs-comercializadora-eficiente-20td-24-h": {
@@ -955,10 +932,10 @@
     "potencia_p1": 0.084991,
     "potencia_p2": 0.012934
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.hscomercializadora.com/tarifas-precios-periodo-3/hogar#verPrecios"
   },
-  "cnmc-hs-comercializadora-eficiente-20td": {
+  "cnmc-hs-comercializadora-20td-integral": {
    "estado": "coincide",
    "faltan": [],
    "precios": {
@@ -968,7 +945,7 @@
     "potencia_p1": 0.084991,
     "potencia_p2": 0.012934
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.hscomercializadora.com/tarifas-precios-periodo-3/hogar#verPrecios"
   },
   "cnmc-hs-comercializadora-20td-digital": {
@@ -981,8 +958,34 @@
     "potencia_p1": 0.084991,
     "potencia_p2": 0.012934
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.hscomercializadora.com/tarifas-precios-periodo-3/hogar#verPrecios"
+  },
+  "cnmc-peusa-constante-3-periodos": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.237606,
+    "llano": 0.161824,
+    "valle": 0.137438,
+    "potencia_p1": 0.125218,
+    "potencia_p2": 0.086919
+   },
+   "fecha": "2026-12-07",
+   "url": "https://www.peusa.org/tarifas/?lang=es"
+  },
+  "cnmc-peusa-constante": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.170569,
+    "llano": 0.170569,
+    "valle": 0.170569,
+    "potencia_p1": 0.125218,
+    "potencia_p2": 0.086919
+   },
+   "fecha": "2026-12-07",
+   "url": "https://www.peusa.org/tarifas/?lang=es"
   },
   "cnmc-iberdrola-2-0td-plan-online-3-precios-0-10kw": {
    "estado": "sin_datos",
@@ -993,7 +996,7 @@
     "potencia_p1": 0.090411,
     "potencia_p2": 0.030137
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.iberdrola.es/luz/plan-online-tres-periodos"
   },
   "cnmc-iner-energia-la-clasica": {
@@ -1006,37 +1009,7 @@
     "potencia_p1": 0.0889,
     "potencia_p2": 0.0889
    },
-   "fecha": "2026-11-30",
-   "url": "https://inerenergia.es/luz/hogar"
-  },
-  "cnmc-iner-energia-tranquilidad": {
-   "estado": "coincide",
-   "faltan": [],
-   "precios": {
-    "punta": 0.1986,
-    "llano": 0.1986,
-    "valle": 0.1986,
-    "potencia_p1": 0.0889,
-    "potencia_p2": 0.0889
-   },
-   "fecha": "2026-11-30",
-   "url": "https://inerenergia.es/luz/hogar"
-  },
-  "cnmc-iner-energia-solar": {
-   "estado": "no_coincide",
-   "faltan": [
-    "punta",
-    "potencia_p1",
-    "potencia_p2"
-   ],
-   "precios": {
-    "punta": 0.2648,
-    "llano": 0.1893,
-    "valle": 0.1513,
-    "potencia_p1": 0.08826,
-    "potencia_p2": 0.08826
-   },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://inerenergia.es/luz/hogar"
   },
   "cnmc-iner-energia-coche-electrico": {
@@ -1054,7 +1027,37 @@
     "potencia_p1": 0.08826,
     "potencia_p2": 0.08826
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
+   "url": "https://inerenergia.es/luz/hogar"
+  },
+  "cnmc-iner-energia-tranquilidad": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.1986,
+    "llano": 0.1986,
+    "valle": 0.1986,
+    "potencia_p1": 0.0889,
+    "potencia_p2": 0.0889
+   },
+   "fecha": "2026-12-07",
+   "url": "https://inerenergia.es/luz/hogar"
+  },
+  "cnmc-iner-energia-solar": {
+   "estado": "no_coincide",
+   "faltan": [
+    "punta",
+    "potencia_p1",
+    "potencia_p2"
+   ],
+   "precios": {
+    "punta": 0.2648,
+    "llano": 0.1893,
+    "valle": 0.1513,
+    "potencia_p1": 0.08826,
+    "potencia_p2": 0.08826
+   },
+   "fecha": "2026-12-07",
    "url": "https://inerenergia.es/luz/hogar"
   },
   "cnmc-mas-norte-masnorte-loto-2-0td": {
@@ -1066,7 +1069,7 @@
     "potencia_p1": 0.075903,
     "potencia_p2": 0.075903
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.masnorte.es/ofertaeconomicaloto"
   },
   "cnmc-met-energia-precio-fijo-24-h-electricidad": {
@@ -1079,7 +1082,7 @@
     "potencia_p1": 0.11,
     "potencia_p2": 0.11
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://es.met.com/es/customers/power-tariffs/"
   },
   "cnmc-naturgy-plan-fijo-luz-2-0td-trihoraria": {
@@ -1092,21 +1095,8 @@
     "potencia_p1": 0.122973,
     "potencia_p2": 0.043976
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.naturgy.es/negocios_y_autonomos/luz/plan_fijo_luz_DH#precios-y-condiciones"
-  },
-  "cnmc-naturgy-por-uso-luz": {
-   "estado": "coincide",
-   "faltan": [],
-   "precios": {
-    "punta": 0.148,
-    "llano": 0.148,
-    "valle": 0.148,
-    "potencia_p1": 0.12303,
-    "potencia_p2": 0.061562
-   },
-   "fecha": "2026-11-30",
-   "url": "https://www.naturgy.es/hogar/luz/tarifa_por_uso_luz/?origen=comparators7&vn=907008079&utm_source=cnmc&utm_medium=referral&utm_campaign=cnmc"
   },
   "cnmc-naturgy-plan-fijo-luz-24h": {
    "estado": "coincide",
@@ -1118,7 +1108,7 @@
     "potencia_p1": 0.122973,
     "potencia_p2": 0.043976
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.naturgy.es/negocios_y_autonomos/luz/plan_fijo_luz#precios-y-condiciones"
   },
   "cnmc-nexus-energia-luz-eficiente": {
@@ -1131,7 +1121,7 @@
     "potencia_p1": 0.112899,
     "potencia_p2": 0.112899
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.nexusenergia.com/hogar/tarifas-luz/"
   },
   "cnmc-nexus-energia-luz-estable": {
@@ -1144,7 +1134,7 @@
     "potencia_p1": 0.112899,
     "potencia_p2": 0.112899
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.nexusenergia.com/hogar/tarifas-luz/"
   },
   "cnmc-nobe-tarifa-tipo-2-0-td": {
@@ -1157,12 +1147,52 @@
     "potencia_p1": 0.106849,
     "potencia_p2": 0.046575
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://nobe.es/particulares/tarifas-nobe/#tarifas"
+  },
+  "cnmc-numinarion-tarifa-tranquilidad-empresas-24h-2-0td": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.2975,
+    "llano": 0.2292,
+    "valle": 0.2032,
+    "potencia_p1": 0.148827,
+    "potencia_p2": 0.059827
+   },
+   "fecha": "2026-12-07",
+   "url": "https://numinarion.com/ofertas-de-luz/tarifa-tranquilidad-empresas"
+  },
+  "cnmc-numinarion-tarifa-honesta-empresas-2-0td": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.1243,
+    "llano": 0.1243,
+    "valle": 0.1243,
+    "potencia_p1": 0.145,
+    "potencia_p2": 0.073
+   },
+   "fecha": "2026-12-07",
+   "url": "https://numinarion.com/ofertas-de-luz/tarifa-honesta-empresas-2-0td"
+  },
+  "cnmc-numinarion-tarifa-honesta-empresas-premium": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.214,
+    "llano": 0.214,
+    "valle": 0.214,
+    "potencia_p1": 0.145,
+    "potencia_p2": 0.073
+   },
+   "fecha": "2026-12-07",
+   "url": "https://numinarion.com/ofertas-de-luz/tarifa-honesta-empresas-premium"
   },
   "cnmc-octopus-energy-octopus-relax-duo": {
    "estado": "no_coincide",
    "faltan": [
+    "punta",
     "potencia_p1",
     "potencia_p2"
    ],
@@ -1173,78 +1203,40 @@
     "potencia_p1": 0.12,
     "potencia_p2": 0.12
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://octopusenergy.es/precios"
   },
   "cnmc-octopus-energy-octopus-go-vehiculo-electrico": {
    "estado": "no_coincide",
    "faltan": [
-    "punta",
-    "valle",
     "potencia_p1",
     "potencia_p2"
    ],
    "precios": {
-    "punta": 0.372,
-    "llano": 0.372,
-    "valle": 0.129,
+    "punta": 0.382,
+    "llano": 0.382,
+    "valle": 0.139,
     "potencia_p1": 0.12,
     "potencia_p2": 0.1
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://octopusenergy.es/precios/tarifa-ev?"
   },
   "cnmc-octopus-energy-octopus-solar": {
    "estado": "no_coincide",
    "faltan": [
-    "punta",
-    "llano",
-    "valle",
     "potencia_p1",
     "potencia_p2"
    ],
    "precios": {
-    "punta": 0.244,
-    "llano": 0.177,
-    "valle": 0.146,
+    "punta": 0.254,
+    "llano": 0.187,
+    "valle": 0.156,
     "potencia_p1": 0.12,
     "potencia_p2": 0.12
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://octopusenergy.es/precios/tarifa-solar?type=electricity"
-  },
-  "cnmc-octopus-energy-octopus-relax": {
-   "estado": "no_coincide",
-   "faltan": [
-    "potencia_p1",
-    "potencia_p2"
-   ],
-   "precios": {
-    "punta": 0.149,
-    "llano": 0.149,
-    "valle": 0.149,
-    "potencia_p1": 0.12,
-    "potencia_p2": 0.12
-   },
-   "fecha": "2026-11-30",
-   "url": "https://octopusenergy.es/precios"
-  },
-  "cnmc-octopus-energy-octopus-3": {
-   "estado": "no_coincide",
-   "faltan": [
-    "punta",
-    "potencia_p1",
-    "potencia_p2"
-   ],
-   "precios": {
-    "punta": 0.166,
-    "llano": 0.15,
-    "valle": 0.139,
-    "potencia_p1": 0.12,
-    "potencia_p2": 0.12
-   },
-   "fecha": "2026-11-30",
-   "url": "https://octopusenergy.es/precios"
   },
   "cnmc-quantium-lux-hogar-plan-constante-2-0td": {
    "estado": "sin_datos",
@@ -1255,7 +1247,7 @@
     "potencia_p1": 0.07663,
     "potencia_p2": 0.07663
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://quantiumlux.com/energia/"
   },
   "cnmc-qener-2-0-td-fija": {
@@ -1268,7 +1260,7 @@
     "potencia_p1": 0.081918,
     "potencia_p2": 0.081918
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://qener.es/#electricidad"
   },
   "cnmc-repsol-tarifa-sin-horarios-pyme-con-mantenimiento-luz": {
@@ -1281,7 +1273,7 @@
     "potencia_p1": 0.099726,
     "potencia_p2": 0.099726
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.repsol.es/autonomos-y-empresas/soluciones/luz-y-gas/tarifas/luz-plan-ahorro-plus/"
   },
   "cnmc-repsol-tarifa-sin-horarios-pyme": {
@@ -1294,7 +1286,7 @@
     "potencia_p1": 0.099726,
     "potencia_p2": 0.099726
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.repsol.es/autonomos-y-empresas/soluciones/luz-y-gas/tarifas/tarifa-sin-horarios-pyme/#opcion2"
   },
   "cnmc-repsol-tarifa-discriminacion-horaria": {
@@ -1307,7 +1299,7 @@
     "potencia_p1": 0.129863,
     "potencia_p2": 0.069589
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-discriminacion-horaria/#opcion2"
   },
   "cnmc-repsol-tarifa-discriminacion-horaria-con-mantenimiento-luz": {
@@ -1320,7 +1312,7 @@
     "potencia_p1": 0.129863,
     "potencia_p2": 0.069589
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-discriminacion-horaria/#opcion1"
   },
   "cnmc-repsol-tarifa-te-da-mas": {
@@ -1333,7 +1325,7 @@
     "potencia_p1": 0.099726,
     "potencia_p2": 0.099726
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-te-da-mas/?#opcion1"
   },
   "cnmc-repsol-tarifa-te-da-mas-con-mantenimiento-luz": {
@@ -1346,7 +1338,7 @@
     "potencia_p1": 0.099726,
     "potencia_p2": 0.099726
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-te-da-mas/?#opcion2"
   },
   "cnmc-repsol-tarifa-ahorro-renovable": {
@@ -1359,7 +1351,7 @@
     "potencia_p1": 0.099726,
     "potencia_p2": 0.099726
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-ahorro-energia-renovable/#opcion2"
   },
   "cnmc-repsol-tarifa-sin-horarios": {
@@ -1372,7 +1364,7 @@
     "potencia_p1": 0.099726,
     "potencia_p2": 0.099726
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-sin-horarios/#opcion2"
   },
   "cnmc-repsol-tarifa-ahorro-potencia-con-mantenimiento-luz": {
@@ -1385,7 +1377,7 @@
     "potencia_p1": 0.084431,
     "potencia_p2": 0.001987
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-ahorro-potencia/#opcion1"
   },
   "cnmc-repsol-tarifa-ahorro-potencia": {
@@ -1398,7 +1390,7 @@
     "potencia_p1": 0.084431,
     "potencia_p2": 0.001987
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-ahorro-potencia/#opcion2"
   },
   "cnmc-repsol-tarifa-ahorro-renovable-con-mantenimiento-luz": {
@@ -1411,7 +1403,7 @@
     "potencia_p1": 0.099726,
     "potencia_p2": 0.099726
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-ahorro-energia-renovable/#opcion1"
   },
   "cnmc-repsol-tarifa-sin-horarios-con-mantenimiento-luz": {
@@ -1426,7 +1418,7 @@
     "potencia_p1": 0.099726,
     "potencia_p2": 0.099726
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-sin-horarios/#opcion1"
   },
   "cnmc-repsol-tarifa-tranquilisima-con-mantenimiento-luz": {
@@ -1439,7 +1431,7 @@
     "potencia_p1": 0.091507,
     "potencia_p2": 0.091507
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.repsol.es/particulares/hogar/luz-y-gas/tarifas/tarifa-tranquilisima/"
   },
   "cnmc-electrica-de-alginet-tarifa-estable-3-periodos": {
@@ -1452,7 +1444,7 @@
     "potencia_p1": 0.10193,
     "potencia_p2": 0.030755
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.electricadealginet.com/tarifas-20td/"
   },
   "cnmc-electrica-de-alginet-tarifa-estable-24h": {
@@ -1465,7 +1457,7 @@
     "potencia_p1": 0.074795,
     "potencia_p2": 0.074795
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.electricadealginet.com/tarifas-20td/"
   },
   "cnmc-energia-el-corte-ingles-beneficiate": {
@@ -1483,7 +1475,7 @@
     "potencia_p1": 0.113216,
     "potencia_p2": 0.073323
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.energiaelcorteingles.es/tarifa-beneficiate/"
   },
   "cnmc-barcelona-energia-tarifa-fija-clasica-2-0td": {
@@ -1495,34 +1487,8 @@
     "potencia_p1": 0.075903,
     "potencia_p2": 0.001987
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.barcelonaenergia.cat/es/tarifa-fija-clasica"
-  },
-  "cnmc-urus-energy-urus-3p": {
-   "estado": "coincide",
-   "faltan": [],
-   "precios": {
-    "punta": 0.174,
-    "llano": 0.142,
-    "valle": 0.096,
-    "potencia_p1": 0.109,
-    "potencia_p2": 0.093
-   },
-   "fecha": "2026-11-30",
-   "url": "https://www.urusenergy.com/energiainteligente"
-  },
-  "cnmc-urus-energy-urus-24h": {
-   "estado": "coincide",
-   "faltan": [],
-   "precios": {
-    "punta": 0.1169,
-    "llano": 0.1169,
-    "valle": 0.1169,
-    "potencia_p1": 0.093,
-    "potencia_p2": 0.109
-   },
-   "fecha": "2026-11-30",
-   "url": "https://www.urusenergy.com/energiainteligente"
   },
   "cnmc-wekiwi-lorenzo": {
    "estado": "sin_datos",
@@ -1533,7 +1499,7 @@
     "potencia_p1": 0.1108,
     "potencia_p2": 0.0661
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://wekiwi.es/presentacion-tarifa-lorenzo/"
   },
   "cnmc-wekiwi-carolina": {
@@ -1551,7 +1517,7 @@
     "potencia_p1": 0.1108,
     "potencia_p2": 0.0661
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://wekiwi.es/presentacion-tarifa-carolina/"
   },
   "cnmc-wekiwi-maricalmen": {
@@ -1567,7 +1533,7 @@
     "potencia_p1": 0.1108,
     "potencia_p2": 0.0661
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://wekiwi.es/presentacion-tarifa-mari-calmen/"
   },
   "cnmc-chc-energia-plan-ilumina-duo-promo": {
@@ -1582,7 +1548,7 @@
     "potencia_p1": 0.078144,
     "potencia_p2": 0.059938
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://chcenergia.es/luz/plan-ilumina-duo-promo"
   },
   "cnmc-visalia-visalia-luz-fijo-empieza-sin-pagar": {
@@ -1599,8 +1565,24 @@
     "potencia_p1": 0.093151,
     "potencia_p2": 0.093151
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://visalia.es/luz/tarifas-flash/"
+  },
+  "cnmc-energia-nufri-energia-nufri-universal-sin-horarios": {
+   "estado": "no_coincide",
+   "faltan": [
+    "potencia_p1",
+    "potencia_p2"
+   ],
+   "precios": {
+    "punta": 0.237742,
+    "llano": 0.237742,
+    "valle": 0.237742,
+    "potencia_p1": 0.08373,
+    "potencia_p2": 0.009815
+   },
+   "fecha": "2026-12-07",
+   "url": "https://www.energianufri.com/es/tarifas-luz"
   },
   "cnmc-energia-nufri-energia-nufri-universal-con-horarios": {
    "estado": "no_coincide",
@@ -1617,23 +1599,23 @@
     "potencia_p1": 0.08373,
     "potencia_p2": 0.009815
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.energianufri.com/es/tarifas-luz"
   },
-  "cnmc-energia-nufri-energia-nufri-universal-sin-horarios": {
+  "cnmc-energia-nufri-energia-nufri-sin-horarios": {
    "estado": "no_coincide",
    "faltan": [
     "potencia_p1",
     "potencia_p2"
    ],
    "precios": {
-    "punta": 0.237742,
-    "llano": 0.237742,
-    "valle": 0.237742,
-    "potencia_p1": 0.08373,
-    "potencia_p2": 0.009815
+    "punta": 0.191699,
+    "llano": 0.191699,
+    "valle": 0.191699,
+    "potencia_p1": 0.088231,
+    "potencia_p2": 0.088289
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.energianufri.com/es/tarifas-luz"
   },
   "cnmc-energia-nufri-energia-nufri-con-horarios": {
@@ -1651,85 +1633,109 @@
     "potencia_p1": 0.088231,
     "potencia_p2": 0.088289
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.energianufri.com/es/tarifas-luz"
   },
-  "cnmc-energia-nufri-energia-nufri-sin-horarios": {
-   "estado": "no_coincide",
-   "faltan": [
-    "potencia_p1",
-    "potencia_p2"
-   ],
-   "precios": {
-    "punta": 0.191699,
-    "llano": 0.191699,
-    "valle": 0.191699,
-    "potencia_p1": 0.088231,
-    "potencia_p2": 0.088289
-   },
-   "fecha": "2026-11-30",
-   "url": "https://www.energianufri.com/es/tarifas-luz"
-  },
-  "cnmc-avm-energia-telefonico-precio-noche-y-findes": {
-   "estado": "no_coincide",
-   "faltan": [
-    "potencia_p1",
-    "potencia_p2"
-   ],
-   "precios": {
-    "punta": 0.1999,
-    "llano": 0.1999,
-    "valle": 0.129,
-    "potencia_p1": 0.102252,
-    "potencia_p2": 0.05114
-   },
-   "fecha": "2026-11-30",
-   "url": "https://www.energyavm.es/luz/formula-fija-noche-y-findes/"
-  },
-  "cnmc-avm-energia-formula-fija-noche-y-findes": {
-   "estado": "no_coincide",
-   "faltan": [
-    "punta",
-    "potencia_p1",
-    "potencia_p2"
-   ],
-   "precios": {
-    "punta": 0.169915,
-    "llano": 0.169915,
-    "valle": 0.10965,
-    "potencia_p1": 0.102252,
-    "potencia_p2": 0.05114
-   },
-   "fecha": "2026-11-30",
-   "url": "https://www.energyavm.es/luz/formula-fija-noche-y-findes/"
-  },
-  "cnmc-fenie-energia-fijo-3-periodos-2-0td": {
+  "cnmc-fenie-energia-fijo-energetico-1p-2-0td": {
    "estado": "coincide",
    "faltan": [],
    "precios": {
-    "punta": 0.295984,
-    "llano": 0.215616,
-    "valle": 0.189322,
-    "potencia_p1": 0.075903,
-    "potencia_p2": 0.001987
+    "punta": 0.154926,
+    "llano": 0.154926,
+    "valle": 0.154926,
+    "potencia_p1": 0.113699,
+    "potencia_p2": 0.113699
    },
-   "fecha": "2026-11-30",
-   "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz/fijo-3-periodos"
+   "fecha": "2026-12-07",
+   "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz/fijo-energetico-1p"
   },
   "cnmc-fenie-energia-fijo-energetico-3p-2-0td": {
    "estado": "coincide",
    "faltan": [],
    "precios": {
-    "punta": 0.214884,
-    "llano": 0.133616,
-    "valle": 0.107322,
+    "punta": 0.224884,
+    "llano": 0.143616,
+    "valle": 0.117322,
     "potencia_p1": 0.113699,
     "potencia_p2": 0.113699
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz/fijo-energetico-3p"
   },
+  "cnmc-fenie-energia-fijo-uniprecio-2-0td": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.236926,
+    "llano": 0.236926,
+    "valle": 0.236926,
+    "potencia_p1": 0.075903,
+    "potencia_p2": 0.001987
+   },
+   "fecha": "2026-12-07",
+   "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz/fijo-uniprecio"
+  },
+  "cnmc-fenie-energia-fijo-3-periodos-2-0td": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.306984,
+    "llano": 0.225616,
+    "valle": 0.199322,
+    "potencia_p1": 0.075903,
+    "potencia_p2": 0.001987
+   },
+   "fecha": "2026-12-07",
+   "url": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz/fijo-3-periodos"
+  },
+  "cnmc-contigo-energia-tarifa-luz-horas-ekoenergia": {
+   "estado": "no_coincide",
+   "faltan": [
+    "punta",
+    "llano",
+    "valle"
+   ],
+   "precios": {
+    "punta": 0.260102,
+    "llano": 0.163676,
+    "valle": 0.13738,
+    "potencia_p1": 0.084122,
+    "potencia_p2": 0.010207
+   },
+   "fecha": "2026-12-07",
+   "url": "https://contigoenergia.com/tarifas/tarifa-luz-horas-ekoenergia/"
+  },
   "cnmc-contigo-energia-tarifa-facil": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.1499,
+    "llano": 0.1499,
+    "valle": 0.1499,
+    "potencia_p1": 0.077301,
+    "potencia_p2": 0.077301
+   },
+   "fecha": "2026-12-07",
+   "url": "https://contigoenergia.com/tarifas/tarifa-de-luz-facil/"
+  },
+  "cnmc-contigo-energia-tarifa-luz-horas": {
+   "estado": "no_coincide",
+   "faltan": [
+    "punta",
+    "llano",
+    "valle"
+   ],
+   "precios": {
+    "punta": 0.262571,
+    "llano": 0.16451,
+    "valle": 0.13848,
+    "potencia_p1": 0.084122,
+    "potencia_p2": 0.010207
+   },
+   "fecha": "2026-12-07",
+   "url": "https://contigoenergia.com/tarifas/tarifa-luz-horas/"
+  },
+  "cnmc-contigo-energia-tarifa-facil-2": {
    "estado": "no_coincide",
    "faltan": [
     "punta",
@@ -1743,20 +1749,89 @@
     "potencia_p1": 0.063603,
     "potencia_p2": 0.063603
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://contigoenergia.com/tarifas/tarifa-de-luz-facil/"
   },
-  "cnmc-contigo-energia-tarifa-facil-2": {
+  "cnmc-contigo-energia-tarifa-luz-horas-2": {
+   "estado": "no_coincide",
+   "faltan": [
+    "punta",
+    "llano",
+    "valle"
+   ],
+   "precios": {
+    "punta": 0.322684,
+    "llano": 0.207337,
+    "valle": 0.180604,
+    "potencia_p1": 0.084122,
+    "potencia_p2": 0.010207
+   },
+   "fecha": "2026-12-07",
+   "url": "https://contigoenergia.com/tarifas/tarifa-luz-horas/"
+  },
+  "cnmc-numinarion-tarifa-honesta-premium": {
    "estado": "coincide",
    "faltan": [],
    "precios": {
-    "punta": 0.1499,
-    "llano": 0.1499,
-    "valle": 0.1499,
-    "potencia_p1": 0.077301,
-    "potencia_p2": 0.077301
+    "punta": 0.1775,
+    "llano": 0.1775,
+    "valle": 0.1775,
+    "potencia_p1": 0.2247,
+    "potencia_p2": 0.1427
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
+   "url": "https://numinarion.com/ofertas-de-luz/tarifa-honesta-premium"
+  },
+  "cnmc-numinarion-tarifa-tranquilidad": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.3225,
+    "llano": 0.3225,
+    "valle": 0.3225,
+    "potencia_p1": 0.1471,
+    "potencia_p2": 0.0184
+   },
+   "fecha": "2026-12-07",
+   "url": "https://numinarion.com/ofertas-de-luz/tarifa-tranquilidad"
+  },
+  "cnmc-numinarion-tarifa-honesta": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.129,
+    "llano": 0.129,
+    "valle": 0.129,
+    "potencia_p1": 0.2047,
+    "potencia_p2": 0.1307
+   },
+   "fecha": "2026-12-07",
+   "url": "https://numinarion.com/ofertas-de-luz/tarifa-honesta"
+  },
+  "cnmc-numinarion-tarifa-honesta-premium-plus": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.1032,
+    "llano": 0.1032,
+    "valle": 0.1032,
+    "potencia_p1": 0.095,
+    "potencia_p2": 0.095
+   },
+   "fecha": "2026-12-07",
+   "url": "https://numinarion.com/ofertas-de-luz/tarifa-honesta-premium-plus"
+  },
+  "cnmc-contigo-energia-tarifa-facil-3": {
+   "estado": "coincide",
+   "faltan": [],
+   "precios": {
+    "punta": 0.1675,
+    "llano": 0.1675,
+    "valle": 0.1675,
+    "potencia_p1": 0.082781,
+    "potencia_p2": 0.082781
+   },
+   "fecha": "2026-12-07",
    "url": "https://contigoenergia.com/tarifas/tarifa-de-luz-facil/"
   },
   "cnmc-repsol-tarifa-plan-ahorro-plus-con-mantenimiento-luz": {
@@ -1772,7 +1847,7 @@
     "potencia_p1": 0.068219,
     "potencia_p2": 0.068219
    },
-   "fecha": "2026-11-30",
+   "fecha": "2026-12-07",
    "url": "https://www.repsol.es/autonomos-y-empresas/soluciones/luz-y-gas/tarifas/luz-plan-ahorro-plus/"
   }
  }
