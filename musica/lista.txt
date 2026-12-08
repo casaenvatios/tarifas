@@ -1,0 +1,12 @@
+# archivo  inicios en segundos dentro del trozo de 40 s (origen en origen.txt)
+c01.m4a  0,10,20,30
+c02.m4a  0,10,20,30
+c03.m4a  0,10,20,30
+c04.m4a  0,10,20,30
+c05.m4a  0,10,20,30
+c06.m4a  0,10,20,30
+c07.m4a  0,10,20,30
+c08.m4a  0,10,20,30
+c09.m4a  0,10,20,30
+c10.m4a  0,10,20,30
+c11.m4a  0,10,20,30

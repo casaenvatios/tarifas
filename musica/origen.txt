@@ -1,0 +1,12 @@
+Trozos de 40 s de canciones de Pixabay Music (licencia Pixabay, sin atribución obligatoria).
+c01.m4a  <-  alex-morgan-joyful-happy-upbeat-background-music-587376.mp3 desde 0 s de 40 s
+c02.m4a  <-  caldena-upbeat-summer-617557.mp3 desde 22 s de 144 s
+c03.m4a  <-  delosound-upbeat-summer-background-music-368292.mp3 desde 121 s de 170 s
+c04.m4a  <-  echoes_of_lumen-upbeat-music-happy-commercial-586975.mp3 desde 10 s de 52 s
+c05.m4a  <-  gr0za-upbeat-upbeat-music-610413.mp3 desde 64 s de 130 s
+c06.m4a  <-  ikoliks_aj-upbeat-summer-travel-music-346335.mp3 desde 55 s de 112 s
+c07.m4a  <-  prettyjohn1-upbeat-513865.mp3 desde 12 s de 76 s
+c08.m4a  <-  sub_clair-upbeat-640504.mp3 desde 93 s de 138 s
+c09.m4a  <-  the_mountain-upbeat-564418.mp3 desde 3 s de 147 s
+c10.m4a  <-  verclub_music-upbeat-upbeat-music-550939.mp3 desde 71 s de 119 s
+c11.m4a  <-  viacheslavstarostin-upbeat-upbeat-music-627648.mp3 desde 176 s de 220 s
