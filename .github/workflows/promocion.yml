@@ -1,0 +1,63 @@
+name: Material del post diario (precio de la luz para Instagram y TikTok)
+
+# Genera la historia de Instagram (vídeo con música) y la imagen y el texto del post de TikTok del
+# precio de la luz de mañana, y los deja en la rama «promo» con un meta.json. No usa ninguna IA.
+# Después, una rutina corta de Claude lee meta.json y lo programa en Metricool (esa cuenta no tiene
+# API). No hace falta ningún secreto.
+
+on:
+  schedule:
+    # Red Eléctrica publica el día siguiente hacia las 20:15 (hora de Madrid). Varias pasadas
+    # porque GitHub lanza las tareas con retraso; si ya está hecho o aún no hay precios, la pasada
+    # termina sin hacer nada.
+    - cron: '25 18,19,20 * * *'
+    - cron: '55 18,19,20 * * *'
+  workflow_dispatch:
+    inputs:
+      dia:
+        description: 'Día a preparar (AAAA-MM-DD). Vacío = mañana.'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: promocion
+
+jobs:
+  promocion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      DIA: ${{ inputs.dia }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instalar fuentes, ffmpeg y Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-inter ffmpeg
+          pip install --quiet pillow
+
+      - name: Generar imagen, vídeo y textos
+        id: gen
+        run: |
+          ARGS=""
+          if [ -n "$DIA" ]; then ARGS="--dia $DIA --forzar"; fi
+          python promocion_diaria.py --salida out $ARGS
+
+      - name: Publicar el material en la rama promo
+        if: steps.gen.outputs.hay == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd out
+          git init -q -b promo
+          git config user.name "casaenvatios-bot"
+          git config user.email "casa.en.vatios@gmail.com"
+          git add -A
+          git commit -q -m "Material del post diario"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" promo
