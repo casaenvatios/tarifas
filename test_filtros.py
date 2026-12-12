@@ -59,6 +59,71 @@ def test_numeros_y_busqueda():
     assert v.comprobar(oferta_bien, [1.0, 2.0], imp)['estado'] == 'sin_datos'
 
 
+def test_textos_y_webs_mal_escritos_no_paran_nada():
+    # Límites de consumo que antes lanzaban ValueError u OverflowError.
+    for texto in ('Para consumos anuales inferiores a 1.500,5 MWh', 'consumo anual superior a 1,000,000 kWh',
+                  'consumos anuales inferiores a ., kWh', 'consumos entre ' + '9' * 400 + ' y 5 MWh'):
+        minimo, maximo = a.limites_consumo({'descripcion': texto})
+        assert minimo is None or (minimo >= 0 and minimo < 1e8), (texto, minimo)
+        assert maximo is None or (maximo >= 0 and maximo < 1e8), (texto, maximo)
+    assert a.limites_consumo({'descripcion': 'consumos anuales inferiores a 5.000 kWh'}) == (None, 5000)
+    # URL que hacen fallar a urlparse.
+    for url in ('https://[tarifa.ejemplo.es/', 'https://tarifa℁.es/', 'https://[::zz]/'):
+        assert a.dominio(url) == ''
+        assert a.compania({'webOferta': url, 'nombreMarca': 'Marca'}) == 'Marca'
+        assert a._es_pdf(url)
+
+
+def test_paginas_lentas_o_trampa():
+    import http.server
+    import threading
+    import time
+
+    # con_limite: una función colgada devuelve el valor por defecto a tiempo.
+    t = time.monotonic()
+    assert a.con_limite(time.sleep, (30,), segundos=1, por_defecto='dudoso') == 'dudoso'
+    assert time.monotonic() - t < 3
+
+    # Un servidor que manda la página a gotas: la descarga se corta en el límite total.
+    class Gotas(http.server.BaseHTTPRequestHandler):
+        def do_GET(self):  # noqa: N802
+            self.send_response(200)
+            self.send_header('Content-Type', 'text/html')
+            self.end_headers()
+            try:
+                for _ in range(100):
+                    self.wfile.write(b'x')
+                    self.wfile.flush()
+                    time.sleep(0.3)
+            except OSError:
+                pass
+
+        def log_message(self, *args):
+            pass
+
+    servidor = http.server.ThreadingHTTPServer(('127.0.0.1', 0), Gotas)
+    servidor.daemon_threads = True
+    threading.Thread(target=servidor.serve_forever, daemon=True).start()
+    url = f'http://127.0.0.1:{servidor.server_address[1]}/'
+    t = time.monotonic()
+    try:
+        v.descargar(url, timeout=5, limite=2)
+        raise AssertionError('tenía que cortarse')
+    except TimeoutError:
+        pass
+    assert time.monotonic() - t < 5
+    servidor.shutdown()
+
+    # HTML trampa (miles de "<" sin cerrar): se lee en un momento.
+    t = time.monotonic()
+    v.texto_de_html('<' * 2_000_000)
+    v.texto_de_html('<script>' * 200_000)
+    assert time.monotonic() - t < 10, time.monotonic() - t
+    # Y sigue sacando el texto visible, sin scripts ni estilos.
+    texto = v.texto_de_html('<p>Valle 0,093 &euro;</p><script>var x = 0.5;</script><style>a{}</style><b>Punta 0,2</b>')
+    assert '0,093 €' in texto and 'Punta 0,2' in texto and '0.5' not in texto
+
+
 if __name__ == '__main__':
     for nombre, f in list(globals().items()):
         if nombre.startswith('test_'):

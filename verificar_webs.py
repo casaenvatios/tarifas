@@ -21,12 +21,14 @@ JavaScript se abren con un navegador; si no, solo con una descarga normal.
 
 import argparse
 import datetime as dt
-import html
 import json
 import re
 import sys
+import threading
+import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from html.parser import HTMLParser
 
 CABECERAS = {
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36',
@@ -36,18 +38,76 @@ CAMPOS_ENERGIA = ('punta', 'llano', 'valle')
 CAMPOS_POTENCIA = ('potencia_p1', 'potencia_p2')
 
 
-def descargar(url, timeout=25):
+MAX_BYTES = 4_000_000
+SEGUNDOS_POR_WEB = 60
+
+
+def descargar(url, timeout=25, limite=SEGUNDOS_POR_WEB):
+    """La página como texto. [timeout] es por cada lectura; [limite], para la descarga
+    entera: un servidor que manda la página a gotas no puede colgar la tarea."""
+    fin = time.monotonic() + limite
     req = urllib.request.Request(url, headers=CABECERAS)
+    partes, total = [], 0
     with urllib.request.urlopen(req, timeout=timeout) as r:
-        datos = r.read(4_000_000)
         juego = r.headers.get_content_charset() or 'utf-8'
-    return datos.decode(juego, errors='replace')
+        while total < MAX_BYTES:
+            if time.monotonic() > fin:
+                raise TimeoutError(f'{url}: más de {limite} s descargando')
+            trozo = r.read1(min(65536, MAX_BYTES - total))
+            if not trozo:
+                break
+            partes.append(trozo)
+            total += len(trozo)
+    return b''.join(partes).decode(juego, errors='replace')
+
+
+def con_limite(funcion, args=(), segundos=SEGUNDOS_POR_WEB, por_defecto=None):
+    """Llama a [funcion] esperando como mucho [segundos] en total (también si se queda
+    colgada antes de empezar a leer). El hilo es "daemon": no impide terminar."""
+    resultado = [por_defecto]
+
+    def tarea():
+        try:
+            resultado[0] = funcion(*args)
+        except Exception:  # noqa: BLE001
+            pass
+
+    hilo = threading.Thread(target=tarea, daemon=True)
+    hilo.start()
+    hilo.join(segundos)
+    return resultado[0]
+
+
+class _Texto(HTMLParser):
+    """Saca el texto visible de una página, sin scripts ni estilos. Un analizador de HTML
+    va en tiempo lineal; las expresiones regulares de antes podían tardar horas con una
+    página preparada para ello (miles de "<" sin cerrar)."""
+
+    OCULTAS = {'script', 'style', 'noscript'}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.trozos = []
+        self.dentro = 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.OCULTAS:
+            self.dentro += 1
+
+    def handle_endtag(self, tag):
+        if tag in self.OCULTAS and self.dentro:
+            self.dentro -= 1
+
+    def handle_data(self, data):
+        if not self.dentro:
+            self.trozos.append(data)
 
 
 def texto_de_html(h):
-    h = re.sub(r'(?is)<(script|style|noscript)[^>]*>.*?</\1>', ' ', h)
-    h = re.sub(r'(?s)<[^>]+>', ' ', h)
-    return html.unescape(h)
+    p = _Texto()
+    p.feed(h)
+    p.close()
+    return ' '.join(p.trozos)
 
 
 def numeros(texto):
@@ -88,17 +148,16 @@ def aparece(valor, nums, tipo, impuestos):
 
 
 def leer_pagina(url, navegador):
-    try:
-        nums = numeros(texto_de_html(descargar(url)))
-    except Exception:  # noqa: BLE001
-        nums = []
+    # Como mucho SEGUNDOS_POR_WEB en total, también leer el texto (una página de 4 MB).
+    nums = con_limite(lambda: numeros(texto_de_html(descargar(url))), por_defecto=[])
     if enseña_precios(nums) or navegador is None:
         return nums
     # Puede que la página pinte los precios con JavaScript: se abre con el navegador.
     try:
         pagina = navegador.new_page()
+        pagina.set_default_timeout(45000)
         pagina.goto(url, timeout=45000, wait_until='networkidle')
-        texto = pagina.inner_text('body')
+        texto = pagina.inner_text('body')[:MAX_BYTES]
         pagina.close()
         return numeros(texto)
     except Exception:  # noqa: BLE001
@@ -149,10 +208,17 @@ def main():
         except ImportError:
             sync_playwright = None
         if sync_playwright:
+            # Estas webs las controla cada comercializadora: el navegador se abre sin nada
+            # de la tarea (el workflow ya no deja la clave de GitHub en la carpeta), y cada
+            # página en un contexto nuevo, sin compartir cookies ni almacenamiento.
             with sync_playwright() as p:
                 nav = p.chromium.launch()
                 for u in pendientes:
-                    paginas[u] = leer_pagina(u, nav)
+                    ctx = nav.new_context(java_script_enabled=True, accept_downloads=False)
+                    try:
+                        paginas[u] = leer_pagina(u, ctx)
+                    finally:
+                        ctx.close()
                 nav.close()
 
     resultado = {}

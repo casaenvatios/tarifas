@@ -16,6 +16,8 @@ permissions:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
+    # Si una web tarda demasiado, mejor cortar que esperar las 6 horas por defecto.
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

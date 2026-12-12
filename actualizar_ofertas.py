@@ -23,7 +23,9 @@ import json
 import re
 import socket
 import ssl
+import math
 import sys
+import threading
 import unicodedata
 import urllib.parse
 import urllib.request
@@ -58,7 +60,31 @@ PENINSULA = {'0****', '1****', '2****', '4****'}
 
 
 def dominio(url):
-    return urllib.parse.urlparse(url or '').netloc.lower().removeprefix('www.')
+    # urlparse lanza ValueError con algunas URL mal escritas ("https://[web.es/"): una
+    # oferta con la web mal puesta no puede parar todo el proceso.
+    try:
+        return urllib.parse.urlparse(url or '').netloc.lower().removeprefix('www.')
+    except ValueError:
+        return ''
+
+
+def con_limite(funcion, args=(), segundos=60, por_defecto=None):
+    """Llama a [funcion] y espera como mucho [segundos] en total. El timeout de urllib es
+    por cada lectura del socket, no por la petición entera: un servidor que manda un byte
+    cada pocos segundos colgaría la tarea horas. Se ejecuta en un hilo "daemon", así que si
+    se queda colgado no impide que el programa termine."""
+    resultado = [por_defecto]
+
+    def tarea():
+        try:
+            resultado[0] = funcion(*args)
+        except Exception:  # noqa: BLE001
+            pass
+
+    hilo = threading.Thread(target=tarea, daemon=True)
+    hilo.start()
+    hilo.join(segundos)
+    return resultado[0]
 
 
 def compania(oferta):
@@ -130,8 +156,15 @@ def cuota_bateria(o):
 
 
 def _kwh(numero, unidad):
-    v = float(numero.replace('.', '').replace(',', '.')) if unidad.lower() == 'k' else float(numero.replace(',', '.'))
-    return v if unidad.lower() == 'k' else v * 1000
+    """kWh de un número escrito por la comercializadora, o None si no se entiende
+    ("1.500,5 MWh", "1,000,000 kWh", ".", cientos de cifras...)."""
+    try:
+        v = float(numero.replace('.', '').replace(',', '.')) if unidad.lower() == 'k' else float(numero.replace(',', '.'))
+    except ValueError:
+        return None
+    v = v if unidad.lower() == 'k' else v * 1000
+    # Un límite de consumo de una casa: ni infinito ni absurdo.
+    return v if math.isfinite(v) and 0 <= v <= 1e7 else None
 
 
 def limites_consumo(oferta):
@@ -542,17 +575,30 @@ def estado_enlace(url):
     return 'dudoso'
 
 
+def _es_pdf(url):
+    """Si la URL es de un PDF. Una URL que no se puede leer cuenta como sí (no se usa)."""
+    try:
+        return urllib.parse.urlparse(url).path.lower().endswith('.pdf')
+    except ValueError:
+        return True
+
+
 def arreglar_enlaces(ofertas, alternativas):
     """Cambia los enlaces rotos por el primero que funcione: sin "www.", la página de
     particulares, la web de otra oferta de la misma compañía o su portada. Nunca un PDF."""
     unicos = sorted({o['fuente'] for o in ofertas})
+
+    def comprobar_enlace(url):
+        # Como mucho 60 s por web en total: una que responde a gotas cuenta como "dudoso".
+        return con_limite(estado_enlace, (url,), segundos=60, por_defecto='dudoso')
+
     with ThreadPoolExecutor(max_workers=8) as ex:
-        estados = dict(zip(unicos, ex.map(estado_enlace, unicos)))
+        estados = dict(zip(unicos, ex.map(comprobar_enlace, unicos)))
     cache = dict(estados)
 
     def vivo(url):
         if url not in cache:
-            cache[url] = estado_enlace(url)
+            cache[url] = comprobar_enlace(url)
         return cache[url] == 'vivo'
 
     # Webs que funcionan de cada compañía, para usarlas si una de sus ofertas tiene la suya rota.
@@ -566,7 +612,10 @@ def arreglar_enlaces(ofertas, alternativas):
         url = o['fuente']
         if estados.get(url) != 'roto':
             continue
-        p = urllib.parse.urlparse(url)
+        try:
+            p = urllib.parse.urlparse(url)
+        except ValueError:
+            continue  # web mal escrita: no se puede arreglar a partir de ella
         dom = p.netloc.removeprefix('www.')
         candidatos = []
         if p.netloc.startswith('www.'):
@@ -574,7 +623,7 @@ def arreglar_enlaces(ofertas, alternativas):
         candidatos += [u for u in alternativas.get(o['id'], []) if u and u != url]
         candidatos += buenas.get(dom, [])
         candidatos += [f'https://{dom}/', f'https://www.{dom}/']
-        candidatos = [c for c in candidatos if not urllib.parse.urlparse(c).path.lower().endswith('.pdf')]
+        candidatos = [c for c in candidatos if not _es_pdf(c)]
         nuevo = next((c for c in candidatos if vivo(c)), None)
         # Si solo queda una página general de la compañía (no la de esta oferta),
         # la oferta no se encuentra en su web: la app lo avisa y no la recomienda la primera.
@@ -632,9 +681,17 @@ def main():
     ]
     horarias = []
     for o in crudas:
-        conv, motivo = convertir(o, hoy)
+        # Los textos y webs los escribe cada comercializadora: si uno hace fallar la
+        # conversión, se descarta esa oferta y se sigue con las demás.
+        try:
+            conv, motivo = convertir(o, hoy)
+            hor, motivo_h = convertir_horaria(o, hoy) if not conv else (None, None)
+        except Exception as e:  # noqa: BLE001
+            print(f'Oferta descartada por un error al leerla ({type(e).__name__}): '
+                  f'{o.get("nombreOferta")!r}', file=sys.stderr)
+            descartes['error al leerla'] = descartes.get('error al leerla', 0) + 1
+            continue
         if not conv:
-            hor, motivo_h = convertir_horaria(o, hoy)
             if hor:
                 if hor['id'] not in ids:
                     ids.add(hor['id'])
@@ -645,7 +702,12 @@ def main():
                 motivo = motivo_h
             descartes[motivo] = descartes.get(motivo, 0) + 1
             continue
-        conv, aviso = corregir(conv, correcciones, hoy)
+        try:
+            conv, aviso = corregir(conv, correcciones, hoy)
+        except Exception as e:  # noqa: BLE001
+            print(f'Oferta descartada por un error al corregirla ({type(e).__name__}): {conv["id"]}', file=sys.stderr)
+            descartes['error al leerla'] = descartes.get('error al leerla', 0) + 1
+            continue
         if aviso:
             print(aviso, file=sys.stderr)
         elif conv['id'] in correcciones:

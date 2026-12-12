@@ -3,6 +3,11 @@ name: Comprobar las ofertas en su web
 # Una vez por semana abre la web de cada oferta y mira si aparecen sus precios
 # (verificar_webs.py). El resultado (verificaciones.json) lo usa actualizar_ofertas.py
 # cada día: solo las ofertas confirmadas se pueden recomendar en la app.
+#
+# Seguridad: las webs las controla cada comercializadora y algunas se abren con un
+# navegador. Por eso la comprobación va en un trabajo SIN permiso de escritura y sin la
+# clave de GitHub en la carpeta; solo el trabajo de publicar (que no abre ninguna web)
+# puede subir el resultado.
 on:
   schedule:
     # Lunes a las 3:00 UTC, antes de la actualización de las 5:00.
@@ -10,23 +15,51 @@ on:
   workflow_dispatch: {}
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   verificar:
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    permissions:
+      contents: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Instalar un navegador para las webs que necesitan JavaScript
+        # Sin versión fija: cada semana el Chromium más reciente, con sus parches de seguridad.
         run: |
-          pip install playwright==1.48.0
+          pip install --upgrade playwright
           python -m playwright install --with-deps chromium
       - name: Comprobar las webs
         run: python verificar_webs.py --reglas reglas.json --salida verificaciones.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verificaciones
+          path: verificaciones.json
+          retention-days: 7
+
+  publicar:
+    needs: verificar
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: verificaciones
+          path: resultado
+      - name: Comprobar que el resultado es un JSON de verificaciones
+        # Solo se publica si tiene la forma esperada: el trabajo anterior abrió webs ajenas.
+        run: |
+          python -c "import json,sys; d=json.load(open('resultado/verificaciones.json',encoding='utf-8')); sys.exit(0 if isinstance(d,dict) and isinstance(d.get('ofertas'),dict) and set(d)=={'fecha','ofertas'} else 1)"
+          cp resultado/verificaciones.json verificaciones.json
       - name: Publicar el resultado
         run: |
           if git diff --quiet -- verificaciones.json && git ls-files --error-unmatch verificaciones.json >/dev/null 2>&1; then
