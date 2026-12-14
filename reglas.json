@@ -1241,10 +1241,11 @@
    "excedentes": null,
    "vigencia": "Oferta hasta el 29/10/2027, revisión de precios anual",
    "valido_hasta": "2027-10-29",
-   "fuente": "https://www.peusa.org/tarifas/?lang=es",
+   "fuente": "https://peusa.org/",
    "comprobado": "2026-12-14",
    "nota": "Válida para cualquier consumidor. Según la CNMC, solo se ofrece en algunos códigos postales.",
    "origen": "cnmc",
+   "sin_web": true,
    "comprobado_web": "2026-12-14"
   },
   {
@@ -1258,10 +1259,11 @@
    "excedentes": null,
    "vigencia": "Oferta hasta el 29/10/2027, revisión de precios anual",
    "valido_hasta": "2027-10-29",
-   "fuente": "https://www.peusa.org/tarifas/?lang=es",
+   "fuente": "https://peusa.org/",
    "comprobado": "2026-12-14",
    "nota": "Oferta válida solo para nuevos clientes. Según la CNMC, solo se ofrece en algunos códigos postales.",
    "origen": "cnmc",
+   "sin_web": true,
    "comprobado_web": "2026-12-14"
   },
   {
