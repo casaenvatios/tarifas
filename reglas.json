@@ -1036,6 +1036,7 @@
    "comprobado": "2026-12-17",
    "nota": "Oferta válida solo para nuevos clientes.",
    "origen": "cnmc",
+   "sin_web": true,
    "comprobado_web": "2026-12-14"
   },
   {
@@ -1053,6 +1054,7 @@
    "comprobado": "2026-12-17",
    "nota": "Oferta válida solo para nuevos clientes.",
    "origen": "cnmc",
+   "sin_web": true,
    "comprobado_web": "2026-12-14"
   },
   {
@@ -1071,7 +1073,8 @@
    "fuente": "https://imaginaenergia.com/plan-base-imagina/",
    "comprobado": "2026-12-17",
    "nota": "Oferta válida solo para nuevos clientes.",
-   "origen": "cnmc"
+   "origen": "cnmc",
+   "sin_web": true
   },
   {
    "id": "cnmc-imagina-energia-plan-base-sin-horas-4-8-mwh",
@@ -1089,7 +1092,8 @@
    "fuente": "https://imaginaenergia.com/plan-base-imagina/",
    "comprobado": "2026-12-17",
    "nota": "Oferta válida solo para nuevos clientes.",
-   "origen": "cnmc"
+   "origen": "cnmc",
+   "sin_web": true
   },
   {
    "id": "cnmc-hs-comercializadora-20td-integral",
@@ -1169,11 +1173,10 @@
    "excedentes": null,
    "vigencia": "Oferta hasta el 29/10/2027, revisión de precios anual",
    "valido_hasta": "2027-10-29",
-   "fuente": "https://peusa.org/",
+   "fuente": "https://www.peusa.org/tarifas/?lang=es",
    "comprobado": "2026-12-17",
    "nota": "Válida para cualquier consumidor. Según la CNMC, solo se ofrece en algunos códigos postales.",
    "origen": "cnmc",
-   "sin_web": true,
    "comprobado_web": "2026-12-14"
   },
   {
@@ -1187,11 +1190,10 @@
    "excedentes": null,
    "vigencia": "Oferta hasta el 29/10/2027, revisión de precios anual",
    "valido_hasta": "2027-10-29",
-   "fuente": "https://peusa.org/",
+   "fuente": "https://www.peusa.org/tarifas/?lang=es",
    "comprobado": "2026-12-17",
    "nota": "Oferta válida solo para nuevos clientes. Según la CNMC, solo se ofrece en algunos códigos postales.",
    "origen": "cnmc",
-   "sin_web": true,
    "comprobado_web": "2026-12-14"
   },
   {
