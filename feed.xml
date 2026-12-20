@@ -1,0 +1,604 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCxjPUF_EM5W_WboSfIOnvxw"/>
+ <id>yt:channel:xjPUF_EM5W_WboSfIOnvxw</id>
+ <yt:channelId>xjPUF_EM5W_WboSfIOnvxw</yt:channelId>
+ <title>Casa en vatios</title>
+ <link rel="alternate" href="https://www.youtube.com/channel/UCxjPUF_EM5W_WboSfIOnvxw"/>
+ <author>
+  <name>Casa en vatios</name>
+  <uri>https://www.youtube.com/channel/UCxjPUF_EM5W_WboSfIOnvxw</uri>
+ </author>
+ <published>2026-11-17T21:05:29+00:00</published>
+ <entry>
+  <id>yt:video:sqPX4X0Pmbg</id>
+  <yt:videoId>sqPX4X0Pmbg</yt:videoId>
+  <yt:channelId>UCxjPUF_EM5W_WboSfIOnvxw</yt:channelId>
+  <title>¿Compensa poner la lavadora de madrugada? Medido, con y sin batería</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=sqPX4X0Pmbg"/>
+  <author>
+   <name>Casa en vatios</name>
+   <uri>https://www.youtube.com/channel/UCxjPUF_EM5W_WboSfIOnvxw</uri>
+  </author>
+  <published>2026-12-16T15:00:04+00:00</published>
+  <updated>2026-12-16T15:00:05+00:00</updated>
+  <media:group>
+   <media:title>¿Compensa poner la lavadora de madrugada? Medido, con y sin batería</media:title>
+   <media:content url="https://www.youtube.com/v/sqPX4X0Pmbg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/sqPX4X0Pmbg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>¿Compensa poner la lavadora y el lavavajillas de madrugada? Los tengo en un enchufe medidor cada uno y lo he medido con mi tarifa de tres periodos, con y sin mi batería.
+La respuesta corta: en una casa sin batería, como mucho unos 13 € al año. Con batería, la lavadora en hora punta me costó menos de la mitad.
+
+Te enseño cuánto gasta cada aparato, por qué casi todo se gasta en la primera hora, lo que cuesta un ciclo según la hora y qué puedes hacer en tu casa.
+
+Capítulos:
+0:00 ¿Compensa de madrugada?
+0:18 Los dos aparatos
+0:33 Casi todo se gasta en la primera hora
+0:50 Lo que cuesta cada kWh
+1:08 Lo que cuesta un ciclo
+1:24 ¿Y cuándo los ponemos?
+1:42 La lavadora en hora punta, con y sin batería
+2:11 Lo que ahorraría al año
+2:29 La letra pequeña
+2:44 Lo que puedes hacer en tu casa
+3:03 La app y el próximo vídeo
+
+Las cifras de este vídeo:
+· Medido con un enchufe medidor en la lavadora y otro en el lavavajillas. En noviembre: lavadora 19,9 kWh y lavavajillas 22,5 kWh
+· Un ciclo normal: lavadora unos 900 Wh, lavavajillas unos 1.250 Wh. Casi todo el gasto es la primera hora, cuando calienta el agua
+· Precio por kWh de mi tarifa de tres periodos, con impuestos: punta 25 céntimos (10-14 y 18-22 en laborables), llano 16 céntimos, valle 11 céntimos (de 0 a 8, y fines de semana y festivos todo el día)
+· Un ciclo cuesta: lavadora 22 céntimos en punta, 14 en llano y 10 en valle; lavavajillas 31, 20 y 14 céntimos
+· Del 26/11 al 8/12: el lavavajillas gastó el 76 % de su energía en valle (lo programamos antes de acostarnos) y la lavadora el 45 %
+· Lavadora en hora punta en esos días: 2,14 kWh. Sin batería habrían sido 53 céntimos. Con mi batería, de la red no entró nada en esas horas y, como mucho, me costó 24 céntimos, porque la batería se carga de madrugada en valle
+· Al año, sin batería y como máximo: lavadora unos 240 kWh y hasta 10 €; lavavajillas unos 270 kWh y hasta 3 €. Los dos, unos 13 €
+
+Aviso: las horas las tengo de solo 13 días, así que el año entero puede salir distinto. Los euros son a precio de red, sin descontar lo que ponen las placas. En verano ponemos la lavadora de día, con las placas produciendo.
+
+Fuentes: consumo medido con enchufes medidores conectados a mi domótica; energía de red, batería y placas de mi inversor. Precios: mi tarifa de tres periodos.
+
+En Casa en Vatios hablamos de la energía en casa con números reales: medido en mi casa, no en el catálogo. Suscríbete. Un vídeo cada miércoles: la semana que viene, cuánto gastan las luces de Navidad.
+
+La app de Casa en Vatios está en Google Play desde el 2 de diciembre de 2026: conectas tu Datadis y ves tus picos de potencia y cuánto ahorrarías ajustándola.
+
+#lavadora #consumoelectrico #ahorroenergetico</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="0"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:5_Dl6YdqvYg</id>
+  <yt:videoId>5_Dl6YdqvYg</yt:videoId>
+  <yt:channelId>UCxjPUF_EM5W_WboSfIOnvxw</yt:channelId>
+  <title>PVPC o mercado libre: cuál me sale más barato con un año de mis datos</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=5_Dl6YdqvYg"/>
+  <author>
+   <name>Casa en vatios</name>
+   <uri>https://www.youtube.com/channel/UCxjPUF_EM5W_WboSfIOnvxw</uri>
+  </author>
+  <published>2026-12-16T08:03:13+00:00</published>
+  <updated>2026-12-16T08:03:14+00:00</updated>
+  <media:group>
+   <media:title>PVPC o mercado libre: cuál me sale más barato con un año de mis datos</media:title>
+   <media:content url="https://www.youtube.com/v/5_Dl6YdqvYg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/5_Dl6YdqvYg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Versión corregida (16/12/2026). En la primera versión dije que Plenitude Fácil Plus y niba tenían permanencia: no la tienen, solo te fijan el precio (36 y 12 meses). Además, los 0,090 €/kWh de Plenitude solo valen hasta 5.000 kWh de consumo al año; por encima son 0,138, que es lo que me tocaría a mí. Y Octopus Relax está en su web a 0,149 €/kWh, no a 0,159. Gracias a quien lo avisó en los comentarios.
+
+¿PVPC o mercado libre, qué tarifa de luz sale más barata? He pasado un año entero de mi contador, hora a hora, por mi tarifa real (Naturgy Noche Luz), por la tarifa regulada y por cuatro ofertas del mercado libre, con mi potencia contratada: 3,5 kW en punta y 5,5 kW en valle.
+La tarifa con el kilovatio hora más barato en el anuncio no es la que me sale más barata: hay que leer la letra pequeña, sumar la potencia y mirar a qué hora compras la luz.
+
+Resultado con la factura completa (energía + potencia, con impuestos): niba Tres 913 € al año, la mía (Naturgy Noche Luz) 993 € y el PVPC 1.055 €. Compro el 96 % de la energía en valle (coche de madrugada, placas y batería de día), así que mi casa es un caso extremo y por eso un buen ejemplo. Al final, cómo mirarlo en tu casa con Datadis.
+
+Capítulos:
+0:00 El kWh más barato del anuncio no es el más barato
+0:20 PVPC o mercado libre
+0:37 Las tres franjas: punta, llano y valle
+0:57 Lo que he medido: un año de contador
+1:25 Cuándo compro: 96 % en valle
+1:48 Por qué tanto valle
+2:07 Las seis tarifas y su letra pequeña
+2:44 Solo la energía
+3:12 La trampa: la potencia
+3:41 La factura completa
+4:10 Lo que no entra en la cuenta
+4:47 Cómo verlo en tu casa con Datadis
+5:10 La app Casa en Vatios
+
+Las cifras de este vídeo:
+· Energía comprada a la red del 1/11/2025 al 31/10/2026 (contador de red en Home Assistant): 5.723 kWh. Con placas y batería: es lo que compro, no lo que gasta la casa. En septiembre, Home Assistant 486,2 kWh y la factura 486 kWh
+· Reparto por franjas (estimación con 7 semanas laborables medidas hora a hora, repartidas por el año): valle 5.488 kWh (96 %), llano 156 kWh, punta 79 kWh. Según la semana, el valle sale entre el 90 y el 99 %. Factura de septiembre: 473 de 486 kWh en valle
+· Mi potencia contratada: 3,5 kW en punta y 5,5 kW en valle
+· Energía sin impuestos (punta · llano · valle): Naturgy Noche Luz (la mía) 0,197 · 0,124 · 0,088 €/kWh; PVPC con el precio medio de cada mes y franja (OCU); niba Tres 0,186 · 0,136 · 0,077 €/kWh; niba Zen 0,126 €/kWh; Plenitude Fácil Plus 0,138 €/kWh con más de 5.000 kWh al año (0,090 hasta 5.000); Octopus Relax 0,149 €/kWh
+· Solo energía, con impuesto eléctrico e IVA, €/año: niba Tres 583, Naturgy (la mía) 659, PVPC 913, niba Zen 917, Plenitude 1.008, Octopus Relax 1.084
+· Potencia, € por kW y año sin impuestos (punta-llano / valle): PVPC 30,8 / 0,7; Naturgy 44,9 / 19,1; niba Tres 35,8 / 24,5; niba Zen 28,1 / 28,1; Plenitude 41,1 / 41,1; Octopus Relax 43,2 / 43,2
+· Factura completa con 3,5 y 5,5 kW, con impuestos, €/año: niba Tres 913, Naturgy (la mía) 993, PVPC 1.055, niba Zen 1.239, Plenitude 1.478, Octopus Relax 1.579
+· Impuesto eléctrico 5,11269632 % e IVA 21 %. No incluye alquiler de contador ni bono social (iguales en todas) ni la compensación de excedentes
+
+Aviso: el reparto por franjas es una estimación hecha con 7 semanas hora a hora, no con el año completo. Para el PVPC he usado el precio medio de cada mes y franja, no el de cada hora. Plenitude decide qué precio te toca con el consumo anual que figura en el SIPS al contratar. Ninguna de las cuatro ofertas tiene permanencia: niba fija el precio 12 meses y Plenitude Fácil Plus, 36. niba Tres y niba Zen son de la compra colectiva de la OCU (noviembre de 2026). Los precios de Naturgy son los de mi factura. Los precios cambian: mira los de hoy.
+
+Fuentes: Plenitude Fácil Plus 36 meses, web oficial (16/12/2026): https://eniplenitude.es/hogar/tarifas-luz/facil-plus-36-meses/ · Octopus Relax, web oficial (16/12/2026): https://octopusenergy.es/tarifa-octopus-relax · niba, oferta ganadora de la compra colectiva de la OCU (10/11/2026): https://www.ocu.org/vivienda-y-energia/gas-luz/noticias/ganador-x-cce · PVPC por meses y franjas, OCU: https://www.ocu.org/vivienda-y-energia/gas-luz/informe/precio-luz · Naturgy Noche Luz: mi factura de septiembre de 2026. Consumo medido con el contador de red y Home Assistant. La tabla de Datadis del vídeo es un ejemplo.
+
+Datadis: https://datadis.es
+
+La app Casa en Vatios ya está en Google Play: https://play.google.com/store/apps/details?id=es.casaenvatios.app
+
+En Casa en Vatios hablamos de la energía en casa con números reales: medido en mi casa, no en el catálogo. Un vídeo cada miércoles. Suscríbete.
+
+#PVPC #mercadolibre #facturadelaluz</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="28"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:qgkSyqMFd9Q</id>
+  <yt:videoId>qgkSyqMFd9Q</yt:videoId>
+  <yt:channelId>UCxjPUF_EM5W_WboSfIOnvxw</yt:channelId>
+  <title>Casi la mitad de mi luz no sé a dónde va #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/qgkSyqMFd9Q"/>
+  <author>
+   <name>Casa en vatios</name>
+   <uri>https://www.youtube.com/channel/UCxjPUF_EM5W_WboSfIOnvxw</uri>
+  </author>
+  <published>2026-12-15T12:02:42+00:00</published>
+  <updated>2026-12-15T12:07:26+00:00</updated>
+  <media:group>
+   <media:title>Casi la mitad de mi luz no sé a dónde va #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/qgkSyqMFd9Q?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/qgkSyqMFd9Q/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Casi la mitad de mi luz no sé a dónde va
+
+En noviembre mi casa gastó 762 kWh. Con enchufe medidor tengo 417. Faltan 345: casi la mitad.
+
+Vídeo completo en YouTube: https://youtu.be/mr0VH8FmsIc
+Calcula lo tuyo con la app Casa en Vatios, en Google Play.
+
+#facturadelaluz #homeassistant #ahorroenergetico #consumoelectrico #shorts</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="25"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:qQH3Pkrmc1c</id>
+  <yt:videoId>qQH3Pkrmc1c</yt:videoId>
+  <yt:channelId>UCxjPUF_EM5W_WboSfIOnvxw</yt:channelId>
+  <title>Tu nevera gasta el doble en verano #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/qQH3Pkrmc1c"/>
+  <author>
+   <name>Casa en vatios</name>
+   <uri>https://www.youtube.com/channel/UCxjPUF_EM5W_WboSfIOnvxw</uri>
+  </author>
+  <published>2026-12-14T12:05:07+00:00</published>
+  <updated>2026-12-14T12:06:04+00:00</updated>
+  <media:group>
+   <media:title>Tu nevera gasta el doble en verano #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/qQH3Pkrmc1c?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/qQH3Pkrmc1c/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Tu nevera gasta el doble en verano
+
+Mi nevera: 11,4 kWh por semana en julio y 6 en noviembre. Misma nevera, misma comida: cambia el calor de la casa.
+
+Vídeo completo en YouTube: https://youtu.be/v1WH5nZ4cac
+Calcula lo tuyo con la app Casa en Vatios, en Google Play.
+
+#nevera #electrodomesticos #ahorroenergetico #facturadelaluz #shorts</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="14"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:1F54fXXZUuc</id>
+  <yt:videoId>1F54fXXZUuc</yt:videoId>
+  <yt:channelId>UCxjPUF_EM5W_WboSfIOnvxw</yt:channelId>
+  <title>Cargar el coche en casa vs gasolina #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/1F54fXXZUuc"/>
+  <author>
+   <name>Casa en vatios</name>
+   <uri>https://www.youtube.com/channel/UCxjPUF_EM5W_WboSfIOnvxw</uri>
+  </author>
+  <published>2026-12-13T12:02:35+00:00</published>
+  <updated>2026-12-13T12:05:46+00:00</updated>
+  <media:group>
+   <media:title>Cargar el coche en casa vs gasolina #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/1F54fXXZUuc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/1F54fXXZUuc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Cargar el coche en casa vs gasolina
+
+Cada 100 km en eléctrico me cuestan 1,70 €. En gasolina, 9,60 €. Casi seis veces menos.
+
+Vídeo completo en YouTube: https://youtu.be/R9aXsKSyrOw
+Calcula lo tuyo con la app Casa en Vatios, en Google Play.
+
+#cocheelectrico #hibridoenchufable #ahorroenergetico #homeassistant #shorts</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="37"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:Q6v3OCLJPQU</id>
+  <yt:videoId>Q6v3OCLJPQU</yt:videoId>
+  <yt:channelId>UCxjPUF_EM5W_WboSfIOnvxw</yt:channelId>
+  <title>Secadora vieja vs bomba de calor #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/Q6v3OCLJPQU"/>
+  <author>
+   <name>Casa en vatios</name>
+   <uri>https://www.youtube.com/channel/UCxjPUF_EM5W_WboSfIOnvxw</uri>
+  </author>
+  <published>2026-12-12T12:02:53+00:00</published>
+  <updated>2026-12-12T12:06:04+00:00</updated>
+  <media:group>
+   <media:title>Secadora vieja vs bomba de calor #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/Q6v3OCLJPQU?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/Q6v3OCLJPQU/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Secadora vieja vs bomba de calor
+
+La misma ropa, dos secadoras y un enchufe medidor: 18,5 céntimos por secado frente a 6,5.
+
+Vídeo completo en YouTube: https://youtu.be/LyE1bteeNps
+Calcula lo tuyo con la app Casa en Vatios, en Google Play.
+
+#secadora #bombadecalor #ahorroenergetico #electrodomesticos #shorts</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="90"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:kx8xzWNA9vQ</id>
+  <yt:videoId>kx8xzWNA9vQ</yt:videoId>
+  <yt:channelId>UCxjPUF_EM5W_WboSfIOnvxw</yt:channelId>
+  <title>¿Se paga una batería? Mis números #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/kx8xzWNA9vQ"/>
+  <author>
+   <name>Casa en vatios</name>
+   <uri>https://www.youtube.com/channel/UCxjPUF_EM5W_WboSfIOnvxw</uri>
+  </author>
+  <published>2026-12-11T12:03:41+00:00</published>
+  <updated>2026-12-11T12:13:16+00:00</updated>
+  <media:group>
+   <media:title>¿Se paga una batería? Mis números #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/kx8xzWNA9vQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/kx8xzWNA9vQ/hqdefault.jpg" width="480" height="360"/>
+   <media:description>¿Se paga una batería? Mis números
+
+5.396 € de batería y entre 130 y 220 € de ahorro al año. Mis números de 8 meses.
+
+Vídeo completo en YouTube: https://youtu.be/KQIQkJeCAFQ
+Calcula lo tuyo con la app Casa en Vatios, en Google Play.
+
+#bateria #placassolares #autoconsumo #ahorroenergetico #shorts</media:description>
+   <media:community>
+    <media:starRating count="2" average="5.00" min="1" max="5"/>
+    <media:statistics views="8"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:mr0VH8FmsIc</id>
+  <yt:videoId>mr0VH8FmsIc</yt:videoId>
+  <yt:channelId>UCxjPUF_EM5W_WboSfIOnvxw</yt:channelId>
+  <title>Lo que gastó mi casa en noviembre: 762 kWh, aparato por aparato</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=mr0VH8FmsIc"/>
+  <author>
+   <name>Casa en vatios</name>
+   <uri>https://www.youtube.com/channel/UCxjPUF_EM5W_WboSfIOnvxw</uri>
+  </author>
+  <published>2026-12-10T17:00:28+00:00</published>
+  <updated>2026-12-10T17:00:29+00:00</updated>
+  <media:group>
+   <media:title>Lo que gastó mi casa en noviembre: 762 kWh, aparato por aparato</media:title>
+   <media:content url="https://www.youtube.com/v/mr0VH8FmsIc?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/mr0VH8FmsIc/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Lo que gastó mi casa en noviembre: 762 kWh, aparato por aparato. Abro el contador y te enseño de dónde vino la luz, a dónde fue y cuánto me ha costado, todo medido con mi domótica.
+El coche se llevó casi un tercio, y casi la mitad del consumo todavía no tiene enchufe medidor.
+
+Capítulos:
+0:00 Lo que gastó mi casa en noviembre
+0:12 ¿De dónde vino la luz?
+0:31 El que más gasta: el coche
+0:55 Por grupos
+1:14 Lo que no tiene medidor
+1:39 ¿Cuánto me ha costado?
+2:00 ¿Y hace un año?
+2:16 Lo que haré en diciembre
+2:30 La app y el próximo balance
+
+Las cifras de este vídeo (noviembre de 2026):
+· La casa gastó 762 kWh: 581 kWh comprados a la red y 181 kWh de mis placas. Las placas produjeron 192 kWh y sobraron 11, que fueron a la red. Con poco sol, cubrieron una cuarta parte
+· Lo que más gastó: el coche, 234 kWh (casi un tercio de la casa). Después, el horno y la vitro 33 kWh, la nevera de la cocina 27, el congelador 26 y el lavavajillas 23
+· Por grupos: frío (dos neveras y congelador) 64 kWh; lavar, secar y fregar 50 kWh; cocinar 33 kWh; tele 17 kWh; termo 10 kWh (en invierno casi no le sobra sol)
+· Con enchufe medidor: 417 kWh en 12 aparatos. Sin medidor: 345 kWh (luces, ordenador, consumo de fondo y pérdidas al cargar y descargar la batería)
+· Energía comprada a la red: unos 66 € con impuestos, a unos 0,11 € el kWh de media, porque el coche y la batería cargan de madrugada. Sin contar la potencia, el alquiler del contador ni el IVA de esos conceptos
+· Noviembre de 2025: 523 kWh comprados a la red. Este noviembre, 58 kWh más
+
+Aviso: el consumo de la casa es lo comprado más lo que dieron las placas menos lo que sobró, así que incluye las pérdidas de la batería. La nevera del garaje tuvo unos días sin dato por un cambio de medidor y puede ir algo corta.
+
+Fuentes: contador de red, producción de las placas y enchufes medidores, todo registrado en mi domótica. Precios: mi tarifa de la luz con impuestos.
+
+En Casa en Vatios hablamos de la energía en casa con números reales: medido en mi casa, no en el catálogo. Suscríbete para el balance de diciembre.
+
+La app de Casa en Vatios está en Google Play desde el 2 de diciembre de 2026: conectas tu Datadis y ves tus picos de potencia y cuánto ahorrarías ajustándola.
+
+#consumoelectrico #placassolares #ahorroenergetico</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="2"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:ydpNdFNuoNw</id>
+  <yt:videoId>ydpNdFNuoNw</yt:videoId>
+  <yt:channelId>UCxjPUF_EM5W_WboSfIOnvxw</yt:channelId>
+  <title>Vender tu luz a la red o gastarla tú #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/ydpNdFNuoNw"/>
+  <author>
+   <name>Casa en vatios</name>
+   <uri>https://www.youtube.com/channel/UCxjPUF_EM5W_WboSfIOnvxw</uri>
+  </author>
+  <published>2026-12-10T12:02:58+00:00</published>
+  <updated>2026-12-10T13:37:08+00:00</updated>
+  <media:group>
+   <media:title>Vender tu luz a la red o gastarla tú #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/ydpNdFNuoNw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/ydpNdFNuoNw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Vender tu luz a la red o gastarla tú
+
+Me pagan 6 céntimos por cada kWh que vendo. Si lo gasto yo en hora punta, me ahorro casi 20.
+
+Vídeo completo en YouTube: https://youtu.be/M_I2WflSevM
+Calcula lo tuyo con la app Casa en Vatios, en Google Play.
+
+#placassolares #autoconsumo #ahorroenergetico #fotovoltaica #shorts</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="26"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:_D2TT8Z18lg</id>
+  <yt:videoId>_D2TT8Z18lg</yt:videoId>
+  <yt:channelId>UCxjPUF_EM5W_WboSfIOnvxw</yt:channelId>
+  <title>El kWh más barato no es la tarifa más barata #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/_D2TT8Z18lg"/>
+  <author>
+   <name>Casa en vatios</name>
+   <uri>https://www.youtube.com/channel/UCxjPUF_EM5W_WboSfIOnvxw</uri>
+  </author>
+  <published>2026-12-09T12:02:55+00:00</published>
+  <updated>2026-12-09T12:07:16+00:00</updated>
+  <media:group>
+   <media:title>El kWh más barato no es la tarifa más barata #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/_D2TT8Z18lg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/_D2TT8Z18lg/hqdefault.jpg" width="480" height="360"/>
+   <media:description>El kWh más barato no es la tarifa más barata
+
+Un año de mi consumo pasado por seis tarifas. La trampa está en la potencia.
+
+Vídeo completo en YouTube: https://youtu.be/AD-K4agRjK4
+Calcula lo tuyo con la app Casa en Vatios, en Google Play.
+
+#tarifaluz #PVPC #mercadolibre #facturadelaluz #shorts</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="21"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:v1WH5nZ4cac</id>
+  <yt:videoId>v1WH5nZ4cac</yt:videoId>
+  <yt:channelId>UCxjPUF_EM5W_WboSfIOnvxw</yt:channelId>
+  <title>¿Cuánto gasta una nevera? La mía, el doble en verano (medido)</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=v1WH5nZ4cac"/>
+  <author>
+   <name>Casa en vatios</name>
+   <uri>https://www.youtube.com/channel/UCxjPUF_EM5W_WboSfIOnvxw</uri>
+  </author>
+  <published>2026-12-08T17:00:39+00:00</published>
+  <updated>2026-12-08T17:00:39+00:00</updated>
+  <media:group>
+   <media:title>¿Cuánto gasta una nevera? La mía, el doble en verano (medido)</media:title>
+   <media:content url="https://www.youtube.com/v/v1WH5nZ4cac?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/v1WH5nZ4cac/hqdefault.jpg" width="480" height="360"/>
+   <media:description>¿Cuánto gasta una nevera? He medido las tres de mi casa con un enchufe medidor durante 8 meses: la nevera de la cocina, otra en el garaje y un congelador arcón.
+La sorpresa: en verano, la misma nevera gasta casi el doble que en noviembre (11,4 kWh a la semana en julio frente a 6,2).
+
+Te enseño lo que gasta cada una en un día, por qué el calor de la casa lo cambia todo, lo que suponen en un año y qué puedes hacer en tu casa.
+
+Capítulos:
+0:00 ¿Cuánto gasta una nevera?
+0:18 Los tres aparatos de frío
+0:34 Lo que gastan en un día de noviembre
+0:49 En verano, casi el doble
+1:16 Los del garaje
+1:27 En un año
+1:52 La letra pequeña
+2:07 Lo que puedes hacer en tu casa
+2:26 La app y la próxima prueba
+
+Las cifras de este vídeo:
+· Medido con un enchufe medidor en cada aparato: la nevera de la cocina desde abril; el congelador del garaje, desde mayo, y la nevera del garaje, desde junio. Solo cuento semanas completas: las semanas en que el medidor del garaje se desconectó están quitadas
+· Un día de noviembre: nevera de la cocina 0,89 kWh, nevera del garaje 0,35 kWh, congelador 0,89 kWh
+· Nevera de la cocina: 11,4 kWh por semana en julio y 6,2 en noviembre. Temperatura media dentro de casa: 30 °C en julio y 21 °C en noviembre
+· Verano frente a noviembre: la nevera del garaje gasta 2,4 veces más, el congelador 1,5 veces y la nevera de la cocina 1,8 veces
+· En un año (estimación: 6 meses como los cálidos medidos y 6 como noviembre): nevera de la cocina unos 400 kWh y 62 €, congelador unos 380 kWh y 59 €, nevera del garaje unos 190 kWh y 30 €. Las tres, unos 975 kWh y unos 150 € al año
+
+Aviso: el invierno aún no lo he medido; lo he supuesto igual que noviembre y puede que salga algo menos. Los euros son a precio de red con la media de las 24 horas de mi tarifa de tres periodos e impuestos, sin descontar lo que ponen las placas.
+
+Fuentes: consumo medido con enchufes medidores conectados a mi domótica. Temperatura: sensor de temperatura de casa. Precios: mi factura de la luz.
+
+En Casa en Vatios hablamos de la energía en casa con números reales: medido en mi casa, no en el catálogo. Suscríbete.
+
+La app de Casa en Vatios está en Google Play desde el 2 de diciembre de 2026: conectas tu Datadis y ves tus picos de potencia y cuánto ahorrarías ajustándola.
+
+#nevera #consumoelectrico #ahorroenergetico</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="2"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:TstjkVcTFCM</id>
+  <yt:videoId>TstjkVcTFCM</yt:videoId>
+  <yt:channelId>UCxjPUF_EM5W_WboSfIOnvxw</yt:channelId>
+  <title>Mi casa gasta 577 € al año sin hacer nada #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/TstjkVcTFCM"/>
+  <author>
+   <name>Casa en vatios</name>
+   <uri>https://www.youtube.com/channel/UCxjPUF_EM5W_WboSfIOnvxw</uri>
+  </author>
+  <published>2026-12-08T12:04:16+00:00</published>
+  <updated>2026-12-08T12:04:56+00:00</updated>
+  <media:group>
+   <media:title>Mi casa gasta 577 € al año sin hacer nada #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/TstjkVcTFCM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i1.ytimg.com/vi/TstjkVcTFCM/hqdefault.jpg" width="480" height="360"/>
+   <media:description>Mi casa gasta 577 € al año sin hacer nada
+
+A las 3 de la madrugada, sin nada encendido, mi casa gasta 377 vatios. Así lo medí.
+
+Vídeo completo en YouTube: https://youtu.be/LVLF5MESGKw
+Calcula lo tuyo con la app Casa en Vatios, en Google Play.
+
+#consumofantasma #ahorroenergetico #homeassistant #facturadelaluz #shorts</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="5"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:SMbrdDmHB0k</id>
+  <yt:videoId>SMbrdDmHB0k</yt:videoId>
+  <yt:channelId>UCxjPUF_EM5W_WboSfIOnvxw</yt:channelId>
+  <title>¿Te sobra potencia contratada? #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/SMbrdDmHB0k"/>
+  <author>
+   <name>Casa en vatios</name>
+   <uri>https://www.youtube.com/channel/UCxjPUF_EM5W_WboSfIOnvxw</uri>
+  </author>
+  <published>2026-12-07T12:07:22+00:00</published>
+  <updated>2026-12-07T12:17:53+00:00</updated>
+  <media:group>
+   <media:title>¿Te sobra potencia contratada? #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/SMbrdDmHB0k?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i4.ytimg.com/vi/SMbrdDmHB0k/hqdefault.jpg" width="480" height="360"/>
+   <media:description>¿Te sobra potencia contratada?
+
+Una factura con 9,9 kW contratados y un pico de 1,62 kW. Mira tu pico de todo el año antes de ajustar la potencia.
+
+Vídeo completo en YouTube: https://youtu.be/QRQ3mDFxLGM
+Calcula lo tuyo con la app Casa en Vatios, en Google Play.
+
+#potenciacontratada #facturadelaluz #datadis #ahorroenergetico #shorts</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="21"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:R9aXsKSyrOw</id>
+  <yt:videoId>R9aXsKSyrOw</yt:videoId>
+  <yt:channelId>UCxjPUF_EM5W_WboSfIOnvxw</yt:channelId>
+  <title>¿Cuánto cuesta cargar el coche en casa? 7 meses medidos</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=R9aXsKSyrOw"/>
+  <author>
+   <name>Casa en vatios</name>
+   <uri>https://www.youtube.com/channel/UCxjPUF_EM5W_WboSfIOnvxw</uri>
+  </author>
+  <published>2026-12-06T17:00:16+00:00</published>
+  <updated>2026-12-06T17:00:16+00:00</updated>
+  <media:group>
+   <media:title>¿Cuánto cuesta cargar el coche en casa? 7 meses medidos</media:title>
+   <media:content url="https://www.youtube.com/v/R9aXsKSyrOw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/R9aXsKSyrOw/hqdefault.jpg" width="480" height="360"/>
+   <media:description>¿Cuánto cuesta cargar el coche eléctrico en casa? Lo he medido durante 7 meses: el cargador de mi casa apunta cada kWh que entra en mi híbrido enchufable, hora a hora, desde mayo.
+Una carga normal me cuesta 1,10 € de madrugada, unos 25 € al mes y unos 300 € al año. Y casi la mitad de la luz que compro (el 47 %) es para el coche.
+
+Te enseño la potencia que tira mientras carga, a qué hora carga, lo que cuesta una carga, un mes y un año, lo que cuestan 100 km en eléctrico y en gasolina, y qué puedes hacer en tu casa.
+
+Capítulos:
+0:00 ¿Cuánto cuesta cargar el coche en casa?
+0:16 Cómo lo mido
+0:27 Lo que tira mientras carga: 3,2 kW
+0:44 ¿A qué hora carga?
+1:03 ¿Cuánto cuesta una carga?
+1:21 En un mes y en un año
+1:41 Casi la mitad de lo que compro
+2:00 ¿Y por cada 100 km?
+2:19 Eléctrico o gasolina
+2:40 En un mes, la diferencia
+3:05 La letra pequeña
+3:23 Lo que puedes hacer en tu casa
+3:43 La app y la próxima prueba
+
+Las cifras de este vídeo:
+· Coche: híbrido enchufable. Con una carga hago unos 64 km en eléctrico (dato mío de uso, no medido)
+· Potencia mientras carga: unos 3,2 kW durante 3 o 4 horas. Tengo contratados 5,5 kW en horas valle y 3,5 kW en el resto
+· A qué hora carga: del 1 al 20 de mayo, el 99 % de la energía en horas valle; del 15 de noviembre al 4 de diciembre, el 97 %
+· Una carga normal (media): 9,8 kWh. De madrugada, con mi tarifa de tres periodos e impuestos, 1,10 €; en hora punta serían 2,46 €
+· De mayo a noviembre el cargador metió 1.549 kWh: 221 kWh al mes de media. A un precio medio de 0,113 €/kWh, unos 25 € al mes y unos 300 € al año. Todo en hora punta serían unos 55 € al mes
+· En ese tiempo la casa compró a la red 3.267 kWh: el coche fue el 47 %
+· 100 km en eléctrico: unos 1,70 €. En gasolina, con 6,5 l a los 100 (dato mío, no medido) y la gasolina 95 a 1,48 €/l (media de España a 2 de diciembre de 2026): unos 9,60 €
+· En un mes: 221 kWh dan para unos 1.400 km; en eléctrico unos 25 €, en gasolina unos 140 €. Diferencia: unos 115 € al mes (estimación)
+
+Aviso: el 8 y el 9 de noviembre no hay dato por un cambio de medidor, así que noviembre va un poco corto. Los euros son a precio de red, sin descontar placas ni batería (de madrugada no hay sol). Los km por carga y el consumo de gasolina son los que veo en el coche, no una medición.
+
+Fuentes: energía medida hora a hora por el medidor del cargador, conectado a mi domótica. Precios: mi factura de la luz. Gasolina: precio medio en España publicado por el Ministerio para la Transición Ecológica.
+
+En Casa en Vatios hablamos de la energía en casa con números reales: medido en mi casa, no en el catálogo. Suscríbete.
+
+La app de Casa en Vatios está en Google Play desde el 2 de diciembre de 2026: conectas tu Datadis y ves tus picos de potencia y cuánto ahorrarías ajustándola.
+
+#cocheelectrico #hibridoenchufable #ahorroenergetico</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="2"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
+  <id>yt:video:-dFL6PlYVII</id>
+  <yt:videoId>-dFL6PlYVII</yt:videoId>
+  <yt:channelId>UCxjPUF_EM5W_WboSfIOnvxw</yt:channelId>
+  <title>¿Sabes qué pagas en tu factura de la luz? #shorts</title>
+  <link rel="alternate" href="https://www.youtube.com/shorts/-dFL6PlYVII"/>
+  <author>
+   <name>Casa en vatios</name>
+   <uri>https://www.youtube.com/channel/UCxjPUF_EM5W_WboSfIOnvxw</uri>
+  </author>
+  <published>2026-12-06T12:04:59+00:00</published>
+  <updated>2026-12-06T12:10:44+00:00</updated>
+  <media:group>
+   <media:title>¿Sabes qué pagas en tu factura de la luz? #shorts</media:title>
+   <media:content url="https://www.youtube.com/v/-dFL6PlYVII?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i2.ytimg.com/vi/-dFL6PlYVII/hqdefault.jpg" width="480" height="360"/>
+   <media:description>¿Sabes qué pagas en tu factura de la luz?
+
+Leemos una factura real de la luz: potencia, energía, peajes, impuestos e IVA.
+
+Vídeo completo en YouTube: https://youtu.be/uVuf8OHUlUs
+Calcula lo tuyo con la app Casa en Vatios, en Google Play.
+
+#facturadelaluz #preciodelaluz #PVPC #ahorroenergetico #shorts</media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="17"/>
+   </media:community>
+  </media:group>
+ </entry>
+</feed>

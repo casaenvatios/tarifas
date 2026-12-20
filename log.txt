@@ -1,0 +1,29 @@
+Sun Dec 20 00:28:10 UTC 2026
+2026.12.12
+feed http 200
+<yt:videoId>sqPX4X0Pmbg
+<yt:videoId>5_Dl6YdqvYg
+<yt:videoId>qgkSyqMFd9Q
+<yt:videoId>qQH3Pkrmc1c
+<yt:videoId>1F54fXXZUuc
+<yt:videoId>Q6v3OCLJPQU
+<yt:videoId>kx8xzWNA9vQ
+<yt:videoId>mr0VH8FmsIc
+<yt:videoId>ydpNdFNuoNw
+<yt:videoId>_D2TT8Z18lg
+<yt:videoId>v1WH5nZ4cac
+<yt:videoId>TstjkVcTFCM
+<yt:videoId>SMbrdDmHB0k
+<yt:videoId>R9aXsKSyrOw
+<yt:videoId>-dFL6PlYVII
+[youtube] Extracting URL: https://www.youtube.com/watch?v=R9aXsKSyrOw
+[youtube] R9aXsKSyrOw: Downloading webpage
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+[youtube] R9aXsKSyrOw: Downloading visionos player API JSON
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] R9aXsKSyrOw: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+total 48
+drwxr-xr-x 2 runner runner  4096 Dec 20 00:28 .
+drwxr-xr-x 3 runner runner  4096 Dec 20 00:28 ..
+-rw-r--r-- 1 runner runner 34936 Dec 20 00:28 feed.xml
+-rw-r--r-- 1 runner runner  1489 Dec 20 00:28 log.txt
