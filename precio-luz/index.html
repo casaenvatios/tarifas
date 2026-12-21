@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Precio de la luz hoy y mañana por horas (PVPC) | Casa en Vatios</title>
+<meta name="description" content="Precio de la luz hoy y mañana hora a hora en la tarifa PVPC: la hora más barata, la más cara y la mejor franja para poner la lavadora. Datos de Red Eléctrica, actualizados cada día.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Precio de la luz hoy y mañana por horas (PVPC)">
+<meta property="og:description" content="Las horas más baratas y más caras de la luz, hoy y mañana. Datos de Red Eléctrica.">
+<meta property="og:image" content="https://casaenvatios.github.io/tarifas/precio-luz/img/compartir.png">
+<meta property="og:url" content="https://casaenvatios.github.io/tarifas/precio-luz/">
+<link rel="canonical" href="https://casaenvatios.github.io/tarifas/precio-luz/">
+<meta name="theme-color" content="#0b6e5e">
+<link rel="icon" type="image/png" href="img/icono.png">
+<link rel="preconnect" href="https://raw.githubusercontent.com">
+<style>
+:root{
+  --verde:#0b6e5e; --verde-osc:#08574a; --ambar:#f2b33d; --noche:#15211e;
+  --fondo:#faf8f3; --tinta:#1c2126; --suave:#5f676d; --linea:#e6e2da;
+  --barato:#2ea05a; --medio:#ecb22e; --caro:#d64541;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;background:var(--fondo);color:var(--tinta);line-height:1.55;font-size:17px}
+a{color:var(--verde)}
+.envoltura{max-width:980px;margin:0 auto;padding:0 20px}
+
+/* cabecera */
+header.top{background:var(--noche);color:#fff}
+header.top .envoltura{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.marca{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:800;font-size:20px}
+.marca img{width:40px;height:40px;border-radius:10px}
+.marca small{display:block;font-weight:500;font-size:13px;color:var(--ambar)}
+nav.top a{color:#dfe7e4;text-decoration:none;font-size:15px;margin-left:18px}
+nav.top a:hover{color:#fff}
+@media (max-width:720px){nav.top{display:none}}
+
+.boton{display:inline-flex;align-items:center;gap:10px;background:var(--verde);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:12px;border:0;font-size:16px}
+.boton:hover{background:var(--verde-osc)}
+.boton.ambar{background:var(--ambar);color:var(--noche)}
+.boton.ambar:hover{background:#e3a325}
+.boton.claro{background:#fff;color:var(--tinta);border:1px solid var(--linea)}
+.boton svg{width:20px;height:20px;flex:none}
+
+/* portada */
+.portada{background:var(--noche);color:#fff;padding:28px 0 36px}
+.portada h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:0 0 10px}
+.portada p.sub{color:#c9d4d0;margin:0 0 22px;max-width:640px}
+.portada .acciones{display:flex;flex-wrap:wrap;gap:12px}
+
+/* panel de precios */
+.panel{background:#fff;border:1px solid var(--linea);border-radius:20px;padding:22px;margin-top:-20px;box-shadow:0 6px 24px rgba(0,0,0,.06)}
+.pestanas{display:flex;gap:8px;margin-bottom:6px;flex-wrap:wrap}
+.pestanas button{font:inherit;font-weight:700;border:1px solid var(--linea);background:var(--fondo);color:var(--tinta);padding:8px 16px;border-radius:999px;cursor:pointer}
+.pestanas button[aria-selected="true"]{background:var(--verde);border-color:var(--verde);color:#fff}
+.pestanas button:disabled{opacity:.45;cursor:default}
+.fecha{font-size:22px;font-weight:800;margin:8px 0 2px}
+.nota{color:var(--suave);font-size:14px;margin:0}
+.tarjetas{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+@media (max-width:760px){.tarjetas{grid-template-columns:repeat(2,1fr)}}
+.tarjeta{border:1px solid var(--linea);border-radius:14px;padding:14px 16px;background:var(--fondo)}
+.tarjeta .t{font-size:13px;font-weight:700;color:var(--suave);text-transform:uppercase;letter-spacing:.03em}
+.tarjeta .v{font-size:26px;font-weight:800;line-height:1.2;margin-top:4px}
+.tarjeta .s{font-size:14px;color:var(--suave)}
+.consejo{background:#e8f5ec;border-radius:14px;padding:14px 18px;margin:0 0 18px}
+.grafico{width:100%;height:auto;display:block}
+.grafico text{font-size:11px;fill:var(--suave);font-family:inherit}
+.leyenda{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--suave);margin:8px 0 0}
+.leyenda span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+details.tabla{margin-top:16px}
+details.tabla summary{cursor:pointer;font-weight:700;color:var(--verde)}
+table{border-collapse:collapse;width:100%;margin-top:10px;font-size:15px}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--linea)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.ahora td{background:#fff6dd;font-weight:700}
+.punto{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+.estado{padding:30px 0;text-align:center;color:var(--suave)}
+
+/* secciones */
+section{padding:40px 0 8px}
+h2{font-size:clamp(22px,3.4vw,30px);line-height:1.2;margin:0 0 14px}
+h3{font-size:19px;margin:22px 0 6px}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media (max-width:760px){.dos{grid-template-columns:1fr}}
+
+/* app */
+.app{background:#fff;border:1px solid var(--linea);border-radius:20px;padding:26px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:start}
+.app img{width:96px;height:96px;border-radius:22px}
+.app ul{padding-left:20px;margin:10px 0 18px}
+.app li{margin:4px 0}
+@media (max-width:600px){.app{grid-template-columns:1fr}}
+
+/* vídeos */
+.videos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:860px){.videos{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.videos{grid-template-columns:1fr}}
+.video{display:block;text-decoration:none;color:var(--tinta);background:#fff;border:1px solid var(--linea);border-radius:14px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.video:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.08)}
+.miniatura{position:relative;aspect-ratio:16/9;background:#222;overflow:hidden}
+.miniatura img{width:100%;height:100%;object-fit:cover;display:block}
+.miniatura .play{position:absolute;inset:0;margin:auto;width:58px;height:40px;background:rgba(0,0,0,.65);border-radius:10px}
+.miniatura .play::after{content:"";position:absolute;left:23px;top:11px;border-left:16px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent}
+.video:hover .play{background:#d9241b}
+.miniatura .dur{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.8);color:#fff;font-size:12px;font-weight:700;padding:2px 6px;border-radius:4px}
+.video .titulo{padding:12px 14px 14px;font-weight:700;font-size:15px;line-height:1.35}
+
+/* preguntas */
+details.faq{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:14px 18px;margin:0 0 10px}
+details.faq summary{cursor:pointer;font-weight:700}
+details.faq p{margin:10px 0 0}
+
+/* pie */
+.cta-final{background:var(--verde);color:#fff;border-radius:20px;padding:28px;margin:44px 0 0;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.cta-final h2{margin:0 0 4px;color:#fff}
+.cta-final p{margin:0;color:#d6ebe6}
+footer{background:var(--noche);color:#b9c5c1;font-size:14px;margin-top:44px;padding:28px 0}
+footer a{color:#fff}
+footer p{margin:0 0 10px}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebPage",
+      "name":"Precio de la luz hoy y mañana por horas (PVPC)",
+      "description":"Precio de la luz hoy y mañana hora a hora en la tarifa PVPC, con la hora más barata, la más cara y la mejor franja de tres horas.",
+      "inLanguage":"es-ES",
+      "url":"https://casaenvatios.github.io/tarifas/precio-luz/",
+      "isPartOf":{"@type":"WebSite","name":"Casa en Vatios"}
+    },
+    {
+      "@type":"MobileApplication",
+      "name":"Casa en Vatios: Precio Luz",
+      "operatingSystem":"Android",
+      "applicationCategory":"UtilitiesApplication",
+      "inLanguage":"es-ES",
+      "url":"https://play.google.com/store/apps/details?id=es.casaenvatios.app",
+      "description":"Precio de la luz hoy y mañana, lee tu factura y compara tarifas de luz con tu consumo real.",
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"¿A qué hora se publica el precio de la luz de mañana?",
+         "acceptedAnswer":{"@type":"Answer","text":"Red Eléctrica publica el precio PVPC del día siguiente cada tarde, normalmente a partir de las 20:30 (hora peninsular). Esta página lo muestra en cuanto está disponible."}},
+        {"@type":"Question","name":"¿Qué es el PVPC?",
+         "acceptedAnswer":{"@type":"Answer","text":"El PVPC (precio voluntario para el pequeño consumidor) es la tarifa regulada de la luz para hogares con hasta 10 kW de potencia. Su precio cambia cada hora y depende en parte del mercado mayorista. Solo la ofrecen las comercializadoras de referencia."}},
+        {"@type":"Question","name":"¿Cuáles son las horas más baratas de la luz?",
+         "acceptedAnswer":{"@type":"Answer","text":"Cambian cada día. Suelen caer de madrugada y, los días de mucho sol, a mediodía. Las más caras suelen ser entre las 19:00 y las 22:00. Mira el gráfico de hoy para saberlo con exactitud."}},
+        {"@type":"Question","name":"¿Los precios llevan impuestos?",
+         "acceptedAnswer":{"@type":"Answer","text":"No. Son el término de energía del PVPC 2.0TD en euros por kWh, con peajes y cargos incluidos pero sin IVA ni impuesto eléctrico, y sin la parte fija de la potencia."}},
+        {"@type":"Question","name":"¿Me sirve si tengo una tarifa de mercado libre?",
+         "acceptedAnswer":{"@type":"Answer","text":"Solo como referencia. Si tu tarifa tiene precio fijo o por tramos, pagas lo que diga tu contrato y no lo que marca esta página. Para saber si te conviene cambiar, compara con tu consumo real."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="envoltura">
+    <a class="marca" href="#">
+      <img src="img/icono.png" alt="" width="40" height="40">
+      <span>Casa en Vatios<small>Precio de la luz</small></span>
+    </a>
+    <nav class="top" aria-label="Secciones">
+      <a href="#precio">Precio hoy</a>
+      <a href="#horas-baratas">Horas baratas</a>
+      <a href="#app">La app</a>
+      <a href="#videos">Vídeos</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+  </div>
+</header>
+
+<div class="portada">
+  <div class="envoltura">
+    <h1>Precio de la luz hoy y mañana, hora a hora</h1>
+    <p class="sub">Tarifa regulada PVPC. La hora más barata, la más cara y la mejor franja para poner la lavadora. Datos de Red Eléctrica, actualizados cada día.</p>
+    <div class="acciones">
+      <a class="boton ambar js-play" href="https://play.google.com/store/apps/details?id=es.casaenvatios.app">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8 1 .6l10.6-9.4a.8.8 0 0 0 0-1.2L5 2c-.5-.2-1 .1-1 .6Zm13.4 6.5-2.3 2.1a1 1 0 0 0 0 1.5l2.3 2.1 3-1.7c.8-.5.8-1.7 0-2.2l-3-1.8Z"/></svg>
+        Descarga la app gratis
+      </a>
+      <a class="boton claro" href="#videos">Ver los vídeos</a>
+    </div>
+  </div>
+</div>
+
+<main class="envoltura">
+
+  <div class="panel" id="precio" aria-live="polite">
+    <div class="pestanas" role="tablist">
+      <button role="tab" id="tab-hoy" aria-selected="true">Hoy</button>
+      <button role="tab" id="tab-man" aria-selected="false">Mañana</button>
+    </div>
+    <div id="contenido"><p class="estado">Cargando el precio de la luz…</p></div>
+  </div>
+
+  <section id="horas-baratas">
+    <div class="dos">
+      <div>
+        <h2>Las horas más baratas de la luz</h2>
+        <p>En el PVPC cada hora tiene su precio. Entre la hora más barata y la más cara del mismo día hay a menudo el doble de diferencia, así que mover la lavadora, el lavavajillas, el termo o la carga del coche a las horas verdes del gráfico baja la factura sin gastar menos.</p>
+        <p>Las horas baratas suelen caer de madrugada y, los días de mucho sol, a mediodía, cuando las placas solares llenan la red. Las caras suelen ir de 19:00 a 22:00. Cambian cada día, por eso conviene mirarlo antes de poner un aparato que gaste mucho.</p>
+      </div>
+      <div>
+        <h2>Qué es el PVPC</h2>
+        <p>El PVPC (precio voluntario para el pequeño consumidor) es la tarifa regulada de la luz para casas con hasta 10 kW de potencia. Solo la venden las comercializadoras de referencia y su precio depende cada hora del mercado mayorista.</p>
+        <p>Si tienes una tarifa de mercado libre con precio fijo, este precio no es el que pagas. Te sirve para ver si tu tarifa es cara comparada con la regulada.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="app">
+    <div class="app">
+      <img src="img/icono.png" alt="Icono de Casa en Vatios" width="96" height="96" loading="lazy">
+      <div>
+        <h2>Este precio, en tu móvil, sin abrir la web</h2>
+        <p>Casa en Vatios es una app para Android que enseña el precio de la luz de hoy y de mañana y además mira tu factura.</p>
+        <ul>
+          <li>Widgets para la pantalla de inicio: semáforo del precio ahora, gráfico del día y próximas horas.</li>
+          <li>Lee tu factura con el código QR o una foto y te la explica línea a línea.</li>
+          <li>Compara más de 80 ofertas de luz con tu consumo real. No vendemos luz ni cobramos comisiones.</li>
+          <li>Sin registro y sin anuncios. La factura se lee en el teléfono.</li>
+        </ul>
+        <a class="boton js-play" href="https://play.google.com/store/apps/details?id=es.casaenvatios.app">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8 1 .6l10.6-9.4a.8.8 0 0 0 0-1.2L5 2c-.5-.2-1 .1-1 .6Zm13.4 6.5-2.3 2.1a1 1 0 0 0 0 1.5l2.3 2.1 3-1.7c.8-.5.8-1.7 0-2.2l-3-1.8Z"/></svg>
+          Disponible en Google Play
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="videos">
+    <h2>Vídeos: lo que gasta una casa de verdad, medido</h2>
+    <p>En el canal de YouTube medimos aparatos, placas, batería y facturas de una casa real. Pulsa un vídeo para verlo en YouTube.</p>
+    <div class="videos">
+      <!-- Para añadir un vídeo: copia un bloque y cambia el ID (lo que va después de youtu.be/), el título y la duración. -->
+      <a class="video" href="https://www.youtube.com/watch?v=sqPX4X0Pmbg" target="_blank" rel="noopener">
+        <div class="miniatura"><img src="https://img.youtube.com/vi/sqPX4X0Pmbg/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="dur">3:25</span></div>
+        <div class="titulo">¿Compensa poner la lavadora de madrugada? Medido, con y sin batería</div>
+      </a>
+      <a class="video" href="https://www.youtube.com/watch?v=5_Dl6YdqvYg" target="_blank" rel="noopener">
+        <div class="miniatura"><img src="https://img.youtube.com/vi/5_Dl6YdqvYg/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="dur">5:33</span></div>
+        <div class="titulo">PVPC o mercado libre: cuál me sale más barato con un año de mis datos</div>
+      </a>
+      <a class="video" href="https://www.youtube.com/watch?v=mr0VH8FmsIc" target="_blank" rel="noopener">
+        <div class="miniatura"><img src="https://img.youtube.com/vi/mr0VH8FmsIc/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="dur">2:49</span></div>
+        <div class="titulo">Lo que gastó mi casa en noviembre: 762 kWh, aparato por aparato</div>
+      </a>
+      <a class="video" href="https://www.youtube.com/watch?v=v1WH5nZ4cac" target="_blank" rel="noopener">
+        <div class="miniatura"><img src="https://img.youtube.com/vi/v1WH5nZ4cac/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="dur">2:44</span></div>
+        <div class="titulo">¿Cuánto gasta una nevera? La mía, el doble en verano (medido)</div>
+      </a>
+      <a class="video" href="https://www.youtube.com/watch?v=R9aXsKSyrOw" target="_blank" rel="noopener">
+        <div class="miniatura"><img src="https://img.youtube.com/vi/R9aXsKSyrOw/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="dur">4:01</span></div>
+        <div class="titulo">¿Cuánto cuesta cargar el coche en casa? 7 meses medidos</div>
+      </a>
+      <a class="video" href="https://www.youtube.com/watch?v=LyE1bteeNps" target="_blank" rel="noopener">
+        <div class="miniatura"><img src="https://img.youtube.com/vi/LyE1bteeNps/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="dur">3:08</span></div>
+        <div class="titulo">Secadora vieja vs bomba de calor: lo que gasta cada secado (medido)</div>
+      </a>
+      <a class="video" href="https://www.youtube.com/watch?v=KQIQkJeCAFQ" target="_blank" rel="noopener">
+        <div class="miniatura"><img src="https://img.youtube.com/vi/KQIQkJeCAFQ/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="dur">4:14</span></div>
+        <div class="titulo">¿Merece la pena una batería con placas solares? 8 meses medidos</div>
+      </a>
+      <a class="video" href="https://www.youtube.com/watch?v=M_I2WflSevM" target="_blank" rel="noopener">
+        <div class="miniatura"><img src="https://img.youtube.com/vi/M_I2WflSevM/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="dur">4:02</span></div>
+        <div class="titulo">Lo que producen de verdad unas placas solares de 4 kW: 8 meses medidos</div>
+      </a>
+      <a class="video" href="https://www.youtube.com/watch?v=LVLF5MESGKw" target="_blank" rel="noopener">
+        <div class="miniatura"><img src="https://img.youtube.com/vi/LVLF5MESGKw/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="dur">6:25</span></div>
+        <div class="titulo">Mi casa gasta 577 € al año sin hacer nada: el consumo fantasma</div>
+      </a>
+      <a class="video" href="https://www.youtube.com/watch?v=QRQ3mDFxLGM" target="_blank" rel="noopener">
+        <div class="miniatura"><img src="https://img.youtube.com/vi/QRQ3mDFxLGM/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="dur">3:40</span></div>
+        <div class="titulo">¿Te sobra potencia contratada? Cómo verlo en tu factura y en Datadis</div>
+      </a>
+      <a class="video" href="https://www.youtube.com/watch?v=uVuf8OHUlUs" target="_blank" rel="noopener">
+        <div class="miniatura"><img src="https://img.youtube.com/vi/uVuf8OHUlUs/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="dur">2:07</span></div>
+        <div class="titulo">Cómo leer la factura de la luz en 2 minutos (factura real PVPC 2026)</div>
+      </a>
+    </div>
+    <p style="margin-top:20px"><a class="boton claro" href="https://www.youtube.com/@Casaenvatios" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#d9241b" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8Z"/><path fill="#fff" d="m9.7 15.1 5.9-3.1-5.9-3.1v6.2Z"/></svg>
+      Ver el canal en YouTube</a></p>
+  </section>
+
+  <section id="preguntas">
+    <h2>Preguntas frecuentes</h2>
+    <details class="faq"><summary>¿A qué hora se publica el precio de la luz de mañana?</summary>
+      <p>Red Eléctrica publica el precio PVPC del día siguiente cada tarde, normalmente a partir de las 20:30 (hora peninsular). Esta página lo muestra en cuanto está disponible.</p></details>
+    <details class="faq"><summary>¿Qué es el PVPC?</summary>
+      <p>El PVPC (precio voluntario para el pequeño consumidor) es la tarifa regulada de la luz para hogares con hasta 10 kW de potencia. Su precio cambia cada hora y depende en parte del mercado mayorista. Solo la ofrecen las comercializadoras de referencia.</p></details>
+    <details class="faq"><summary>¿Cuáles son las horas más baratas de la luz?</summary>
+      <p>Cambian cada día. Suelen caer de madrugada y, los días de mucho sol, a mediodía. Las más caras suelen ser entre las 19:00 y las 22:00. Mira el gráfico de hoy para saberlo con exactitud.</p></details>
+    <details class="faq"><summary>¿Los precios llevan impuestos?</summary>
+      <p>No. Son el término de energía del PVPC 2.0TD en euros por kWh, con peajes y cargos incluidos pero sin IVA ni impuesto eléctrico, y sin la parte fija de la potencia.</p></details>
+    <details class="faq"><summary>¿Me sirve si tengo una tarifa de mercado libre?</summary>
+      <p>Solo como referencia. Si tu tarifa tiene precio fijo o por tramos, pagas lo que diga tu contrato y no lo que marca esta página. Para saber si te conviene cambiar, compara con tu consumo real (la app lo hace con tu factura).</p></details>
+  </section>
+
+  <div class="cta-final">
+    <div>
+      <h2>Lleva el precio de la luz en el móvil</h2>
+      <p>Gratis en Google Play. Sin registro y sin anuncios.</p>
+    </div>
+    <a class="boton ambar js-play" href="https://play.google.com/store/apps/details?id=es.casaenvatios.app">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8 1 .6l10.6-9.4a.8.8 0 0 0 0-1.2L5 2c-.5-.2-1 .1-1 .6Zm13.4 6.5-2.3 2.1a1 1 0 0 0 0 1.5l2.3 2.1 3-1.7c.8-.5.8-1.7 0-2.2l-3-1.8Z"/></svg>
+      Descarga Casa en Vatios
+    </a>
+  </div>
+</main>
+
+<footer>
+  <div class="envoltura">
+    <p><strong style="color:#fff">Casa en Vatios</strong> · <a href="https://play.google.com/store/apps/details?id=es.casaenvatios.app">App en Google Play</a> · <a href="https://www.youtube.com/@Casaenvatios" target="_blank" rel="noopener">Canal de YouTube</a></p>
+    <p>Aviso: la información es orientativa. Casa en Vatios no es una comercializadora ni un asesor energético, y no pertenece a la CNMC, a Datadis, a Red Eléctrica ni a ningún organismo público.</p>
+    <p>Fuentes: Red Eléctrica (<a href="https://www.esios.ree.es" target="_blank" rel="noopener">esios.ree.es</a>), precio voluntario para el pequeño consumidor, término de energía del PVPC 2.0TD sin impuestos. Comparador de la CNMC (<a href="https://comparador.cnmc.gob.es" target="_blank" rel="noopener">comparador.cnmc.gob.es</a>) y la web de cada compañía para las tarifas de la app.</p>
+    <p>Esta página no usa cookies ni analítica. Las miniaturas de los vídeos se cargan desde YouTube.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var FUENTE = "https://raw.githubusercontent.com/casaenvatios/tarifas/main/pvpc.json";
+  var DIAS = ["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
+  var MESES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+  var COL = {barato:"#2ea05a", medio:"#ecb22e", caro:"#d64541"};
+
+  // Fecha y hora en la península, la del navegador da igual.
+  function ahoraMadrid(){
+    var f = new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Madrid",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hourCycle:"h23"});
+    var o = {}; f.formatToParts(new Date()).forEach(function(p){o[p.type]=p.value;});
+    return {dia:o.year+"-"+o.month+"-"+o.day, hora:parseInt(o.hour,10)};
+  }
+  function sumaDia(iso, n){
+    var d = new Date(iso+"T12:00:00Z"); d.setUTCDate(d.getUTCDate()+n);
+    return d.toISOString().slice(0,10);
+  }
+  function fechaLarga(iso){
+    var d = new Date(iso+"T12:00:00Z");
+    return DIAS[d.getUTCDay()]+" "+d.getUTCDate()+" de "+MESES[d.getUTCMonth()];
+  }
+  function eur(v, dec){ return v.toFixed(dec||3).replace(".",","); }
+  function hh(i){ return (i<10?"0":"")+i; }
+  // Días de cambio de hora: 23 o 25 precios. Se rotulan en orden.
+  function etiqueta(i, n){
+    if(n===24) return hh(i)+"-"+hh((i+1)%24)+" h";
+    return "Tramo "+(i+1);
+  }
+
+  var datos = null, ahora = ahoraMadrid(), vista = "hoy";
+  var tabHoy = document.getElementById("tab-hoy"), tabMan = document.getElementById("tab-man");
+  var caja = document.getElementById("contenido");
+
+  function pinta(){
+    var dia = vista==="hoy" ? ahora.dia : sumaDia(ahora.dia,1);
+    var d = datos && datos.dias && datos.dias[dia];
+    tabHoy.setAttribute("aria-selected", vista==="hoy");
+    tabMan.setAttribute("aria-selected", vista==="man");
+    if(!d){
+      caja.innerHTML = vista==="man"
+        ? '<p class="fecha">Mañana, '+fechaLarga(dia)+'</p><p class="estado">Red Eléctrica publica el precio de mañana por la tarde, normalmente a partir de las 20:30. Vuelve un poco más tarde o mira el widget de <a href="https://play.google.com/store/apps/details?id=es.casaenvatios.app">la app</a>.</p>'
+        : '<p class="estado">Todavía no hay precio para hoy. Prueba a recargar en unos minutos.</p>';
+      return;
+    }
+    var p = d.p, n = p.length;
+    var orden = p.slice().sort(function(a,b){return a-b;});
+    var t1 = orden[Math.floor(n/3)-1], t2 = orden[Math.floor(2*n/3)-1];
+    function nivel(v){ return v<=t1 ? "barato" : (v<=t2 ? "medio" : "caro"); }
+    var imin = p.indexOf(orden[0]), imax = p.indexOf(orden[n-1]);
+    var media = p.reduce(function(a,b){return a+b;},0)/n;
+    var b = 0, mejor = Infinity;
+    for(var i=0;i<=n-3;i++){ var s=p[i]+p[i+1]+p[i+2]; if(s<mejor){mejor=s;b=i;} }
+    var esHoy = vista==="hoy" && n===24;
+
+    var h = '<p class="fecha">'+(vista==="hoy"?"Hoy":"Mañana")+', '+fechaLarga(dia)+'</p>';
+    h += '<p class="nota">PVPC 2.0TD, término de energía en €/kWh sin impuestos. Hora peninsular.</p>';
+    h += '<div class="tarjetas">';
+    if(esHoy){
+      var pa = p[ahora.hora];
+      h += tarjeta("Ahora ("+hh(ahora.hora)+" h)", eur(pa), "€/kWh · "+({barato:"barata",medio:"normal",caro:"cara"})[nivel(pa)], COL[nivel(pa)]);
+    } else {
+      h += tarjeta("Media del día", eur(media), "€/kWh", "var(--tinta)");
+    }
+    h += tarjeta("Más barata", etiqueta(imin,n), eur(p[imin])+" €/kWh", COL.barato);
+    h += tarjeta("Más cara", etiqueta(imax,n), eur(p[imax])+" €/kWh", COL.caro);
+    h += esHoy ? tarjeta("Media del día", eur(media), "€/kWh", "var(--tinta)")
+               : tarjeta("Diferencia", Math.round((p[imax]/p[imin]-1)*100)+" %", "de la más barata a la más cara", "var(--tinta)");
+    h += '</div>';
+    h += '<p class="consejo"><strong>Lavadora, lavavajillas o coche:</strong> la franja de 3 horas más barata es '+
+         (n===24 ? 'de '+hh(b)+':00 a '+hh((b+3)%24)+':00' : 'la de los tramos '+(b+1)+' a '+(b+3))+
+         ', a una media de '+eur(mejor/3)+' €/kWh.</p>';
+    h += grafico(p, nivel, esHoy ? ahora.hora : -1);
+    h += '<p class="leyenda"><span style="--c:'+COL.barato+'">Horas baratas</span><span style="--c:'+COL.medio+'">Normales</span><span style="--c:'+COL.caro+'">Caras</span></p>';
+    h += '<details class="tabla"><summary>Ver la tabla hora a hora</summary><table><thead><tr><th>Hora</th><th style="text-align:right">€/kWh</th></tr></thead><tbody>';
+    for(var j=0;j<n;j++){
+      h += '<tr'+(esHoy&&j===ahora.hora?' class="ahora"':'')+'><td><span class="punto" style="background:'+COL[nivel(p[j])]+'"></span>'+etiqueta(j,n)+(esHoy&&j===ahora.hora?' (ahora)':'')+'</td><td class="num">'+eur(p[j],4)+'</td></tr>';
+    }
+    h += '</tbody></table></details>';
+    caja.innerHTML = h;
+  }
+
+  function tarjeta(t, v, s, c){
+    return '<div class="tarjeta"><div class="t">'+t+'</div><div class="v" style="color:'+c+'">'+v+'</div><div class="s">'+s+'</div></div>';
+  }
+
+  function grafico(p, nivel, marca){
+    var estrecho = caja.clientWidth < 560;
+    var n=p.length, W=estrecho?420:900, H=estrecho?260:300, x0=estrecho?36:44, y0=14, y1=H-28, ancho=(W-x0-6)/n, cada=estrecho?6:3;
+    var max = Math.max.apply(null,p)*1.08;
+    var paso = max>0.3 ? 0.1 : 0.05;
+    var s = '<svg class="grafico" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Precio de la luz por horas">';
+    for(var v=0; v<=max; v+=paso){
+      var y = y1-(v/max)*(y1-y0);
+      s += '<line x1="'+x0+'" x2="'+W+'" y1="'+y+'" y2="'+y+'" stroke="#eee8de"/>';
+      s += '<text x="'+(x0-6)+'" y="'+(y+4)+'" text-anchor="end">'+eur(v,2)+'</text>';
+    }
+    for(var i=0;i<n;i++){
+      var h=(p[i]/max)*(y1-y0), x=x0+i*ancho;
+      s += '<rect x="'+(x+(estrecho?1.5:3))+'" y="'+(y1-h)+'" width="'+(ancho-(estrecho?3:6))+'" height="'+h+'" rx="4" fill="'+({barato:"#2ea05a",medio:"#ecb22e",caro:"#d64541"})[nivel(p[i])]+'"'+(i===marca?' stroke="#1c2126" stroke-width="2.5"':'')+'><title>'+etiqueta(i,n)+': '+eur(p[i],4)+' €/kWh</title></rect>';
+      if(i%cada===0 || i===marca) s += '<text x="'+(x+ancho/2)+'" y="'+(H-10)+'" text-anchor="middle"'+(i===marca?' style="font-weight:800;fill:#1c2126"':'')+'>'+(n===24?hh(i):(i+1))+'</text>';
+    }
+    return s+'</svg>';
+  }
+
+  tabHoy.addEventListener("click", function(){ vista="hoy"; pinta(); });
+  tabMan.addEventListener("click", function(){ vista="man"; pinta(); });
+
+  fetch(FUENTE, {cache:"no-cache"}).then(function(r){
+    if(!r.ok) throw new Error(r.status); return r.json();
+  }).then(function(j){
+    datos = j; ahora = ahoraMadrid();
+    if(!datos.dias[sumaDia(ahora.dia,1)]) tabMan.textContent = "Mañana (sale por la tarde)";
+    pinta();
+  }).catch(function(){
+    caja.innerHTML = '<p class="estado">No se ha podido cargar el precio. Comprueba la conexión y recarga la página.</p>';
+  });
+})();
+</script>
+</body>
+</html>
