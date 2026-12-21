@@ -237,7 +237,7 @@ footer p{margin:0 0 10px}
         </select>
       </label>
       <label id="c-otro" class="apagado">Potencia (W) <input id="c-w" type="number" min="1" step="50" value="2000" disabled></label>
-      <label id="c-otro2" class="apagado">Horas encendido <input id="c-h" type="number" min="1" max="12" step="1" value="1" disabled></label>
+      <label>Horas encendido <input id="c-h" type="number" min="1" max="12" step="1" value="2"></label>
       <label>Hora de inicio <select id="c-hora"></select></label>
     </div>
     <div id="c-res" class="consejo" aria-live="polite">Cargando precios…</div>
@@ -444,15 +444,21 @@ footer p{margin:0 0 10px}
   for(var k=0;k<24;k++){ var o=document.createElement("option"); o.value=k; o.textContent=hh(k)+":00"; cHora.appendChild(o); }
   cHora.value = ahora.hora;
   function perfil(){
-    if(cAp.value!=="otro") return cAp.value.split(",").map(Number);
-    var w = Math.max(0, parseFloat(document.getElementById("c-w").value)||0)/1000;
     var h = Math.min(12, Math.max(1, parseInt(document.getElementById("c-h").value,10)||1));
+    if(cAp.value!=="otro"){
+      // Aparato medido: el gasto del programa es fijo; si dura más horas, se reparte entre ellas.
+      var base = cAp.value.split(",").map(Number);
+      if(h===base.length) return base;
+      var tot = base.reduce(function(a,b){return a+b;},0), r0=[];
+      for(var j=0;j<h;j++) r0.push(tot/h); return r0;
+    }
+    var w = Math.max(0, parseFloat(document.getElementById("c-w").value)||0)/1000;
     var r=[]; for(var i=0;i<h;i++) r.push(w); return r;
   }
   function calcula(){
     var otro = cAp.value==="otro";
-    ["c-otro","c-otro2"].forEach(function(id){ document.getElementById(id).classList.toggle("apagado", !otro); });
-    document.getElementById("c-w").disabled = !otro; document.getElementById("c-h").disabled = !otro;
+    document.getElementById("c-otro").classList.toggle("apagado", !otro);
+    document.getElementById("c-w").disabled = !otro;
     var d = datos && datos.dias && datos.dias[ahora.dia];
     if(!d || d.p.length!==24){ cRes.textContent = "Hoy no hay precios por horas para calcular."; return; }
     var m = datos.dias[sumaDia(ahora.dia,1)];
@@ -468,6 +474,7 @@ footer p{margin:0 0 10px}
     cRes.innerHTML = "<strong>Empezando a las "+hh(hs)+":00 cuesta "+euros(cs)+"</strong> "+(conImp?"con impuestos":"sin impuestos")+". "+
       "La hora más barata para empezar hoy es las "+hh(mejor.h)+":00 ("+euros(mejor.c)+") y la más cara las "+hh(peor.h)+":00 ("+euros(peor.c)+").";
   }
+  cAp.addEventListener("change", function(){ if(cAp.value!=="otro") document.getElementById("c-h").value = cAp.value.split(",").length; });
   [cAp, cHora, document.getElementById("c-w"), document.getElementById("c-h")].forEach(function(el){ el.addEventListener("input", calcula); el.addEventListener("change", calcula); });
 
   tabHoy.addEventListener("click", function(){ vista="hoy"; pinta(); });
