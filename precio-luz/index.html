@@ -56,6 +56,9 @@ nav.top a:hover{color:#fff}
 .pestanas button{font:inherit;font-weight:700;border:1px solid var(--linea);background:var(--fondo);color:var(--tinta);padding:8px 16px;border-radius:999px;cursor:pointer}
 .pestanas button[aria-selected="true"]{background:var(--verde);border-color:var(--verde);color:#fff}
 .pestanas button:disabled{opacity:.45;cursor:default}
+.mandos{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.mandos .pestanas{margin-bottom:0}
+.pestanas.imp button{font-size:14px;padding:6px 12px}
 .fecha{font-size:22px;font-weight:800;margin:8px 0 2px}
 .nota{color:var(--suave);font-size:14px;margin:0}
 .tarjetas{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
@@ -152,7 +155,7 @@ footer p{margin:0 0 10px}
         {"@type":"Question","name":"¿Cuáles son las horas más baratas de la luz?",
          "acceptedAnswer":{"@type":"Answer","text":"Cambian cada día. Suelen caer de madrugada y, los días de mucho sol, a mediodía. Las más caras suelen ser entre las 19:00 y las 22:00. Mira el gráfico de hoy para saberlo con exactitud."}},
         {"@type":"Question","name":"¿Los precios llevan impuestos?",
-         "acceptedAnswer":{"@type":"Answer","text":"No. Son el término de energía del PVPC 2.0TD en euros por kWh, con peajes y cargos incluidos pero sin IVA ni impuesto eléctrico, y sin la parte fija de la potencia."}},
+         "acceptedAnswer":{"@type":"Answer","text":"Puedes verlos de las dos formas. Con impuestos, el precio lleva el impuesto eléctrico (5,11 %) y el IVA (21 %): es lo que pagas por cada kWh. Sin impuestos, es el precio tal como lo publica Red Eléctrica. En los dos casos falta la parte fija de la potencia."}},
         {"@type":"Question","name":"¿Me sirve si tengo una tarifa de mercado libre?",
          "acceptedAnswer":{"@type":"Answer","text":"Solo como referencia. Si tu tarifa tiene precio fijo o por tramos, pagas lo que diga tu contrato y no lo que marca esta página. Para saber si te conviene cambiar, compara con tu consumo real."}}
       ]
@@ -196,9 +199,15 @@ footer p{margin:0 0 10px}
 <main class="envoltura">
 
   <div class="panel" id="precio" aria-live="polite">
-    <div class="pestanas" role="tablist">
-      <button role="tab" id="tab-hoy" aria-selected="true">Hoy</button>
-      <button role="tab" id="tab-man" aria-selected="false">Mañana</button>
+    <div class="mandos">
+      <div class="pestanas" role="tablist">
+        <button role="tab" id="tab-hoy" aria-selected="true">Hoy</button>
+        <button role="tab" id="tab-man" aria-selected="false">Mañana</button>
+      </div>
+      <div class="pestanas imp" role="group" aria-label="Impuestos">
+        <button id="imp-con" aria-pressed="true" aria-selected="true">Con impuestos</button>
+        <button id="imp-sin" aria-pressed="false" aria-selected="false">Sin impuestos</button>
+      </div>
     </div>
     <div id="contenido"><p class="estado">Cargando el precio de la luz…</p></div>
   </div>
@@ -302,7 +311,7 @@ footer p{margin:0 0 10px}
     <details class="faq"><summary>¿Cuáles son las horas más baratas de la luz?</summary>
       <p>Cambian cada día. Suelen caer de madrugada y, los días de mucho sol, a mediodía. Las más caras suelen ser entre las 19:00 y las 22:00. Mira el gráfico de hoy para saberlo con exactitud.</p></details>
     <details class="faq"><summary>¿Los precios llevan impuestos?</summary>
-      <p>No. Son el término de energía del PVPC 2.0TD en euros por kWh, con peajes y cargos incluidos pero sin IVA ni impuesto eléctrico, y sin la parte fija de la potencia.</p></details>
+      <p>Puedes verlos de las dos formas. Con impuestos, el precio lleva el impuesto eléctrico (5,11 %) y el IVA (21 %): es lo que pagas por cada kWh. Sin impuestos, es el precio tal como lo publica Red Eléctrica. En los dos casos falta la parte fija de la potencia.</p></details>
     <details class="faq"><summary>¿Me sirve si tengo una tarifa de mercado libre?</summary>
       <p>Solo como referencia. Si tu tarifa tiene precio fijo o por tramos, pagas lo que diga tu contrato y no lo que marca esta página. Para saber si te conviene cambiar, compara con tu consumo real (la app lo hace con tu factura).</p></details>
   </section>
@@ -323,7 +332,7 @@ footer p{margin:0 0 10px}
   <div class="envoltura">
     <p><strong style="color:#fff">Casa en Vatios</strong> · <a href="https://play.google.com/store/apps/details?id=es.casaenvatios.app">App en Google Play</a> · <a href="https://www.youtube.com/@Casaenvatios" target="_blank" rel="noopener">Canal de YouTube</a></p>
     <p>Aviso: la información es orientativa. Casa en Vatios no es una comercializadora ni un asesor energético, y no pertenece a la CNMC, a Datadis, a Red Eléctrica ni a ningún organismo público.</p>
-    <p>Fuentes: Red Eléctrica (<a href="https://www.esios.ree.es" target="_blank" rel="noopener">esios.ree.es</a>), precio voluntario para el pequeño consumidor, término de energía del PVPC 2.0TD sin impuestos. Comparador de la CNMC (<a href="https://comparador.cnmc.gob.es" target="_blank" rel="noopener">comparador.cnmc.gob.es</a>) y la web de cada compañía para las tarifas de la app.</p>
+    <p>Fuentes: Red Eléctrica (<a href="https://www.esios.ree.es" target="_blank" rel="noopener">esios.ree.es</a>), precio voluntario para el pequeño consumidor, término de energía del PVPC 2.0TD. Impuesto eléctrico e IVA: los mismos que usa la app. Comparador de la CNMC (<a href="https://comparador.cnmc.gob.es" target="_blank" rel="noopener">comparador.cnmc.gob.es</a>) y la web de cada compañía para las tarifas de la app.</p>
     <p>Esta página no usa cookies ni analítica. Las miniaturas de los vídeos se cargan desde YouTube.</p>
   </div>
 </footer>
@@ -357,7 +366,11 @@ footer p{margin:0 0 10px}
     return "Tramo "+(i+1);
   }
 
-  var datos = null, ahora = ahoraMadrid(), vista = "hoy";
+  var datos = null, ahora = ahoraMadrid(), vista = "hoy", conImp = true;
+  // Mismos impuestos que la app (reglas.json); si no carga, los valores de diciembre de 2026.
+  var fiscal = {impuesto_electrico:0.05112696, iva:0.21};
+  var impCon = document.getElementById("imp-con"), impSin = document.getElementById("imp-sin");
+  function pct(x){ return (Math.round(x*10000)/100).toString().replace(".",",")+" %"; }
   var tabHoy = document.getElementById("tab-hoy"), tabMan = document.getElementById("tab-man");
   var caja = document.getElementById("contenido");
 
@@ -372,7 +385,10 @@ footer p{margin:0 0 10px}
         : '<p class="estado">Todavía no hay precio para hoy. Prueba a recargar en unos minutos.</p>';
       return;
     }
-    var p = d.p, n = p.length;
+    var factor = conImp ? (1+fiscal.impuesto_electrico)*(1+fiscal.iva) : 1;
+    impCon.setAttribute("aria-pressed", conImp); impCon.setAttribute("aria-selected", conImp);
+    impSin.setAttribute("aria-pressed", !conImp); impSin.setAttribute("aria-selected", !conImp);
+    var p = d.p.map(function(v){ return v*factor; }), n = p.length;
     var orden = p.slice().sort(function(a,b){return a-b;});
     var t1 = orden[Math.floor(n/3)-1], t2 = orden[Math.floor(2*n/3)-1];
     function nivel(v){ return v<=t1 ? "barato" : (v<=t2 ? "medio" : "caro"); }
@@ -383,7 +399,9 @@ footer p{margin:0 0 10px}
     var esHoy = vista==="hoy" && n===24;
 
     var h = '<p class="fecha">'+(vista==="hoy"?"Hoy":"Mañana")+', '+fechaLarga(dia)+'</p>';
-    h += '<p class="nota">PVPC 2.0TD, término de energía en €/kWh sin impuestos. Hora peninsular.</p>';
+    h += '<p class="nota">'+(conImp
+      ? 'PVPC 2.0TD en €/kWh con impuesto eléctrico ('+pct(fiscal.impuesto_electrico)+') e IVA ('+pct(fiscal.iva)+'): lo que pagas por cada kWh, sin la potencia. Hora peninsular.'
+      : 'PVPC 2.0TD en €/kWh sin impuestos, tal como lo publica Red Eléctrica. Hora peninsular.')+'</p>';
     h += '<div class="tarjetas">';
     if(esHoy){
       var pa = p[ahora.hora];
@@ -434,6 +452,14 @@ footer p{margin:0 0 10px}
 
   tabHoy.addEventListener("click", function(){ vista="hoy"; pinta(); });
   tabMan.addEventListener("click", function(){ vista="man"; pinta(); });
+  impCon.addEventListener("click", function(){ conImp=true; if(datos) pinta(); });
+  impSin.addEventListener("click", function(){ conImp=false; if(datos) pinta(); });
+  fetch("https://raw.githubusercontent.com/casaenvatios/tarifas/main/reglas.json", {cache:"no-cache"})
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(j){
+      var f = j && j.fiscal;
+      if(f && f.impuesto_electrico>0 && f.impuesto_electrico<0.2 && f.iva>0 && f.iva<0.3){ fiscal = f; if(datos) pinta(); }
+    }).catch(function(){});
 
   fetch(FUENTE, {cache:"no-cache"}).then(function(r){
     if(!r.ok) throw new Error(r.status); return r.json();
