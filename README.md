@@ -38,3 +38,7 @@ Para cambiar las ofertas manuales, los impuestos o el término de potencia del P
 ## Licencia de los datos
 
 Los datos de `reglas.json` se publican con licencia [Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es), la misma de los datos de la CNMC. La CNMC no se hace responsable del uso que se haga de esta información ni tiene ningún acuerdo con Casa en Vatios. Los precios del PVPC son datos públicos de Red Eléctrica (ESIOS).
+
+## Web «Precio de la luz»
+
+En `precio-luz/` está la web https://casaenvatios.github.io/tarifas/precio-luz/ (precio de hoy y mañana, vídeos del canal y enlace a la app). La tarea `.github/workflows/web.yml` ejecuta `generar_web.py` varias veces al día: escribe en HTML el precio de hoy en la página principal, una página por día en `precio-luz/dias/` y el `sitemap.xml`. Solo lee `pvpc.json` y `reglas.json`. No borrar `precio-luz/googlefac7e66b1a98fe39.html` (verificación de Google Search Console).
