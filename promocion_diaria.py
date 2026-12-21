@@ -33,7 +33,7 @@ URL_BASE = f'https://raw.githubusercontent.com/{REPO}/promo'
 DIAS = ['lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo']
 MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre',
          'octubre', 'noviembre', 'diciembre']
-HASHTAGS = '#preciodelaluz #preciodelaluzhoy #PVPC #tarifaluz #ahorroenergetico #facturadelaluz'
+HASHTAGS = '#preciodelaluz #preciodelaluzhoy #pvpc #compararTarifasLuz #facturadelaluz'
 
 
 # ---------------------------------------------------------------- datos
@@ -92,12 +92,15 @@ def cent(v):
 
 def texto_tiktok(r):
     p = r['p']
-    return (f"Precio de la luz hoy, {r['fecha']}.\n\n"
+    # la primera línea tiene que empezar por «Precio de la luz hoy» (la tarea de Metricool la usa para no duplicar)
+    return (f"Precio de la luz hoy, {r['fecha']}: {cent(p[r['imax']])} c€/kWh a las {r['imax']} h, la hora más cara.\n\n"
             f"La hora más barata: de {r['imin']} a {r['imin'] + 1} h ({cent(p[r['imin']])} c€/kWh).\n"
-            f"La más cara: de {r['imax']} a {r['imax'] + 1} h ({cent(p[r['imax']])} c€/kWh).\n"
             f"Si puedes, pon la lavadora o el lavavajillas de {r['b']:02d}:00 a {r['b'] + 3:02d}:00.\n\n"
             "Precio PVPC (tarifa regulada 2.0TD), término de energía sin impuestos. Fuente: Red Eléctrica.\n\n"
-            "Míralo cada día en tu móvil con los widgets de Casa en Vatios. Enlace en la bio.\n\n"
+            "Precio de la luz hoy y mañana y comparador de tarifas con tu factura: "
+            "app gratis Casa en Vatios en Google Play.\n"
+            "https://play.google.com/store/apps/details?id=es.casaenvatios.app\n"
+            "App independiente: no pertenece a CNMC, Datadis ni Red Eléctrica.\n\n"
             + HASHTAGS)
 
 
