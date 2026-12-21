@@ -70,6 +70,8 @@ tr.ahora td{background:#fff6dd;font-weight:700}
 .enlaces-aparatos{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none}
 .enlaces-aparatos a{display:inline-block;padding:8px 14px;border:1px solid var(--linea);border-radius:999px;background:#fff;text-decoration:none;font-weight:600}
 h3.tema{margin:26px 0 12px}
+.calc label.apagado{opacity:.45}
+.calc input:disabled{background:#eceae4;color:#8a8f94;cursor:not-allowed}
 
 /* secciones */
 section{padding:40px 0 8px}
