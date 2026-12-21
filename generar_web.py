@@ -30,6 +30,48 @@ MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto
          "septiembre", "octubre", "noviembre", "diciembre"]
 COL = {"barato": "#2ea05a", "medio": "#ecb22e", "caro": "#d64541"}
 
+# Vídeos del canal por tema (los públicos). Para añadir uno: su ID (lo que va tras youtu.be/), título y duración.
+TEMAS = ["Electrodomésticos medidos", "Coche eléctrico", "Placas solares y batería",
+         "Factura y tarifas", "Lo que gasta la casa"]
+VIDEOS = [
+    ("sqPX4X0Pmbg", "¿Compensa poner la lavadora de madrugada? Medido, con y sin batería", "3:25", "Electrodomésticos medidos"),
+    ("v1WH5nZ4cac", "¿Cuánto gasta una nevera? La mía, el doble en verano (medido)", "2:44", "Electrodomésticos medidos"),
+    ("LyE1bteeNps", "Secadora vieja vs bomba de calor: lo que gasta cada secado (medido)", "3:08", "Electrodomésticos medidos"),
+    ("R9aXsKSyrOw", "¿Cuánto cuesta cargar el coche en casa? 7 meses medidos", "4:01", "Coche eléctrico"),
+    ("M_I2WflSevM", "Lo que producen de verdad unas placas solares de 4 kW: 8 meses medidos", "4:02", "Placas solares y batería"),
+    ("KQIQkJeCAFQ", "¿Merece la pena una batería con placas solares? 8 meses medidos", "4:14", "Placas solares y batería"),
+    ("5_Dl6YdqvYg", "PVPC o mercado libre: cuál me sale más barato con un año de mis datos", "5:33", "Factura y tarifas"),
+    ("uVuf8OHUlUs", "Cómo leer la factura de la luz en 2 minutos (factura real PVPC 2026)", "2:07", "Factura y tarifas"),
+    ("QRQ3mDFxLGM", "¿Te sobra potencia contratada? Cómo verlo en tu factura y en Datadis", "3:40", "Factura y tarifas"),
+    ("mr0VH8FmsIc", "Lo que gastó mi casa en noviembre: 762 kWh, aparato por aparato", "2:49", "Lo que gasta la casa"),
+    ("LVLF5MESGKw", "Mi casa gasta 577 € al año sin hacer nada: el consumo fantasma", "6:25", "Lo que gasta la casa"),
+]
+
+# Aparatos medidos en casa (cifras de los vídeos). perfil = kWh en cada hora desde que se enciende.
+APARATOS = [
+    dict(slug="cuanto-cuesta-poner-la-lavadora", nombre="la lavadora", corto="Lavadora",
+         titulo="Cuánto cuesta poner la lavadora hoy", perfil=[0.8, 0.1], video="sqPX4X0Pmbg",
+         medido="Un lavado normal gasta entre 0,8 y 1,0 kWh, y casi todo en la primera hora, que es cuando calienta el agua. "
+                "Lo medimos con un enchufe medidor durante todo noviembre de 2026: 19,85 kWh en 18 días de uso."),
+    dict(slug="cuanto-cuesta-poner-el-lavavajillas", nombre="el lavavajillas", corto="Lavavajillas",
+         titulo="Cuánto cuesta poner el lavavajillas hoy", perfil=[0.75, 0.5], video="sqPX4X0Pmbg",
+         medido="Un lavado gasta entre 1,18 y 1,34 kWh, repartidos en unas dos horas. "
+                "Lo medimos con un enchufe medidor en noviembre de 2026: 22,5 kWh en 18 lavados."),
+    dict(slug="cuanto-cuesta-poner-la-secadora", nombre="la secadora", corto="Secadora",
+         titulo="Cuánto cuesta poner la secadora hoy", perfil=[1.44], video="LyE1bteeNps",
+         medido="Nuestra secadora vieja, de resistencia, gastaba 1,44 kWh de media por secado (12 secados medidos en primavera de 2026). "
+                "La nueva, con bomba de calor, gasta 0,47 kWh por secado (18 secados medidos en otoño): un tercio.",
+         otro=("con bomba de calor", [0.3, 0.17]), col="De resistencia"),
+    dict(slug="cuanto-cuesta-cargar-el-coche-electrico", nombre="la carga del coche", corto="Cargar el coche",
+         titulo="Cuánto cuesta cargar el coche eléctrico en casa hoy", perfil=[3.27, 3.27, 3.27], video="R9aXsKSyrOw",
+         medido="Una carga completa de nuestro híbrido enchufable son 9,8 kWh de media, a unos 3,2 kW, así que tarda unas tres horas. "
+                "Lo medimos en el cargador de mayo a noviembre de 2026: 1.549 kWh, unos 221 al mes."),
+    dict(slug="cuanto-gasta-una-nevera", nombre="la nevera", corto="Nevera",
+         titulo="Cuánto gasta una nevera al día con el precio de hoy", perfil=None, dia_kwh=0.89, video="v1WH5nZ4cac",
+         medido="La nevera de la cocina gastó 6,21 kWh por semana en noviembre de 2026 (unos 0,89 kWh al día) y 11,38 en julio, "
+                "casi el doble, porque dentro de casa hacía 30 °C. Medido con un enchufe medidor."),
+]
+
 
 def fecha_larga(iso, año=True):
     d = dt.date.fromisoformat(iso)
@@ -228,6 +270,121 @@ def pagina_dia(iso, p0, f, fiscal, anterior, siguiente):
 """
 
 
+def miniatura(vid, titulo, dur):
+    return (f'<a class="video" href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener">'
+            f'<div class="miniatura"><img src="https://img.youtube.com/vi/{vid}/hqdefault.jpg" alt="" loading="lazy">'
+            f'<span class="play"></span><span class="dur">{dur}</span></div><div class="titulo">{html.escape(titulo)}</div></a>')
+
+
+def bloque_videos():
+    out = []
+    for t in TEMAS:
+        vs = [v for v in VIDEOS if v[3] == t]
+        if vs:
+            out.append(f'<h3 class="tema">{t}</h3><div class="videos">' + "".join(miniatura(*v[:3]) for v in vs) + "</div>")
+    return "".join(out)
+
+
+def coste(perfil, serie, h):
+    if h + len(perfil) > len(serie):
+        return None
+    return sum(e * serie[h + i] for i, e in enumerate(perfil))
+
+
+def euros(c):
+    return f"{round(c * 100)} céntimos" if c < 1 else f"{eur(c, 2)} €"
+
+
+def pagina_aparato(a, iso, p0, manana, f, fiscal):
+    p = [v * f for v in p0]
+    url = f"{URL}{a['slug']}/"
+    vid = next(v for v in VIDEOS if v[0] == a["video"])
+    fecha = fecha_larga(iso)
+    if a.get("perfil") is None:
+        media = sum(p) / len(p)
+        dia = a["dia_kwh"] * media
+        rapida = (f"Con el precio de la luz de hoy ({fecha}), una nevera como la nuestra cuesta unos {euros(dia)} al día "
+                  f"({eur(a['dia_kwh'], 2)} kWh a {eur(media)} €/kWh de media con impuestos). Al mes, unos {eur(dia * 30, 2)} €. "
+                  "Aquí la hora no importa: la nevera funciona todo el día.")
+        cuerpo = ""
+        desc = f"Una nevera como la nuestra cuesta hoy unos {euros(dia)} al día con el PVPC. Medido con enchufe medidor."
+    else:
+        serie = p + ([v * f for v in manana] if manana and len(manana) == 24 else [])
+        filas, res = [], []
+        for h in range(24):
+            c = coste(a["perfil"], serie, h)
+            if c is not None:
+                res.append((h, c))
+        mejor, peor = min(res, key=lambda x: x[1]), max(res, key=lambda x: x[1])
+        rapida = (f"Hoy, {fecha}, poner {a['nombre']} cuesta {euros(mejor[1])} si empiezas a las {hh(mejor[0])}:00, la hora más barata, "
+                  f"y {euros(peor[1])} si empiezas a las {hh(peor[0])}:00, la más cara. Precio PVPC con impuestos.")
+        desc = (f"Hoy poner {a['nombre']} cuesta {euros(mejor[1])} a las {hh(mejor[0])}:00 y {euros(peor[1])} a las {hh(peor[0])}:00 "
+                "con el PVPC. Con lo que gasta de verdad, medido en casa.")
+        extra = a.get("otro")
+        cab = f'<th style="text-align:right">{a.get("col", "Coste")}</th>' + (f'<th style="text-align:right">{extra[0].capitalize()}</th>' if extra else "")
+        for h, c in res:
+            c2 = coste(extra[1], serie, h) if extra else None
+            filas.append(f'<tr{" class=\"ahora\"" if h == mejor[0] else ""}><td>{hh(h)}:00</td><td class="num">{euros(c)}</td>'
+                         + (f'<td class="num">{euros(c2) if c2 is not None else "–"}</td>' if extra else "") + "</tr>")
+        cuerpo = ('<h2>Lo que cuesta según la hora a la que lo pongas</h2>'
+                  '<p>Coste de un uso completo empezando a cada hora, con el precio PVPC de hoy (y el de mañana para lo que acaba después de medianoche). '
+                  'En amarillo, la hora más barata.</p>'
+                  f'<table><thead><tr><th>Empieza a las</th>{cab}</tr></thead><tbody>{"".join(filas)}</tbody></table>')
+    pct = lambda x: eur(x * 100, 2).rstrip("0").rstrip(",") + " %"
+    otras = "".join(f'<li><a href="../{b["slug"]}/">{b["corto"]}</a></li>' for b in APARATOS if b is not a)
+    ld = {"@context": "https://schema.org", "@type": "WebPage", "name": a["titulo"], "description": desc, "url": url,
+          "inLanguage": "es-ES", "dateModified": iso, "isPartOf": {"@type": "WebSite", "name": "Casa en Vatios", "url": URL}}
+    return f"""<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(a['titulo'])} | Casa en Vatios</title>
+<meta name="description" content="{html.escape(desc)}">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="{html.escape(a['titulo'])}">
+<meta property="og:description" content="{html.escape(desc)}">
+<meta property="og:image" content="https://img.youtube.com/vi/{vid[0]}/hqdefault.jpg">
+<meta property="og:url" content="{url}">
+<meta name="theme-color" content="#0b6e5e">
+<link rel="icon" type="image/png" href="../img/icono.png">
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+</head>
+<body>
+{cabecera("../")}
+<main class="envoltura">
+  <section>
+    <h1 style="font-size:clamp(26px,4.5vw,38px);line-height:1.2;margin:0 0 14px">{html.escape(a['titulo'])}</h1>
+    <div class="consejo"><strong>Respuesta rápida:</strong> {rapida}</div>
+    <h2>Lo que gasta de verdad (medido)</h2>
+    <p>{a['medido']}</p>
+    <div class="videos" style="grid-template-columns:minmax(0,420px)">{miniatura(*vid[:3])}</div>
+    {cuerpo}
+    <h2>Cómo lo calculamos</h2>
+    <p>Multiplicamos lo que gasta el aparato en cada hora (medido en nuestra casa) por el precio del PVPC de esa hora,
+    con impuesto eléctrico ({pct(fiscal['impuesto_electrico'])}) e IVA ({pct(fiscal['iva'])}). No incluye la parte fija de la potencia.
+    Si tienes una tarifa con precio fijo, la hora no cambia lo que pagas. Para tu aparato, usa <a href="../#calculadora">la calculadora</a>.
+    Esta página se actualiza sola cada día con el precio de Red Eléctrica.</p>
+    <h2>Otros aparatos</h2>
+    <ul class="enlaces-aparatos">{otras}</ul>
+  </section>
+  <div class="cta-final">
+    <div>
+      <h2>Mira tu factura, no la nuestra</h2>
+      <p>La app lee tu factura y compara tarifas con tu consumo real. Gratis, sin registro y sin anuncios.</p>
+    </div>
+    <a class="boton ambar" href="{PLAY}">Descarga Casa en Vatios</a>
+  </div>
+</main>
+{PIE}
+</body>
+</html>
+"""
+
+
 def pagina_lista(dias):
     por_mes = {}
     for d in sorted(dias, reverse=True):
@@ -312,9 +469,16 @@ def main():
     if hoy_s in pvpc:
         principal = reemplaza(principal, "PRE", bloque_principal(hoy_s, pvpc[hoy_s]["p"], f))
     principal = reemplaza(principal, "DIAS", enlaces_principal(dias, hoy_s, mañana_s))
+    principal = reemplaza(principal, "VIDEOS", bloque_videos())
+    principal = reemplaza(principal, "APARATOS", '<h3>Cuánto cuesta hoy cada aparato, uno a uno</h3><ul class="enlaces-aparatos">' +
+                          "".join(f'<li><a href="{a["slug"]}/">{a["corto"]}</a></li>' for a in APARATOS) + "</ul>")
+    if hoy_s in pvpc:
+        for a in APARATOS:
+            escribe(os.path.join(WEB, a["slug"], "index.html"),
+                    pagina_aparato(a, hoy_s, pvpc[hoy_s]["p"], pvpc.get(mañana_s, {}).get("p"), f, fiscal))
     escribe(ruta, principal)
 
-    urls = [(URL, hoy_s), (URL + "dias/", dias[-1] if dias else hoy_s)] + [(f"{URL}dias/{d}/", d) for d in dias]
+    urls = [(URL, hoy_s), (URL + "dias/", dias[-1] if dias else hoy_s)] + [(f"{URL}{a['slug']}/", hoy_s) for a in APARATOS] + [(f"{URL}dias/{d}/", d) for d in dias]
     escribe(os.path.join(WEB, "sitemap.xml"),
             '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
             "".join(f"  <url><loc>{u}</loc><lastmod>{m}</lastmod></url>\n" for u, m in urls) + "</urlset>\n")
