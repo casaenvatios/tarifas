@@ -1559,6 +1559,22 @@
    "origen": "cnmc"
   },
   {
+   "id": "cnmc-octopus-energy-octopus-go-vehiculo-electrico",
+   "nombre": "Octopus Energy · OCTOPUS GO (Vehículo eléctrico)",
+   "punta": 0.348,
+   "llano": 0.348,
+   "valle": 0.134,
+   "potencia_p1": 0.12,
+   "potencia_p2": 0.08,
+   "excedentes": null,
+   "vigencia": "Oferta hasta el 31/1/2027, revisión de precios anual",
+   "valido_hasta": "2027-01-31",
+   "fuente": "https://octopusenergy.es/precios/tarifa-ev?",
+   "comprobado": "2026-12-23",
+   "nota": "Válida sólo para consumidores domésticos.",
+   "origen": "cnmc"
+  },
+  {
    "id": "cnmc-octopus-energy-octopus-solar",
    "nombre": "Octopus Energy · OCTOPUS SOLAR",
    "punta": 0.244,
@@ -2500,23 +2516,6 @@
    "nota": "Precio medio del primer año: los primeros 12 meses tienen otro precio o descuento. Válida para cualquier consumidor.",
    "origen": "cnmc",
    "dudosa": "potencia de valle muy distinta de la de sus otros planes (0.082781 frente a 0.036905 €/kW día)"
-  },
-  {
-   "id": "cnmc-octopus-energy-octopus-go-vehiculo-electrico",
-   "nombre": "Octopus Energy · OCTOPUS GO (Vehículo eléctrico)",
-   "punta": 0.348,
-   "llano": 0.348,
-   "valle": 0.134,
-   "potencia_p1": 0.12,
-   "potencia_p2": 0.08,
-   "excedentes": null,
-   "vigencia": "Oferta hasta el 31/1/2027, revisión de precios anual",
-   "valido_hasta": "2027-01-31",
-   "fuente": "https://octopusenergy.es/precios/tarifa-ev?",
-   "comprobado": "2026-12-23",
-   "nota": "Válida sólo para consumidores domésticos.",
-   "origen": "cnmc",
-   "dudosa": "potencia de valle ha cambiado más de un 20 % desde ayer (0.1 -> 0.08)"
   },
   {
    "id": "cnmc-repsol-tarifa-plan-ahorro-plus-con-mantenimiento-luz",
