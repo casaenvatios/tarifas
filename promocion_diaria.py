@@ -9,8 +9,8 @@ El flujo sube esa carpeta a la rama «promo»; una rutina corta de Claude lee me
 los dos posts en Metricool (esa cuenta no tiene API, solo el conector de Claude).
 
 Uso: python promocion_diaria.py --salida out [--dia AAAA-MM-DD] [--pvpc pvpc.json] [--url-base URL]
-Por defecto el día es mañana en Madrid. Si pvpc.json aún no trae el día, lo pide directamente a
-ESIOS (Red Eléctrica); si tampoco está, termina sin error (la siguiente pasada lo reintenta).
+Por defecto el día es mañana en Madrid (o el propio día si aún no son las 9:00). Si pvpc.json
+aún no trae el día, lo pide directamente a ESIOS (Red Eléctrica); si tampoco está, termina sin error (la siguiente pasada lo reintenta).
 Si la rama promo ya tiene el material de ese día, no hace nada.
 Salida para GitHub Actions (GITHUB_OUTPUT): hay=true solo si hay material nuevo que publicar.
 """
@@ -38,13 +38,14 @@ HASHTAGS = '#preciodelaluz #preciodelaluzhoy #pvpc #compararTarifasLuz #facturad
 
 # ---------------------------------------------------------------- datos
 
-def manana_madrid():
+def dia_a_preparar():
+    """El día del próximo post de las 9:00: mañana, o el propio día si la pasada llega de madrugada."""
     try:
         from zoneinfo import ZoneInfo
-        hoy = dt.datetime.now(ZoneInfo(TZ)).date()
+        ahora = dt.datetime.now(ZoneInfo(TZ))
     except Exception:  # noqa: BLE001  (sin base de zonas horarias: UTC+1 basta para decidir el día)
-        hoy = (dt.datetime.utcnow() + dt.timedelta(hours=1)).date()
-    return hoy + dt.timedelta(days=1)
+        ahora = dt.datetime.utcnow() + dt.timedelta(hours=1)
+    return ahora.date() if ahora.hour < 9 else ahora.date() + dt.timedelta(days=1)
 
 
 def precios_del_dia(dia, ruta_pvpc):
@@ -231,13 +232,13 @@ def salida_github(**kv):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('--dia', help='AAAA-MM-DD (por defecto, mañana en Madrid)')
+    ap.add_argument('--dia', help='AAAA-MM-DD (por defecto, el del próximo post de las 9:00)')
     ap.add_argument('--pvpc', default=os.path.join(AQUI, 'pvpc.json'))
     ap.add_argument('--salida', default='out')
     ap.add_argument('--url-base', default=URL_BASE, help='URL pública donde acabarán los archivos')
     ap.add_argument('--forzar', action='store_true', help='generar aunque la rama promo ya lo tenga')
     a = ap.parse_args()
-    dia = dt.date.fromisoformat(a.dia) if a.dia else manana_madrid()
+    dia = dt.date.fromisoformat(a.dia) if a.dia else dia_a_preparar()
 
     if not a.forzar and ya_publicado(a.url_base, dia):
         print(f'El material del {dia} ya está publicado. Nada que hacer.')

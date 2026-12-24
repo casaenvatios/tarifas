@@ -10,12 +10,14 @@ on:
     # Red Eléctrica publica el día siguiente hacia las 20:15 (hora de Madrid). Varias pasadas
     # porque GitHub lanza las tareas con retraso; si ya está hecho o aún no hay precios, la pasada
     # termina sin hacer nada.
-    - cron: '25 18,19,20 * * *'
-    - cron: '55 18,19,20 * * *'
+    # GitHub se salta la mayoría y retrasa el resto varias horas (a menudo pasada la medianoche),
+    # así que empiezan a media tarde para que alguna caiga entre las 20:30 y las 22:30.
+    - cron: '23 14-20 * * *'
+    - cron: '53 14-20 * * *'
   workflow_dispatch:
     inputs:
       dia:
-        description: 'Día a preparar (AAAA-MM-DD). Vacío = mañana.'
+        description: 'Día a preparar (AAAA-MM-DD). Vacío = el del próximo post de las 9:00.'
         required: false
         default: ''
 
