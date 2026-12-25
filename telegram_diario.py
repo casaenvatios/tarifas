@@ -86,8 +86,10 @@ def llamar(token, metodo, campos, foto=None):
                           'Content-Type: image/jpeg\r\n\r\n'.encode() + f.read() + b'\r\n')
     partes.append(f'--{sep}--\r\n'.encode())
     for intento in range(3):
-        req = urllib.request.Request(f'https://api.telegram.org/bot{token}/{metodo}', data=b''.join(partes),
-                                     headers={'Content-Type': f'multipart/form-data; boundary={sep}'})
+        # Sin campos (getMe) va sin cuerpo: Telegram rechaza un formulario vacío.
+        req = urllib.request.Request(f'https://api.telegram.org/bot{token}/{metodo}',
+                                     data=b''.join(partes) if campos else None,
+                                     headers={'Content-Type': f'multipart/form-data; boundary={sep}'} if campos else {})
         try:
             with urllib.request.urlopen(req, timeout=60) as resp:
                 return json.load(resp)['result']
