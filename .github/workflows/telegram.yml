@@ -1,0 +1,80 @@
+name: Canal de Telegram (precio de la luz de mañana)
+
+# Publica cada tarde en el canal el precio de la luz de mañana. No toca main: la marca del último
+# día publicado va en la rama «telegram-estado». Necesita el secreto TELEGRAM_BOT_TOKEN.
+
+on:
+  schedule:
+    # GitHub lanza las tareas con horas de retraso. Por eso empiezan a mediodía: la primera que
+    # llega espera dentro del trabajo hasta las 20:17 de Madrid, publica, y las demás no hacen nada.
+    - cron: '11 13-21 * * *'
+    - cron: '41 13-21 * * *'
+  workflow_dispatch:
+    inputs:
+      que:
+        description: 'Comprobar que el bot puede publicar, o publicar'
+        type: choice
+        options: [comprobar, publicar]
+        default: comprobar
+      dia:
+        description: 'Solo para publicar: día (AAAA-MM-DD), aunque ya se haya publicado. Vacío = el que toque.'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telegram-${{ inputs.que || 'publicar' }}
+
+jobs:
+  telegram:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      TELEGRAM_CANAL: '@casaenvatios'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instalar fuentes y Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-inter
+          pip install --quiet pillow
+
+      - name: Comprobar o publicar
+        id: tg
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          QUE: ${{ inputs.que || 'publicar' }}
+          DIA: ${{ inputs.dia }}
+        run: |
+          if [ "$QUE" = "comprobar" ]; then
+            python telegram_diario.py --comprobar
+          elif [ -n "$DIA" ]; then
+            python telegram_diario.py --dia "$DIA"
+          else
+            python telegram_diario.py
+          fi
+
+      - name: Guardar la marca del día publicado
+        if: steps.tg.outputs.publicado == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd estado
+          git init -q -b telegram-estado
+          git config user.name "casaenvatios-bot"
+          git config user.email "casa.en.vatios@gmail.com"
+          git add -A
+          git commit -q -m "Último día publicado en Telegram"
+          for i in 1 2 3 4 5; do
+            git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" telegram-estado && exit 0
+            sleep 10
+          done
+          exit 1
