@@ -1,0 +1,74 @@
+name: Canal de Telegram (vídeo de la semana)
+
+# Publica cada domingo a las 12:00 de Madrid un vídeo del canal de YouTube. No toca main ni el envío
+# diario del precio: los vídeos ya publicados se apuntan en la rama «telegram-videos-estado».
+
+on:
+  schedule:
+    # GitHub lanza las tareas con horas de retraso: la primera que llega espera hasta las 12:00,
+    # publica, y las demás no hacen nada.
+    - cron: '23 3-13 * * 0'
+  workflow_dispatch:
+    inputs:
+      que:
+        description: 'Ensayo (solo enseña lo que saldría) o publicar'
+        type: choice
+        options: [ensayo, publicar]
+        default: ensayo
+      video:
+        description: 'Solo para publicar: id del vídeo, para que salga ya. Vacío = el que toque el domingo.'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telegram-video-${{ inputs.que || 'publicar' }}
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      TELEGRAM_CANAL: '@casaenvatios'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instalar Pillow
+        run: pip install --quiet pillow
+
+      - name: Ensayo o publicar
+        id: tg
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          QUE: ${{ inputs.que || 'publicar' }}
+          VIDEO: ${{ inputs.video }}
+        run: |
+          if [ "$QUE" = "ensayo" ]; then
+            python telegram_video.py --ensayo
+          else
+            python telegram_video.py --video "$VIDEO"
+          fi
+
+      - name: Guardar los vídeos publicados
+        if: steps.tg.outputs.publicado == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd estado
+          git init -q -b telegram-videos-estado
+          git config user.name "casaenvatios-bot"
+          git config user.email "casa.en.vatios@gmail.com"
+          git add -A
+          git commit -q -m "Vídeos publicados en Telegram"
+          for i in 1 2 3 4 5; do
+            git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" telegram-videos-estado && exit 0
+            sleep 10
+          done
+          exit 1
