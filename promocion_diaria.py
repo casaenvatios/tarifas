@@ -168,6 +168,55 @@ def dibujar(r, salida_png):
     return im
 
 
+# ---------------------------------------------------------------- nota de la oferta de Reyes
+
+OFERTA_INI, OFERTA_FIN = dt.date(2026, 12, 28), dt.date(2027, 1, 6)
+
+
+def gorro():
+    """Gorro de Papá Noel de 300x270 con fondo transparente."""
+    from PIL import Image, ImageDraw
+    s = 4
+    im = Image.new('RGBA', (300 * s, 270 * s), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+
+    def curva(a, b, c, n=40):
+        return [(((1 - t) ** 2 * a[0] + 2 * (1 - t) * t * b[0] + t * t * c[0]) * s,
+                 ((1 - t) ** 2 * a[1] + 2 * (1 - t) * t * b[1] + t * t * c[1]) * s)
+                for t in (i / n for i in range(n + 1))]
+    d.polygon(curva((35, 205), (55, 20), (165, 25)) + curva((165, 25), (245, 30), (262, 120))
+              + curva((262, 120), (225, 85), (205, 100)) + curva((205, 100), (235, 150), (240, 205)), fill=(205, 38, 44))
+    d.polygon(curva((205, 100), (225, 85), (262, 120)) + curva((262, 120), (215, 70), (165, 70))
+              + curva((165, 70), (190, 80), (205, 100)), fill=(165, 26, 32))
+    d.ellipse([232 * s, 100 * s, 292 * s, 160 * s], fill=(255, 255, 255), outline=(214, 218, 222), width=2 * s)
+    d.rounded_rectangle([15 * s, 188 * s, 260 * s, 246 * s], 29 * s, fill=(255, 255, 255), outline=(214, 218, 222), width=2 * s)
+    return im.resize((300, 270), Image.LANCZOS)
+
+
+def historia_con_nota(tarjeta):
+    """La historia de 1080x1920 con una nota de la oferta encima de la imagen del precio."""
+    from PIL import Image, ImageDraw, ImageFilter
+    im = Image.new('RGB', (1080, 1920), (250, 248, 243))
+    im.paste(tarjeta, (0, 425))
+    AN, AL, B = 850, 232, 40
+    nota = Image.new('RGBA', (AN + 2 * B, AL + 2 * B), (0, 0, 0, 0))
+    sombra = Image.new('RGBA', nota.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sombra).rounded_rectangle([B, B + 8, B + AN, B + AL + 8], 18, fill=(60, 45, 0, 90))
+    nota.alpha_composite(sombra.filter(ImageFilter.GaussianBlur(10)))
+    d = ImageDraw.Draw(nota)
+    d.rounded_rectangle([B, B, B + AN, B + AL], 18, fill=(255, 221, 89))
+    tinta, x = (28, 33, 38), B + 165
+    d.text((x, B + 24), 'Premium a mitad de precio', font=fuente('Bold', 40), fill=tinta)
+    d.text((x, B + 74), '9,99 € el primer año', font=fuente('ExtraBold', 58), fill=(180, 28, 34))
+    d.text((x, B + 150), 'Hasta el 6 de enero, con 7 días gratis.', font=fuente('SemiBold', 27), fill=tinta)
+    d.text((x, B + 186), 'Luego 19,99 €/año. Solo si nunca has tenido Premium.', font=fuente('Regular', 25), fill=tinta)
+    nota = nota.rotate(1.5, Image.BICUBIC, expand=True)
+    im.paste(nota, (95, 175), nota)
+    g = gorro().resize((225, 202), Image.LANCZOS).transpose(Image.FLIP_LEFT_RIGHT).rotate(12, Image.BICUBIC, expand=True)
+    im.paste(g, (48, 172), g)
+    return im
+
+
 # ---------------------------------------------------------------- vídeo con música
 
 def ffmpeg():
@@ -258,6 +307,8 @@ def main():
     mp4 = f'historia-precio-luz-{dia}.mp4'
     im.save(os.path.join(a.salida, jpg), quality=92)
     wav = musica(dia, os.path.join(a.salida, 'm.wav'))
+    if OFERTA_INI <= dia <= OFERTA_FIN:
+        historia_con_nota(im).save(png)
     video(png, wav, os.path.join(a.salida, mp4))
     os.remove(png)
     if wav and os.path.exists(wav):
