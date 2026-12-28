@@ -29,7 +29,7 @@
    "comprobado": "2026-11-10",
    "nota": "La web muestra también precios rebajados (valle 0,0809) sin explicar condiciones ni duración.",
    "origen": "manual",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "iberdrola-online-3p",
@@ -61,7 +61,7 @@
    "comprobado": "2026-11-10",
    "nota": "Con el 10 % de descuento en la energía el primer año; después 0,2249 / 0,1489 / 0,1229 €/kWh. Potencia 34,187694 €/kW año. Sin permanencia.",
    "origen": "manual",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "repsol-ve",
@@ -77,7 +77,7 @@
    "comprobado": "2026-11-10",
    "nota": "Precios 12 meses. La página no publica compensación de excedentes.",
    "origen": "manual",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "totalenergies-pta-mas4000",
@@ -202,7 +202,7 @@
    "comprobado": "2026-11-10",
    "nota": "Precio único fijo 12 meses, sin permanencia. En la primera revisión el precio máximo sería 0,160 €/kWh.",
    "origen": "manual",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "gana-tramos",
@@ -234,7 +234,7 @@
    "comprobado": "2026-11-10",
    "nota": "Cuota de 4 €/mes con IVA (gratis para clientes de Pepephone). Precio revisable cada 6 meses. Excedentes a precio de mercado (octubre de 2026: 0,082909 €/kWh).",
    "origen": "manual",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "niba-tres",
@@ -250,7 +250,7 @@
    "comprobado": "2026-11-10",
    "nota": "Precios fijos 12 meses.",
    "origen": "manual",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-agri-energia-tarifa-10-eficient",
@@ -267,7 +267,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-agri-energia-tarifa-10-tranquilidad",
@@ -284,7 +284,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-aire-limpio-energia-tarifa-hogar",
@@ -316,7 +316,8 @@
    "fuente": "https://axeoenergia.es/#tarifas",
    "comprobado": "2026-12-28",
    "nota": "Válida sólo para consumidores domésticos.",
-   "origen": "cnmc"
+   "origen": "cnmc",
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-axeo-energia-sl-calma",
@@ -332,7 +333,8 @@
    "fuente": "https://axeoenergia.es/#tarifas",
    "comprobado": "2026-12-28",
    "nota": "Válida sólo para consumidores domésticos.",
-   "origen": "cnmc"
+   "origen": "cnmc",
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-logos-energia-delta-hogar",
@@ -349,7 +351,7 @@
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 12 meses tienen otro precio o descuento. Válida sólo para consumidores domésticos.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-logos-energia-delta-fijo-hogar-unico",
@@ -366,7 +368,7 @@
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 12 meses tienen otro precio o descuento. Válida sólo para consumidores domésticos.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-catgas-2-0tdl",
@@ -383,7 +385,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida sólo para consumidores domésticos.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-chc-energia-plan-vehiculo-electrico",
@@ -481,8 +483,7 @@
    "fuente": "https://lumisa.es/es/tarifa-fija",
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
-   "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "origen": "cnmc"
   },
   {
    "id": "cnmc-lumisa-2-0td-3-periodos",
@@ -498,8 +499,7 @@
    "fuente": "https://lumisa.es/es/tarifa-fija",
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 12 meses tienen otro precio o descuento. Válida para cualquier consumidor.",
-   "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "origen": "cnmc"
   },
   {
    "id": "cnmc-visalia-visalia-3-precios",
@@ -516,7 +516,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida sólo para consumidores domésticos.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-visalia-fijo-24-h",
@@ -533,7 +533,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida sólo para consumidores domésticos.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-visalia-visalia-luz-fijo-plan-ahorro-3-meses",
@@ -550,7 +550,7 @@
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 3 meses tienen otro precio o descuento. Incluye un descuento de 59,50 € que no entra en el cálculo. Válida sólo para consumidores domésticos.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-electrica-de-guadassuar-2-0td-fija",
@@ -567,7 +567,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor. Según la CNMC, solo se ofrece en algunos códigos postales.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-eleia-energia-balance-of-energy-3",
@@ -632,7 +632,7 @@
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 12 meses tienen otro precio o descuento. Oferta válida solo para nuevos clientes.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-energia-nufri-energia-nufri-flex",
@@ -700,7 +700,7 @@
    "comprobado": "2026-12-28",
    "nota": "Oferta válida solo para nuevos clientes.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-avm-energia-formula-fija-unica-24horas-asistencia",
@@ -718,7 +718,7 @@
    "comprobado": "2026-12-28",
    "nota": "Oferta válida solo para nuevos clientes. Incluye servicios obligatorios: revisa sus condiciones.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-avm-energia-telefonico-precio-unico",
@@ -736,7 +736,7 @@
    "comprobado": "2026-12-28",
    "nota": "Oferta válida solo para nuevos clientes.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-avm-energia-formula-fija-3-periodos",
@@ -754,7 +754,7 @@
    "comprobado": "2026-12-28",
    "nota": "Oferta válida solo para nuevos clientes.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-avm-energia-formula-fija-unica-24horas",
@@ -772,7 +772,7 @@
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 12 meses tienen otro precio o descuento. Oferta válida solo para nuevos clientes.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-mais-enerxia-mais-estable",
@@ -790,7 +790,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-mais-enerxia-mais-estable-unica",
@@ -808,7 +808,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-mais-enerxia-mais-estable-50",
@@ -841,7 +841,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida sólo para consumidores domésticos.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-plenitude-tarifa-facil-plus-luz",
@@ -858,7 +858,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida sólo para consumidores domésticos.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-plenitude-tarifa-facil-plus-36-meses-2",
@@ -875,7 +875,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida sólo para consumidores domésticos.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-plenitude-tarifa-facil-plus-luz-2",
@@ -892,7 +892,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida sólo para consumidores domésticos.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-nordy-tarifa-24-h",
@@ -940,7 +940,8 @@
    "fuente": "https://estabanell.com/es/energia/horarios-ahorro/?_gl=1*1op60j7*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAqabXBhBUEiwAw_SQpXo_n9VI-c6be_JahvzO-AycvuXRegs8ZcauU87M-lDTX8qqJUgVVRoCbq4QAvD_BwE&gbraid=0AAAAABptzbT3nG70ba-FHtSBtImCQYL8Z",
    "comprobado": "2026-12-28",
    "nota": "Oferta válida solo para nuevos clientes.",
-   "origen": "cnmc"
+   "origen": "cnmc",
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-estabanell-impulsa-s-a-u-tarifa-de-luz-24-horas",
@@ -956,7 +957,8 @@
    "fuente": "https://estabanell.com/es/energia/sin-horarios/?_gl=1*148aa9k*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAqabXBhBUEiwAw_SQpXo_n9VI-c6be_JahvzO-AycvuXRegs8ZcauU87M-lDTX8qqJUgVVRoCbq4QAvD_BwE&gbraid=0AAAAABptzbT3nG70ba-FHtSBtImCQYL8Z",
    "comprobado": "2026-12-28",
    "nota": "Oferta válida solo para nuevos clientes.",
-   "origen": "cnmc"
+   "origen": "cnmc",
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-niba-niba-zen",
@@ -973,7 +975,7 @@
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 12 meses tienen otro precio o descuento. Incluye un descuento de 50,00 € que no entra en el cálculo. Oferta válida solo para nuevos clientes y consumidores domésticos.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-fenie-energia-fijo-energetico-1p-2-0td",
@@ -990,7 +992,24 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
+  },
+  {
+   "id": "cnmc-fenie-energia-fijo-3-periodos-2-0td",
+   "nombre": "Feníe Energía · Fijo 3 Periodos 2.0TD",
+   "punta": 0.306884,
+   "llano": 0.225616,
+   "valle": 0.199322,
+   "potencia_p1": 0.075903,
+   "potencia_p2": 0.001987,
+   "excedentes": null,
+   "vigencia": "Oferta hasta el 30/12/2026, revisión de precios anual",
+   "valido_hasta": "2026-12-30",
+   "fuente": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz/fijo-3-periodos",
+   "comprobado": "2026-12-28",
+   "nota": "Válida para cualquier consumidor.",
+   "origen": "cnmc",
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-fenie-energia-fijo-uniprecio-2-0td",
@@ -1007,7 +1026,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-fenie-energia-fijo-energetico-3p-2-0td",
@@ -1024,7 +1043,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-papernest-energia-tarifa-24h",
@@ -1089,7 +1108,7 @@
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 12 meses tienen otro precio o descuento. Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-imagina-energia-plan-base-sin-horas",
@@ -1106,7 +1125,7 @@
    "comprobado": "2026-12-28",
    "nota": "Oferta válida solo para nuevos clientes.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-imagina-energia-plan-base-noche-y-findes",
@@ -1123,7 +1142,7 @@
    "comprobado": "2026-12-28",
    "nota": "Oferta válida solo para nuevos clientes.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-imagina-energia-plan-base-noche-y-findes-4-8-mwh",
@@ -1176,7 +1195,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para nuevos clientes que cumplen ciertos requisitos (ver detalle de la oferta).",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-hs-comercializadora-20td-digital",
@@ -1193,7 +1212,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para nuevos clientes que cumplen ciertos requisitos (ver detalle de la oferta).",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-hs-comercializadora-eficiente-20td-24-h",
@@ -1226,7 +1245,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-hidroelectrica-del-valira-s-l-constante",
@@ -1325,7 +1344,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para consumidores domésticos y pequeños negocios.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-iner-energia-la-clasica",
@@ -1342,7 +1361,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para consumidores domésticos y pequeños negocios.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-mas-norte-masnorte-loto-2-0td",
@@ -1375,7 +1394,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-naturgy-por-uso-luz",
@@ -1392,7 +1411,7 @@
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 12 meses tienen otro precio o descuento. Oferta válida solo para nuevos clientes.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-naturgy-plan-fijo-luz-24h",
@@ -1408,7 +1427,8 @@
    "fuente": "https://www.naturgy.es/negocios_y_autonomos/luz/plan_fijo_luz#precios-y-condiciones",
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 12 meses tienen otro precio o descuento. Oferta válida solo para comercios o negocios.",
-   "origen": "cnmc"
+   "origen": "cnmc",
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-naturgy-plan-fijo-luz-2-0td-trihoraria",
@@ -1425,7 +1445,7 @@
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 12 meses tienen otro precio o descuento. Oferta válida solo para comercios o negocios.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-nexus-energia-luz-eficiente",
@@ -1442,7 +1462,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-nexus-energia-luz-estable",
@@ -1459,7 +1479,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-nobe-tarifa-tipo-2-0-td",
@@ -1476,7 +1496,41 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
+  },
+  {
+   "id": "cnmc-numinarion-s-l-tarifa-honesta",
+   "nombre": "Numinarion, S.L. · Tarifa Honesta",
+   "punta": 0.129,
+   "llano": 0.129,
+   "valle": 0.129,
+   "potencia_p1": 0.2047,
+   "potencia_p2": 0.1307,
+   "excedentes": null,
+   "vigencia": "Oferta hasta el 30/12/2026, revisión de precios anual",
+   "valido_hasta": "2026-12-30",
+   "fuente": "https://numinarion.com/ofertas-de-luz/tarifa-honesta",
+   "comprobado": "2026-12-28",
+   "nota": "Válida sólo para consumidores domésticos.",
+   "origen": "cnmc",
+   "comprobado_web": "2026-12-28"
+  },
+  {
+   "id": "cnmc-numinarion-s-l-tarifa-tranquilidad",
+   "nombre": "Numinarion, S.L. · Tarifa Tranquilidad",
+   "punta": 0.3225,
+   "llano": 0.3225,
+   "valle": 0.3225,
+   "potencia_p1": 0.1471,
+   "potencia_p2": 0.0184,
+   "excedentes": null,
+   "vigencia": "Oferta hasta el 30/12/2026, revisión de precios anual",
+   "valido_hasta": "2026-12-30",
+   "fuente": "https://numinarion.com/ofertas-de-luz/tarifa-tranquilidad",
+   "comprobado": "2026-12-28",
+   "nota": "Válida sólo para consumidores domésticos.",
+   "origen": "cnmc",
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-numinarion-s-l-tarifa-honesta-empresas-2-0td",
@@ -1492,7 +1546,25 @@
    "fuente": "https://numinarion.com/ofertas-de-luz/tarifa-honesta-empresas-2-0td",
    "comprobado": "2026-12-28",
    "nota": "Válida para nuevos clientes que cumplen ciertos requisitos (ver detalle de la oferta).",
-   "origen": "cnmc"
+   "origen": "cnmc",
+   "comprobado_web": "2026-12-28"
+  },
+  {
+   "id": "cnmc-numinarion-s-l-tarifa-honesta-premium-plus",
+   "nombre": "Numinarion, S.L. · Tarifa Honesta Premium Plus",
+   "punta": 0.1032,
+   "llano": 0.1032,
+   "valle": 0.1032,
+   "potencia_p1": 0.095,
+   "potencia_p2": 0.095,
+   "excedentes": null,
+   "vigencia": "Oferta hasta el 30/12/2026, revisión de precios anual",
+   "valido_hasta": "2026-12-30",
+   "fuente": "https://numinarion.com/ofertas-de-luz/tarifa-honesta-premium-plus",
+   "comprobado": "2026-12-28",
+   "nota": "Válida para nuevos clientes que cumplen ciertos requisitos (ver detalle de la oferta).",
+   "origen": "cnmc",
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-numinarion-s-l-tarifa-tranquilidad-empresas-24h-2-0td",
@@ -1508,7 +1580,8 @@
    "fuente": "https://numinarion.com/ofertas-de-luz/tarifa-tranquilidad-empresas",
    "comprobado": "2026-12-28",
    "nota": "Oferta válida solo para comercios o negocios.",
-   "origen": "cnmc"
+   "origen": "cnmc",
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-numinarion-s-l-tarifa-honesta-empresas-premium",
@@ -1524,7 +1597,25 @@
    "fuente": "https://numinarion.com/ofertas-de-luz/tarifa-honesta-empresas-premium",
    "comprobado": "2026-12-28",
    "nota": "Oferta válida solo para comercios o negocios.",
-   "origen": "cnmc"
+   "origen": "cnmc",
+   "comprobado_web": "2026-12-28"
+  },
+  {
+   "id": "cnmc-numinarion-s-l-tarifa-honesta-premium",
+   "nombre": "Numinarion, S.L. · Tarifa Honesta Premium",
+   "punta": 0.1775,
+   "llano": 0.1775,
+   "valle": 0.1775,
+   "potencia_p1": 0.2247,
+   "potencia_p2": 0.1427,
+   "excedentes": null,
+   "vigencia": "Oferta hasta el 30/12/2026, revisión de precios anual",
+   "valido_hasta": "2026-12-30",
+   "fuente": "https://numinarion.com/ofertas-de-luz/tarifa-honesta-premium",
+   "comprobado": "2026-12-28",
+   "nota": "Válida sólo para consumidores domésticos.",
+   "origen": "cnmc",
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-octopus-energy-octopus-3",
@@ -1637,7 +1728,8 @@
    "fuente": "https://qener.es/#electricidad",
    "comprobado": "2026-12-28",
    "nota": "Válida para consumidores domésticos y pequeños negocios.",
-   "origen": "cnmc"
+   "origen": "cnmc",
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-repsol-tarifa-sin-horarios-pyme-con-mantenimiento-luz",
@@ -1654,7 +1746,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida sólo para consumidores no domésticos. Incluye servicios obligatorios: revisa sus condiciones.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-repsol-tarifa-sin-horarios-pyme",
@@ -1671,7 +1763,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida sólo para consumidores no domésticos.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-repsol-tarifa-discriminacion-horaria",
@@ -1688,7 +1780,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válido para clientes domésticos, pequeños negocios y comunidades de propietarios.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-repsol-tarifa-discriminacion-horaria-con-mantenimiento-luz",
@@ -1705,7 +1797,7 @@
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 2 meses tienen otro precio o descuento. Válido para clientes domésticos, pequeños negocios y comunidades de propietarios. Incluye servicios obligatorios: revisa sus condiciones.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-repsol-tarifa-te-da-mas",
@@ -1722,7 +1814,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-repsol-tarifa-te-da-mas-con-mantenimiento-luz",
@@ -1739,7 +1831,7 @@
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 2 meses tienen otro precio o descuento. Válida para cualquier consumidor. Incluye servicios obligatorios: revisa sus condiciones.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-repsol-tarifa-ahorro-renovable",
@@ -1756,7 +1848,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-repsol-tarifa-sin-horarios",
@@ -1773,7 +1865,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-repsol-tarifa-ahorro-potencia-con-mantenimiento-luz",
@@ -1790,7 +1882,7 @@
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 2 meses tienen otro precio o descuento. Válida para cualquier consumidor. Incluye servicios obligatorios: revisa sus condiciones.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-repsol-tarifa-ahorro-potencia",
@@ -1807,7 +1899,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-repsol-tarifa-ahorro-renovable-con-mantenimiento-luz",
@@ -1824,7 +1916,7 @@
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 2 meses tienen otro precio o descuento. Válida para cualquier consumidor. Incluye servicios obligatorios: revisa sus condiciones.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-repsol-tarifa-sin-horarios-con-mantenimiento-luz",
@@ -1857,7 +1949,7 @@
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 2 meses tienen otro precio o descuento. Válida para cualquier consumidor. Incluye servicios obligatorios: revisa sus condiciones.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-electrica-de-alginet-tarifa-estable-3-periodos",
@@ -1874,7 +1966,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-electrica-de-alginet-tarifa-estable-24h",
@@ -1891,7 +1983,7 @@
    "comprobado": "2026-12-28",
    "nota": "Válida para cualquier consumidor.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-energia-el-corte-ingles-despreocupate",
@@ -1908,7 +2000,7 @@
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 12 meses tienen otro precio o descuento. Incluye un descuento de 60,00 € que no entra en el cálculo. Válida sólo para consumidores domésticos.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-energia-el-corte-ingles-despreocupate-2",
@@ -1925,7 +2017,7 @@
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 12 meses tienen otro precio o descuento. Válida sólo para consumidores domésticos.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-energia-el-corte-ingles-beneficiate",
@@ -1942,7 +2034,7 @@
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 12 meses tienen otro precio o descuento. Incluye un descuento de 60,00 € que no entra en el cálculo. Válida sólo para consumidores domésticos.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-energia-el-corte-ingles-beneficiate-2",
@@ -1959,7 +2051,7 @@
    "comprobado": "2026-12-28",
    "nota": "Precio medio del primer año: los primeros 12 meses tienen otro precio o descuento. Válida sólo para consumidores domésticos.",
    "origen": "cnmc",
-   "comprobado_web": "2026-12-21"
+   "comprobado_web": "2026-12-28"
   },
   {
    "id": "cnmc-barcelona-energia-tarifa-fija-clasica-2-0td",
@@ -2348,23 +2440,6 @@
    "dudosa": "potencia de valle muy distinta de la de sus otros planes (0.088289 frente a 0.034864 €/kW día)"
   },
   {
-   "id": "cnmc-fenie-energia-fijo-3-periodos-2-0td",
-   "nombre": "Feníe Energía · Fijo 3 Periodos 2.0TD",
-   "punta": 0.306884,
-   "llano": 0.225616,
-   "valle": 0.199322,
-   "potencia_p1": 0.075903,
-   "potencia_p2": 0.001987,
-   "excedentes": null,
-   "vigencia": "Oferta hasta el 30/12/2026, revisión de precios anual",
-   "valido_hasta": "2026-12-30",
-   "fuente": "https://www.fenieenergia.es/es/hogar/tarifas-de-luz/fijo-3-periodos",
-   "comprobado": "2026-12-28",
-   "nota": "Válida para cualquier consumidor.",
-   "origen": "cnmc",
-   "dudosa": "potencia de valle muy distinta de la de sus otros planes (0.001987 frente a 0.057843 €/kW día)"
-  },
-  {
    "id": "cnmc-contigo-energia-tarifa-luz-horas",
    "nombre": "Contigo Energía · Tarifa luz Horas",
    "punta": 0.262571,
@@ -2431,74 +2506,6 @@
    "nota": "Precio medio del primer año: los primeros 12 meses tienen otro precio o descuento. Válida para cualquier consumidor.",
    "origen": "cnmc",
    "dudosa": "potencia de valle muy distinta de la de sus otros planes (0.010207 frente a 0.036905 €/kW día)"
-  },
-  {
-   "id": "cnmc-numinarion-s-l-tarifa-honesta",
-   "nombre": "Numinarion, S.L. · Tarifa Honesta",
-   "punta": 0.129,
-   "llano": 0.129,
-   "valle": 0.129,
-   "potencia_p1": 0.2047,
-   "potencia_p2": 0.1307,
-   "excedentes": null,
-   "vigencia": "Oferta hasta el 30/12/2026, revisión de precios anual",
-   "valido_hasta": "2026-12-30",
-   "fuente": "https://numinarion.com/ofertas-de-luz/tarifa-honesta",
-   "comprobado": "2026-12-28",
-   "nota": "Válida sólo para consumidores domésticos.",
-   "origen": "cnmc",
-   "dudosa": "potencia de punta muy distinta de la de sus otros planes (0.2047 frente a 0.1471 €/kW día); potencia de valle muy distinta de la de sus otros planes (0.1307 frente a 0.073 €/kW día)"
-  },
-  {
-   "id": "cnmc-numinarion-s-l-tarifa-tranquilidad",
-   "nombre": "Numinarion, S.L. · Tarifa Tranquilidad",
-   "punta": 0.3225,
-   "llano": 0.3225,
-   "valle": 0.3225,
-   "potencia_p1": 0.1471,
-   "potencia_p2": 0.0184,
-   "excedentes": null,
-   "vigencia": "Oferta hasta el 30/12/2026, revisión de precios anual",
-   "valido_hasta": "2026-12-30",
-   "fuente": "https://numinarion.com/ofertas-de-luz/tarifa-tranquilidad",
-   "comprobado": "2026-12-28",
-   "nota": "Válida sólo para consumidores domésticos.",
-   "origen": "cnmc",
-   "dudosa": "potencia de valle muy distinta de la de sus otros planes (0.0184 frente a 0.073 €/kW día)"
-  },
-  {
-   "id": "cnmc-numinarion-s-l-tarifa-honesta-premium-plus",
-   "nombre": "Numinarion, S.L. · Tarifa Honesta Premium Plus",
-   "punta": 0.1032,
-   "llano": 0.1032,
-   "valle": 0.1032,
-   "potencia_p1": 0.095,
-   "potencia_p2": 0.095,
-   "excedentes": null,
-   "vigencia": "Oferta hasta el 30/12/2026, revisión de precios anual",
-   "valido_hasta": "2026-12-30",
-   "fuente": "https://numinarion.com/ofertas-de-luz/tarifa-honesta-premium-plus",
-   "comprobado": "2026-12-28",
-   "nota": "Válida para nuevos clientes que cumplen ciertos requisitos (ver detalle de la oferta).",
-   "origen": "cnmc",
-   "dudosa": "potencia de punta muy distinta de la de sus otros planes (0.095 frente a 0.1471 €/kW día); potencia de valle muy distinta de la de sus otros planes (0.095 frente a 0.073 €/kW día)"
-  },
-  {
-   "id": "cnmc-numinarion-s-l-tarifa-honesta-premium",
-   "nombre": "Numinarion, S.L. · Tarifa Honesta Premium",
-   "punta": 0.1775,
-   "llano": 0.1775,
-   "valle": 0.1775,
-   "potencia_p1": 0.2247,
-   "potencia_p2": 0.1427,
-   "excedentes": null,
-   "vigencia": "Oferta hasta el 30/12/2026, revisión de precios anual",
-   "valido_hasta": "2026-12-30",
-   "fuente": "https://numinarion.com/ofertas-de-luz/tarifa-honesta-premium",
-   "comprobado": "2026-12-28",
-   "nota": "Válida sólo para consumidores domésticos.",
-   "origen": "cnmc",
-   "dudosa": "potencia de punta muy distinta de la de sus otros planes (0.2247 frente a 0.1471 €/kW día); potencia de valle muy distinta de la de sus otros planes (0.1427 frente a 0.073 €/kW día)"
   },
   {
    "id": "cnmc-contigo-energia-tarifa-facil-3",
